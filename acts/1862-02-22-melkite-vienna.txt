@@ -1,0 +1,20 @@
+Vienna Greek–Arabic Liturgikon issued with Melkite episcopal commission letter
+
+station:    promulgated
+instrument: Episcopal Commission approbation letter (22 February 1862)
+authority:  Melkite Episcopal Commission
+date:       1862-02-22 (day)
+kind:       episcopal-commission-letter
+line:       byzantine-melkite
+citation:   Vienna 1862 Greek–Arabic Liturgikon, commission letter 22 February 1862 (eastern-expansion-2026-11:melkite-vienna-1862).
+instrument: cited-externally
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+Authorized reprint/reissue based on the 1839 Propaganda Fide Greek–Arabic Liturgikon.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

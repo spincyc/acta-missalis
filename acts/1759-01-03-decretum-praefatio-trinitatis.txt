@@ -1,0 +1,21 @@
+Clement XIII appoints the Trinity Preface for Sundays lacking a proper preface
+
+station:    promulgated
+instrument: SRC Decree 2449 (3 January 1759) on the Preface of the Most Holy Trinity
+authority:  Clement XIII, through the Sacred Congregation of Rites
+date:       1759-01-03 (day)
+kind:       rubrical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, Decree 2449, 3 January 1759, in Decreta authentica Congregationis Sacrorum Rituum, vol. II (Rome, 1898); also cataloged in Archiwum Panstwowe w Bydgoszczy 6/437/0/3.2/243.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+locus:      Decreta authentica Vol. II (1898), decree 2449 (not yet directly opened in page images).
+
+why this edge:
+Stands in chronological sequence on the typica line modifying Sunday preface usage in the Roman Missal.
+
+effect:
+Assigns the Preface of the Most Holy Trinity to all Sundays without a proper preface.
+
+effect established: not established

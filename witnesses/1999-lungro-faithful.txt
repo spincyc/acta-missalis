@@ -1,0 +1,13 @@
+La Divina Liturgia di S. Giovanni Crisostomo: Lungro edition for the faithful (Cosenza: MIT, 1999)
+
+language:   Arbëresh / Greek / Italian (aae, grc, it)
+printed:    1999
+attests:    italo-lungro-1999 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `italo-lungro-1999`.
+
+rights basis:
+Published 1999; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

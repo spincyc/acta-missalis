@@ -1,0 +1,32 @@
+Lungro diocesan commission prints trilingual Greek–Albanian–Italian Chrysostom book for the faithful
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1999-lungro-faithful
+date:       1999 (year)
+kind:       printing
+line:       byzantine-italo-albanian
+citation:   La Divina Liturgia di S. Giovanni Crisostomo (Lungro / Cosenza: MIT, 1999), eastern:byzantine-greek-lungro1999-faithful.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Continues Lungro multilingual Byzantine liturgical publishing for lay participation.
+
+what each book declares its use to be:
+Eparchy of Lungro Italo-Albanian Byzantine Liturgy
+
+why this is a distinct edition:
+Cosenza: MIT, 1999 (143 pp.; dimarcomezzojuso.it/pubs/2267/libro.pdf): distinct trilingual faithful edition.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

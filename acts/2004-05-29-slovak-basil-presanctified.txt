@@ -1,0 +1,20 @@
+Holy See approves Slovak translations of the Liturgies of St. Basil and the Presanctified Gifts
+
+station:    promulgated
+instrument: Approval of Slovak Basil and Presanctified Liturgies (29 May 2004)
+authority:  Congregation for the Eastern Churches
+date:       2004-05-29 (day)
+kind:       dicastery-approval
+line:       byzantine-slovak
+citation:   Congregation for the Eastern Churches Register, 29 May 2004; eastern:slovak-translation-2004-05-29.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Completes Roman approval across all three Byzantine Eucharistic liturgies in Slovak.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

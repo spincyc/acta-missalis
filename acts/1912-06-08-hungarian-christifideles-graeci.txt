@@ -1,0 +1,20 @@
+Pius X erects Eparchy of Hajdúdorog, prescribing Ancient Greek and restricting liturgical Hungarian
+
+station:    promulgated
+instrument: Papal Bull Christifideles Graeci
+authority:  Pope Pius X
+date:       1912-06-08 (day)
+kind:       papal-bull
+line:       byzantine-hungarian-hajdudorog
+citation:   Pope Pius X, Christifideles Graeci, 8 June 1912, AAS 4 (1912), pp. 429–435.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Erects the first Hungarian Greek Catholic eparchy while restricting vernacular Hungarian to extra-liturgical use.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,29 @@
+Alwaye 1946 corrected and expanded arrangement relative to Roman exemplar
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1946-malabar-alwaye-taksa
+date:       1946 (year)
+kind:       printed-edition
+line:       east-syriac-malabar
+citation:   Alwaye 1946 book inspected in malabar.json (stages-malabar-alwaye-1946).
+instrument: none-claimed
+read from:  page-image
+edge:       attributed
+
+why this edge:
+Pre-restoration Kerala altar arrangement succeeding Puttenpalli 1906 prior to the 1957 Roman restoration.
+
+why this is a distinct edition:
+Alwaye 1946 Vadakel edition with five documented arrangement changes relative to its Roman exemplar.
+
+effect:
+Introduces five documented structural/rubrical rearrangements relative to the undated Roman exemplar described by its editor.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Alwaye 1946 corrected and expanded arrangement relative to Roman exemplar
+
+language:   East Syriac (syr)
+printed:    Alwaye, Kerala: St. Joseph Apostolic Seminary Press, 1946
+attests:    malabar-alwaye-1946 (unstated)
+read from:  page-image
+rights:     unresolved
+
+why it attests that act:
+Alwaye 1946 Vadakel edition with five documented arrangement changes relative to its Roman exemplar.
+
+rights basis:
+Published 1946 outside US; rights status unresolved, no text carried in this slice.

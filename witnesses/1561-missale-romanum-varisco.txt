@@ -1,0 +1,19 @@
+Missale romanum ordine absolutissimo consummatum, Venice: Giovanni Varisco & soci, 1561
+
+language:   la
+printed:    1561
+attests:    romanum-venetiis-1561 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, and it is the last one on this line before Trent's
+missal appeared. ITS PRINTER IS THE SAME MAN who printed the 1570 Venice
+edition -- `Giovanni Varisco & soci` here, `apud Ioannem Variscum, & haeredes
+Bartholomaei Faletti, & socios` there [verified at both metadata records]. That
+is a fact about a printing house and NOT an edge: nothing about the Tridentine
+missal descends through a Venetian press, and no edge is drawn from this station
+to any station on the Roman typical line.
+
+rights basis:
+A 1561 printing; CC public-domain mark, National Central Library of Rome [verified].

@@ -1,0 +1,20 @@
+Restored simple and solemn Qurbana Taksa approved with five-year moratorium
+
+station:    promulgated
+instrument: Approval decree of 3 April 1989 (effective 3 July 1989)
+authority:  Congregatio pro Ecclesiis Orientalibus
+date:       1989-04-03 (day)
+kind:       congregation-decree
+line:       east-syriac-malabar
+citation:   Syro-Malabar Commission for Liturgy retrospective (syromalabarliturgy.org/news) and Pallath (2023, pp. 29-30, 34-36).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Extends the 1985-1986 Solemn Raza restoration to regular simple and solemn Qurbana celebrations.
+
+effect:
+Approves the restored simple and solemn forms of the Syro-Malabar Qurbana Taksa effective 3 July 1989 and imposes a five-year moratorium on further modifications.
+
+effect established: not established

@@ -1,0 +1,26 @@
+Archbishop Vintimille promulgates the landmark 1738 Neo-Gallican Paris Missal
+
+station:    promulgated
+instrument: Archiepiscopal promulgation of the 1738 Missale Parisiense
+authority:  Archbishop Charles-Gaspard-Guillaume de Vintimille du Luc of Paris
+date:       1738 (year)
+kind:       revision
+line:       parisiense
+citation:   USUARIUM Book 7371 (https://usuarium.elte.hu/book/7371/view); Ward, Notitiae 507–508 (2008); staged as french-local-round2:paris1738.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Codifies and expands the Neo-Gallican liturgical reform begun under Harlay (1685).
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for parisiense-vintimille-1738 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+Created the classical Neo-Gallican Paris Missal adopted across numerous French dioceses until the 19th-century ultramontane Roman return.
+
+effect established: not established

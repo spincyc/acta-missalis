@@ -1,0 +1,13 @@
+Missale Parisiense, Abp. Charles-Gaspard-Guillaume de Vintimille du Luc, Paris, 1738 (USUARIUM 7371)
+
+language:   la
+printed:    1738
+attests:    parisiense-vintimille-1738 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Catalogued in USUARIUM 7371 and staged as french-local-round2:paris1738.
+
+rights basis:
+1738 printing, public domain.

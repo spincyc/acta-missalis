@@ -1,0 +1,14 @@
+parasceve.orationes.pro-iudaeis-invitatorium
+
+The state of this unit after this act is NOT ESTABLISHED.
+It is not carried forward from the inherited state, because carrying it
+forward would assert that nothing changed.
+
+The witnesses differ and the act is not established. The pre-1955 books print
+`Oremus et pro perfidis Judaeis` (missale-romanum-later-composite-pre-1955-body 36442, pustet-1862
+32769-32770); the 1962 witness prints `Oremus et pro Iudaeis` under a numbered
+title `8. PRO CONVERSIONE IUDAEORUM` (benziger-iuxta-typicam-1962 39247, 39252),
+and a whole-file search of it for `perfid` returns nothing. The removal is
+commonly attributed to John XXIII in 1959; no instrument for it was found in
+this corpus and none is asserted from memory, so no station carries it and the
+unit's state after this act is not established rather than assumed unchanged.

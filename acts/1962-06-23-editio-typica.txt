@@ -1,0 +1,99 @@
+The 1962 typical edition carries the reform and the new code
+
+station:    promulgated
+instrument: Decree Novo rubricarum corpore, promulgating the typical edition of the Missale Romanum of 1962
+authority:  John XXIII, through the Sacred Congregation of Rites
+date:       1962-06-23 (day)
+kind:       promulgation
+line:       typica
+citation:   Sacred Congregation of Rites, Novo rubricarum corpore, 23 June 1962, printed in the front matter of the Vatican typical edition, at page 2 of the CMAA facsimile registered as artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf.
+instrument: cited-externally
+read from:  ocr-only
+edge:       act-states-it
+locus:      1962-missale-romanum-cmaa at page 2 of the facsimile PDF, where the decree Novo rubricarum corpore is printed entire; benziger-iuxta-typicam-1962 OCR, Holy Week at lines 34462-43654.
+
+why this edge:
+Two lines of descent on the Roman line: the 1955–1957 Holy Week restoration (Maxima redemptionis 1955 as clarified by Declaratio 1956 and Ordinationes 1957) and the 1960 Code of Rubrics (Rubricarum instructum). Neither alone accounts for the 1962 typical book.
+
+why this row was amended:
+`attested_in` NAMED ONLY A SUBSTITUTE. The base slice recorded this act as
+attested in `benziger-iuxta-typicam-1962` -- a New York printing declared to
+conform to the typical edition -- while the act's own `citation` field cited the
+Vatican typical edition itself, by artifact id, at page 2 of the CMAA facsimile.
+The corroborating witness was named and the controlling one was not, and the
+reason it was not is that until this slice registered
+`1962-missale-romanum-cmaa` above there was no row to name. That is the same
+defect `5420ea2e7` found for the English on 2026-08-01 and `0032bd735` closed for
+it on 2026-08-02; the Latin half of it stood until now.
+
+THE BENZIGER IS KEPT AND IS NOT DEMOTED. It attests the same act at one remove,
+through the conformity declaration its own row records, and it is the second scan
+every corroboration in this repository runs against. What changes is that the
+controlling witness now stands first and the record no longer names only the
+substitute.
+
+WHY THIS IS AN AMENDMENT HERE AND NOT AN EDIT THERE. The witness row belongs to
+this slice: the base slice's `evidence` states in terms that nothing in it has
+been read against a page image and that no row of it claims `page-image`, and
+that is still true of it. An act in the base naming a witness only this file
+carries would be a reference that resolves in the merged history and dangles in
+the narrower one, so the reference is made where both ends stand.
+
+NOTHING ELSE ABOUT THE ACT MOVES. `read_from` stays `ocr-only`, because the
+decree at page 2 was read in the facsimile's OCR text layer and not off the page
+-- the base slice quotes it with the recognition damage intact -- and the day,
+the authority, the parentage, the reception basis and the effect are as the base
+recorded them.
+
+why these parents converge:
+The merge is drawn because reception from both sides is visible in the 1962 book itself.
+
+From the 1955–1957 Holy Week side: Ordinationes et declarationes (1 February 1957, AAS 49:91-95) carries forward section 9 of Maxima redemptionis (1955) fixing the Easter Vigil at midnight, which appears word for word in the 1962 Missal (aas-47-1955 51915-51921; benziger-iuxta-typicam-1962 40203-40212), together with the 1956–1957 Triduum rubrical clarifications integrated into the 1962 Holy Week rubrics.
+
+From the 1960 side: the Code of Rubrics is printed entire in the same book's front matter (benziger-iuxta-typicam-1962 1276, with Novo rubricarum corpore at 1235-1272 and CMAA facsimile p. 2), and its renaming of the Introit is carried into the Palm Sunday propers at 35155.
+
+on the missing instrument:
+CORRECTED 2026-08-01. This station carried `act_citation = "not-found"` from the
+day it was drawn until the missal acquisition audit read the decree. The
+correction, and why the error was made, are both worth keeping.
+
+THE DECREE EXISTS AND HAS NOW BEEN READ, at page 2 of the Vatican typical
+edition, in the exact facsimile this repository already had registered. Opening,
+with the OCR damage of that text layer reproduced (`rubricanim`, `i960`):
+
+  DECRETUM
+  Novo rubricanim corpore, a Summo Pontifice Ioanne XXIII, Motu proprio
+  << Rubricarum instructum >> diei 23 iulii anno i960 approbato posteroque die
+  a Sacra Rituum Congregatione promulgato, vix fieri non potuit quin eadem
+  Sacra Rituum Congregatio novam Missalis romani editionem, ad dictum
+  rubricarum codicem plane accommodatam, pararet.
+
+Operative clause: `hinc est quod praesens Vaticana Missalis romani editio uti
+<< typica >> declaratur`. Dateline: `Romae, ex aedibus Sacrae Rituum
+Congregationis, die 23 iunii 1962`, subscribed `A. M. Card. LARRAONA, S. R. C.
+Praefectus` and `Henricus Dante, S. R. C. a secretis`.
+
+So the incipit `Novo rubricarum corpore`, which this file expressly declined to
+promote because it was known only from a report, is now read from the book.
+
+WHY THE ERROR WAS MADE, because it is instructive and not careless. This
+tracer's corpus is seven Internet Archive OCR text layers, and its 1962 witness
+is the BENZIGER printing, which carries a New York imprimatur and not the
+Vatican decree. The statement `only three occurrences of DECRETUM in 136,068
+lines` was true of that scan. What was false was recording the result in a field
+that reads as a claim about the repository -- because the repository held the
+decree, in a passage record dated 2026-07-25, six days before this file was
+written:
+`passage.catholic-church.missale-romanum.vatican-typica-1962.decretum-sacrae-rituum-congregationis-1962`,
+states `verified`, locus `front matter, artifact PDF p. 2`.
+
+Two records of one fact, in one tree, never compared. guidance/the-shape.md
+section 2. `act_citation` is `cited-externally` rather than `cited-in-corpus`
+because the decree stands in the Vatican typical edition, which is not a witness
+of this file's corpus; the corpus is unchanged and its own negative result
+stands as reported.
+
+effect:
+Carries the 1955 reform into the typical edition.
+
+effect established: yes

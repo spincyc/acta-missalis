@@ -1,0 +1,24 @@
+The rubrics are reduced to a simpler form
+
+station:    promulgated
+instrument: Decretum generale De rubricis ad simpliciorem formam redigendis
+authority:  Sacred Congregation of Rites
+date:       1955-03-23 (day)
+kind:       rubrical-code
+line:       typica
+citation:   Sacred Congregation of Rites, De rubricis ad simpliciorem formam redigendis, 23 March 1955, AAS 47 (1955), pp. 218–224; commencement 1 January 1956 at p. 219.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+locus:      Complete published act at AAS 47 (1955), printed/PDF pp. 218–224, image-inspected 2026-10-20; p. 225 is outside the act. Exact artifact: artifact.holy-see.acta-apostolicae-sedis.volume-47-1955.vatican-ocr-pdf-87faf821.
+
+why this edge:
+It simplifies the rubrics of the books the 1920 typical edition carried.
+
+effect:
+No departure in this slice.
+
+on that effect:
+The complete published act was image-inspected on 2026-10-20. Its five titles cover general norms, calendar, commemorations, Breviary and Missal; title V at p. 224 prescribes the Missal changes. Approval on 23 March 1955 and commencement on 1 January 1956 are separate dates. No departure is newly encoded in this slice, and complete operational-Missal or prayer-by-prayer before/after reconstruction remains open.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Leo XIII re-establishes the Catholic Patriarchate of Alexandria of the Copts
+
+station:    promulgated
+instrument: Litterae Apostolicae Christi Domini (ASS 28 [1895–1896], pp. 256–260)
+authority:  Pope Leo XIII
+date:       1895-11-26 (day)
+kind:       apostolic-letter
+line:       alexandrian-coptic
+citation:   https://www.vatican.va/content/leo-xiii/la/apost_letters/documents/hf_lxiii_apl_18951126_christi-domini.html; ASS 28 (1895–1896), pp. 256–260.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `alexandrian-coptic` following `coptic-quemadmodum-ingenti-1741` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

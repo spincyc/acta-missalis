@@ -1,0 +1,19 @@
+Synod of Diamper orders suppression of Theodore/Nestorius and Latinization of Qurbana
+
+station:    promulgated
+instrument: Synod of Diamper, Session V decrees on the Mass/Qurbana (20-26 June 1599; printed by Gouveia 1606)
+authority:  Archbishop Aleixo de Menezes of Goa (canonical validity disputed by Thaliath 1958 / Nedungatt 2001)
+date:       1599-06-26 (day)
+kind:       diocesan-synod
+line:       east-syriac-malabar
+citation:   Michael Geddes, History of the Church of Malabar... Synod of Diamper (1694; archive.org historyofchurcho00gedd), Session V; critically qualified by Roz (1603), Thaliath (1958), and Nedungatt (2001).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Earliest major Catholic legislative act reshaping the Malabar Qurbana; pre-Diamper East Syriac manuscript Vat. sir. 66 (1529/added leaves) stands prior to Diamper.
+
+effect:
+Suppresses the Anaphoras of Theodore and Nestorius, imposes Western Institution wording and doctrinal corrections on Addai and Mari, and aligns rubrics to Tridentine norms (noting Menezes's post-synodal interpolations attested by Roz).
+
+effect established: not established

@@ -1,0 +1,20 @@
+Pope Clement IV confirms Humbert's Dominican liturgy by the bull Consurgit in nobis
+
+station:    promulgated
+instrument: Papal bull Consurgit in nobis (7 July 1267)
+authority:  Pope Clement IV, at the petition of Blessed John of Vercelli, sixth Master General
+date:       1267-07-07 (day)
+kind:       promulgation
+line:       praedicatorum
+citation:   Pope Clement IV, bull Consurgit in nobis, 7 July 1267, documented in Bonniwell, A History of the Dominican Liturgy (https://archive.org/details/historyofdominic00bonn).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Consurgit in nobis explicitly confirms the unified liturgy established by Humbert of Romans and approved by the Order's General Chapters, forbidding alteration without papal permission.
+
+effect:
+No unit departure in this slice. Grants formal apostolic confirmation to the unified Dominican liturgy, later grounding its 200-year antiquity exemption under Quo primum (1570).
+
+effect established: not established

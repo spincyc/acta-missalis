@@ -1,0 +1,13 @@
+Great Arabic Euchologion (Jerusalem: Franciscan Press, 1865)
+
+language:   Arabic / Greek (ar, grc)
+printed:    1865
+attests:    melkite-jerusalem-1865 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `melkite-jerusalem-1865`.
+
+rights basis:
+Published 1865; pre-1929 United States public domain.

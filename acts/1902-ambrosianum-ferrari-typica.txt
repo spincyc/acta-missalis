@@ -1,0 +1,20 @@
+Cardinal Ferrari promulgates the 1902 typical edition of the Ambrosian Missal
+
+station:    promulgated
+instrument: Editio typica of the Missale Ambrosianum (Milan, 1902)
+authority:  Leo XIII and Andrea Carlo Cardinal Ferrari, Archbishop of Milan
+date:       1902 (year)
+kind:       promulgation
+line:       ambrosianum
+citation:   Missale Ambrosianum, editio typica (Milan: Agnelli, 1902), attested via Schuster's 21 March 1954 decree (ambrosian-1954-book PDF 9), Calloni 2019 p. 142, and Ward 1996 p. 243 n. 12 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1990/notitiae-32-(1996)/Notitiae-357-1996.pdf).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+The 1902 typical edition's official title explicitly recites the Pius IX restoration mandate ('ex decreto Pii IX P.M. restitutum, iussu S.S.D.N. Leonis PP. XIII recognitum, Andreae Caroli Cardinalis Ferrari Archiepiscopi auctoritate editum. Editio typica').
+
+effect:
+Establishes the modern preconciliar Ambrosian typical text prepared by Antonio Maria Ceriani; no unit departures encoded in this slice.
+
+effect established: not established

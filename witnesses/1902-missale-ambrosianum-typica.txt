@@ -1,0 +1,13 @@
+Missale Ambrosianum, editio typica (Cardinal Andrea Carlo Ferrari), Milan: Agnelli, 1902
+
+language:   la
+printed:    1902
+attests:    ambrosianum-ferrari-typica-1902 (scholarly-attestation)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Attested via Schuster's 1954 censor certificate, Calloni 2019 p. 142, and Ward 1996 p. 243 n. 12.
+
+rights basis:
+A 1902 archdiocesan printing; no direct 1902 scan acquired.

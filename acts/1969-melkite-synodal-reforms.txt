@@ -1,0 +1,20 @@
+Melkite Holy Synod enacts Divine Liturgy renewal and abbreviation decrees (1969–1972)
+
+station:    promulgated
+instrument: Synodal Divine Liturgy Reform Decrees (following Harissa 1956; 1969, 1970, 1972)
+authority:  Melkite Greek Catholic Holy Synod
+date:       1969 (year)
+kind:       patriarchal-synod-decree
+line:       byzantine-melkite
+citation:   Harissa 1956 and Melkite Synodal decrees of 1969 (effective 1970), 1970, and 1972 (eastern-expansion-2026-11:melkite-reforms-1956-1972).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Inaugurates official post-Harissa/Vatican II Melkite synodal revision of the Divine Liturgy.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

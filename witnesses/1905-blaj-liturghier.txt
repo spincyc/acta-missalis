@@ -1,0 +1,13 @@
+Liturghier (Blaj, 1905)
+
+language:   Romanian (ro)
+printed:    1905
+attests:    romanian-blaj-1905 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `romanian-blaj-1905`.
+
+rights basis:
+Published 1905; pre-1929 United States public domain.

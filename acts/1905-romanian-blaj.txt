@@ -1,0 +1,29 @@
+Blaj 1905 Liturghier moderates the 1870 Latinizing vocabulary
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1905-blaj-liturghier
+date:       1905 (year)
+kind:       printing
+line:       byzantine-romanian-blaj
+citation:   Blaj 1905 Liturghier, romanian-blaj:1905-revision.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Moderates extreme Latinizing terminology introduced in the 1870 Blaj edition (Bălan 1915, p. 146).
+
+why this is a distinct edition:
+Blaj 1905 Liturghier (romanian-blaj:1905-revision): distinct moderated revision.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

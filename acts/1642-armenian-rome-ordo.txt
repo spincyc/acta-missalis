@@ -1,0 +1,19 @@
+Propaganda Fide authorizes and prints the bilingual Ordo divinae missae Armenorum with Western-form Creed
+
+station:    promulgated
+instrument: Review certificates and imprimaturs prefixed to Ordo divinae missae Armenorum (Rome: Propaganda Fide, 1642)
+authority:  S.C. de Propaganda Fide (review certificate of Vincentius Riccardus, 6 May 1636, and two Roman imprimaturs)
+date:       1642 (year)
+kind:       curial-imprimatur
+line:       armenian-catholic
+citation:   https://books.google.com/books?id=ct5lAAAAcAAJ, title PP5, review certificate PP7 (6 May 1636), Molino certificate PP8, imprimaturs PP9.
+instrument: cited-in-corpus
+read from:  not-read
+
+why this is a root:
+Earliest Roman Armenian Catholic liturgical print; whole-book exemplar descent is unestablished.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Master General Xavierre issues the revised Dominican missal of 1603
+
+station:    promulgated
+instrument: Promulgation letter of 17 February 1603 issuing the revised Dominican Missal (Rome: Ciacconi apud Vulliettum, 1603)
+authority:  Jerónimo Xavierre of Saragossa, Master General of the Order of Preachers
+date:       1603-02-17 (day)
+kind:       revision
+line:       praedicatorum
+citation:   BSB bsb10164238 (https://www.digitale-sammlungen.de/en/view/bsb10164238), title canvas 7, front matter canvases 9–11, and Suscepimus Deus pp. 263–264 (canvases 333–334); letter date 17 February 1603 verified in latin-uses.json.
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Xavierre's letter of 17 February 1603 directly follows and executes Clement VIII's brief of 2 April 1602, both printed together at the front of the 1603 Rome edition (BSB bsb10164238 canvases 9–11).
+
+effect:
+No unit departure installed in this act tree. Bounded collation in latin-uses.json confirms Suscepimus Deus already moved to Dominica sexta post octavas Trinitatis with collect Largire nobis and Luke 16 Gospel in 1603 (prior to the distinct 1604 setting).
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale iuxta ritum sacri ordinis Praedicatorum S. P. N. Dominici sub Hieronymo Xavierre recognitum, Rome: Alfonso Ciacconi apud Carolum Vulliettum, 1603
+
+language:   la
+printed:    1603
+attests:    praedicatorum-xavierre-1603 (title-brief-and-bounded-formularies)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+BSB bsb10164238 title canvas 7 (Rome 1603), Clement VIII brief of 2 April 1602 and Xavierre letter of 17 February 1603 at canvases 9–11, and Suscepimus Deus at pp. 263–264 (canvases 333–334) inspected.
+
+rights basis:
+A seventeenth-century printing.

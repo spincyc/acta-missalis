@@ -1,0 +1,20 @@
+Cardinal Schuster approves the 1954 fifth post-typical printing with adapted appendix
+
+station:    promulgated
+instrument: Archiepiscopal decree approving the fifth post-typical edition and adapted appendix of Masses
+authority:  Ildefonso Cardinal Schuster, Archbishop of Milan
+date:       1954-03-21 (day)
+kind:       promulgation
+line:       ambrosianum
+citation:   Ildefonso Cardinal Schuster, decree dated 21 March 1954, printed in Missale Ambrosianum, editio quinta post typicam (Milan: Daverio, 1954), PDF 9 (https://archive.org/details/missale-ambrosianum-1954).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Schuster's decree (directly image-inspected on PDF 9 of the 1954 Daverio Missal) cites the censor's certificate of conformity to the 1902 typical edition and approves an adapted appendix of Masses for certain congregations.
+
+effect:
+Conformed printing of 1902 typical text plus approved congregation appendix; no unit departures encoded in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Ambrosianum, editio quinta post typicam, Milan: Daverio, 1954
+
+language:   la
+printed:    1954
+attests:    ambrosianum-schuster-1954 (decree-printed-in-book)
+read from:  page-image
+rights:     restricted
+
+why it attests that act:
+Prints Cardinal Schuster's decree dated 21 March 1954 on PDF 9 (directly viewed in ambrosian.json).
+
+rights basis:
+Modern 1954 book with unresolved rights; research-only inspection, no liturgical text reproduced.

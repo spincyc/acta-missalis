@@ -1,0 +1,29 @@
+Third Blaj Romanian Cyrillic Dumnezeeştile Liturghii printing
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1807-blaj-liturghii
+date:       1807 (year)
+kind:       printing
+line:       byzantine-romanian-blaj
+citation:   Dumnezeeştile Liturghii (Blaj, 1807), BCU Cluj BRV 721.
+instrument: none-claimed
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+Explicitly identified as the third Blaj Cyrillic printing succeeding 1756 and 1775.
+
+why this is a distinct edition:
+BCU Cluj BRV 721 (Blaj, 1807): distinct third Cyrillic Blaj printing.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Dumnezeeştile Liturghii, 3rd printing (Blaj, 1807; BRV 721)
+
+language:   Romanian (ro)
+printed:    1807
+attests:    romanian-blaj-1807 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `romanian-blaj-1807`.
+
+rights basis:
+Published 1807; pre-1929 United States public domain.

@@ -1,0 +1,32 @@
+The final Marian Sarum missal is printed at London (Kingston & Sutton)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1557-missale-sarum-londini
+date:       1557 (year)
+kind:       printing
+line:       sarum
+citation:   STC 16219; London: John Kingston & Henry Sutton, 1557 (https://archive.org/download/bim_early-english-books-1475-1640_missale-ad-vsum-ecclesie_liturgies-latin-rite-mis_1557/bim_early-english-books-1475-1640_missale-ad-vsum-ecclesie_liturgies-latin-rite-mis_1557.pdf).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both Marian editions declare the Use of Sarum; 1557 London succeeds 1555 Paris as the final Sarum missal printed in England.
+
+what each book declares its use to be:
+1555 Paris print declares 'Missale ad usum ecclesie Sarisburiensis'; 1557 London folio declares 'Missale ad usum insignis ecclesie Sarisburiensis' (London: John Kingston & Henry Sutton, STC 16219).
+
+why this is a distinct edition:
+London 1557 folio printed by John Kingston and Henry Sutton (STC 16219 — woodcuts linked to John Day's circle, but imprinted by Kingston & Sutton; last pre-Reformation missal printed in England), distinct from 1554 and 1555.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

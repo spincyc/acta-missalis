@@ -1,0 +1,13 @@
+Missale ad usum insignis ecclesie Sarisburiensis, London: John Kingston & Henry Sutton, 1557 (STC 16219)
+
+language:   la
+printed:    1557
+attests:    sarum-londini-1557 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Digitized 1557 London Marian folio surrogate (STC 16219, Kingston & Sutton) tracked in british-irish-2026-10-20.json.
+
+rights basis:
+1557 printing, public domain.

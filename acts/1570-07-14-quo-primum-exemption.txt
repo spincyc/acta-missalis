@@ -1,0 +1,33 @@
+Quo primum excepts the uses above two hundred years old
+
+station:    promulgated
+instrument: Apostolic constitution Quo primum tempore, exempting clause
+authority:  Pius V
+date:       1570-07-14 (day)
+kind:       exemption
+line:       exempt-uses
+citation:   Pius V, Quo primum tempore, 14 July 1570, exempting clause.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      pustet-1862 OCR lines 189-198, 231
+
+why this edge:
+The same instrument, on the same day. The clause is drawn as a separate station
+because it is what makes the other uses a line rather than an absence, and
+because everything on that line descends from the exception and not from the
+general command.
+
+quoted:
+nisi  ab  ipsa  prima  institutione  a  Sede  Aoostolica  apj)robata,  vel
+coDsnetudine,  q^uae,  vel  ipsa  institutio  super  (fucentos  annos  Missarura
+celebrandarum  ra  eisdem  Ecclesiis  assidue  observata  sit:  a  quibus,  ut
+[...]
+praefatam  celebrandi  constitutionem,  vel  consuetudinem  nequacpiam  aufe-
+rimus
+
+effect:
+Creates the parallel lines. Nothing in this tracer attaches to it, because no
+witness to any exempted use is in this corpus.
+
+effect established: yes

@@ -1,0 +1,20 @@
+Rome confirms the postconciliar O.Carm. Latin Proprium Missarum
+
+station:    promulgated
+instrument: Confirmation Prot. n. 864/72 (17 September 1972) of the O.Carm. Latin Proprium Missarum (supplemented 25 October 1973, Prot. n. 1454/73)
+authority:  Sacred Congregation for Divine Worship
+date:       1972-09-17 (day)
+kind:       promulgation
+line:       carmelitarum
+citation:   Notitiae 8 (1972), p. 358 (PDF p. 20), Prot. n. 864/72 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-078-1972.pdf) and Notitiae 10 (1974), p. 85, Prot. n. 1454/73 (inspected in permissions-batch4-2026-10-21).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Directly implements the proper-celebration reserve stated in the 4 July 1972 adoption decree (Prot. n. 863/72) and precedes the 1974 editio typica.
+
+effect:
+No unit departure installed in this slice. Establishes the postconciliar O.Carm. Latin Mass proper attached to the Roman Missal.
+
+effect established: not established

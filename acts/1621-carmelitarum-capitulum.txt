@@ -1,0 +1,26 @@
+A general chapter and the Prior General restore the Carmelite missal
+
+station:    promulgated
+instrument: Decree of the General Chapter, with the order of the Prior General, restoring the missal to the prescript of the Order's Breviary
+authority:  The General Chapter of the Carmelites, and Sebastiano Fantoni of Rome, Prior General
+date:       1621 (year)
+kind:       revision
+line:       carmelitarum
+citation:   Printed on the book's title page and transcribed in the Internet Archive
+catalogue record for bub_gb_PUEgJFAvalgC: `Capituli Generalis decreto, ad
+praescriptum Breuiarij eiusdem Ordinis auctoritate apostolica approbati,
+restitutum. Et reuerendissimi prioris generalis magistri Sebastiani Fantoni
+Romani iussu` [verified].
+
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+locus:      Title and bounded selected source pages independently inspected; exact loci, hashes and normalization are retained by passage.carmelite-order.missale.1621-venice-giunta.october-05-calendar-entry. This is not complete-book collation.
+
+why this edge:
+Both stations are of the Carmelite use and this is their order; the 1621 book does not name the 1574 printing.
+
+effect:
+No text departure is installed in this recovered act tree. A bounded selected calendar row is now independently transcribed and compared in the separate book-stage and text-corpus projections.
+
+effect established: not established

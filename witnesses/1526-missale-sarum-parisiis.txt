@@ -1,0 +1,13 @@
+Missale ad usum insignis et praeclarae ecclesiae Sarum, Paris: François Regnault, 30 October 1526 (STC 16205; ed. Dickinson 1861–1883)
+
+language:   la
+printed:    1526
+attests:    sarum-parisiis-1526 (critical-edition-of-the-use)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Edited as the primary base text in F. H. Dickinson's Burntisland critical edition (1861–1883).
+
+rights basis:
+1526 print and 1861–1883 critical edition, both public domain.

@@ -1,0 +1,32 @@
+François Regnault prints the 1526 Paris quarto Sarum missal (Dickinson base text)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1526-missale-sarum-parisiis
+date:       1526-10-30 (day)
+kind:       printing
+line:       sarum
+citation:   STC 16205; Paris: François Regnault, 30 October 1526 (die penultima mensis Octobris), edited in F. H. Dickinson, Missale ad usum insignis et praeclarae ecclesiae Sarum (Burntisland, 1861–1883; https://archive.org/details/missaleadusumin00cathgoog).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both editions declare the Use of Sarum; 1526 represents the mature pre-Reformation Paris quarto selected by F. H. Dickinson as primary base text.
+
+what each book declares its use to be:
+1497 Rouen folio declares 'Missale secundum vsum ecclesie Sarum Anglicane'; 1526 Paris quarto declares 'Missale ad usum insignis et praeclarae ecclesiae Sarum' (STC 16205).
+
+why this is a distinct edition:
+Paris quarto completed 30 October 1526 by François Regnault (STC 16205), distinct in printer, city, format, and year from 1497 Rouen and serving as base text of Dickinson's Burntisland critical edition (1861–1883).
+
+effect:
+No departure read in this slice.
+
+effect established: not established

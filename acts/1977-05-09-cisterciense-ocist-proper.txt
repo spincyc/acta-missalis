@@ -1,0 +1,20 @@
+Rome confirms the postconciliar O.Cist. Latin Mass proper published in 1983
+
+station:    promulgated
+instrument: Confirmation Prot. CD 452/77 (9 May 1977) of O.Cist. Missae propriae and Lectionarium (published Rome, 1983, shared with OCSO)
+authority:  Sacred Congregation for the Sacraments and Divine Worship (for the Order of Cistercians, O.Cist.)
+date:       1977-05-09 (day)
+kind:       promulgation
+line:       cisterciense
+citation:   Notitiae 19 (1983), no. 203, printed p. 329 (PDF p. 43) (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-19-%281983%29/Notitiae-203-1983.pdf) and 1998 shared Latin Ritual p. 85 (https://win.ocist.org/pdf/LAT_RITUALE_1998.pdf), inspected in ocso-next.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Common Observance (O.Cist.) proper confirmation standing parallel to OCSO's 1975 proper confirmation after the joint 8 June 1971 Ordo particularities reply.
+
+effect:
+No unit departure installed in this slice. Confirms the O.Cist. proper printed in Rome in 1983 as the shared Cistercian Missae propriae.
+
+effect established: not established

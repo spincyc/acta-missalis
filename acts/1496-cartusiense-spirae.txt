@@ -1,0 +1,28 @@
+The Carthusian missal is printed at Speyer
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1496-missale-cartusiense-spirae
+date:       1496 (year)
+kind:       printing
+line:       cartusiense
+citation:   See the witness record 1496-missale-cartusiense-spirae for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The earliest Carthusian printing located anywhere in this pull, and the record starts here.
+
+why this is a distinct edition:
+Peter Drach the Middle's printing for Henrick Eckert van Homberch, [1496], 278 leaves. It is at the Bavarian State Library and on no other repository searched here.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Cartusiense, [Speyer]: Peter Drach the Middle for Henrick Eckert van Homberch, [1496]
+
+language:   la
+printed:    1496
+attests:    cartusiense-spirae-1496 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, the earliest Carthusian missal located anywhere in this pull.
+
+rights basis:
+A fifteenth-century printing.

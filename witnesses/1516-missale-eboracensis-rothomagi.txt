@@ -1,0 +1,13 @@
+Missale ad usum celeberrime ecclesie Eboracensis, Rouen: Pierre Olivier for John Gachet, 1516 (STC 16221)
+
+language:   la
+printed:    1516
+attests:    eboracensis-rothomagi-1516 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Collated in Henderson 1874 (Surtees Society 59) and registered in USUARIUM Origin 324.
+
+rights basis:
+1516 printing, public domain.

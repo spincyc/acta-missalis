@@ -1,0 +1,32 @@
+The second York missal is printed at Rouen (Pierre Olivier for John Gachet)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1516-missale-eboracensis-rothomagi
+date:       1516 (year)
+kind:       printing
+line:       eboracensis
+citation:   STC 16221; Rouen: Pierre Olivier for John Gachet, 1516; USUARIUM Origin 324 (https://usuarium.elte.hu/origin/324/view) and Henderson, Surtees Society 59 (1874).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both editions declare the Use of York; 1516 introduces monthly calendar notices and rearranges rubrical tracts relative to c. 1509 in Henderson 1874.
+
+what each book declares its use to be:
+c. 1509 Violette folio declares 'Missale secundum usum ecclesie Eboracensis'; 1516 Olivier/Gachet edition declares 'Missale ad usum celeberrime ecclesie Eboracensis' (STC 16221).
+
+why this is a distinct edition:
+Rouen 1516 edition printed by Pierre Olivier for John Gachet (STC 16221), distinct in printer, publisher, year, calendar notices, and rubrical arrangement from c. 1509 and 1517.
+
+effect:
+No departure read in this slice; calendar and rubrical differences against c. 1509 are documented in eucharistic-stages/latin-uses.json via Henderson 1874.
+
+effect established: not established

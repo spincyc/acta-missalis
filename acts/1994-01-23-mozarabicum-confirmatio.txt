@@ -1,0 +1,20 @@
+Rome gives final approval to the completed Latin Missale Hispano-Mozarabicum
+
+station:    promulgated
+instrument: Final approval of the Latin text of the Missale Hispano-Mozarabicum (Prot. CD 763/92, with Prot. 203/86)
+authority:  John Paul II, through the Congregation for Divine Worship and the Discipline of the Sacraments
+date:       1994-01-23 (day)
+kind:       confirmation
+line:       mozarabicum
+citation:   Congregation for Divine Worship and the Discipline of the Sacraments, approval of 23 January 1994, Prot. CD 763/92 (with Prot. 203/86), in Notitiae 30 (1994), p. 325 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1990/notitiae-30-%281994%29/Notitiae-335-336-1994.pdf) and Notitiae 31 (1995), p. 342 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1990/notitiae-31-%281995%29/Notitiae-347-1995.pdf).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Notitiae 30 (1994), p. 325 pairs CDW confirmation Prot. CD 763/92 (25 February 1994, Tomus II) directly with the 29 June 1988 confirmation Prot. 203/86 (Tomus I).
+
+effect:
+Completes final Roman approval of the two-tome Latin Missale Hispano-Mozarabicum (1991/1994) and Liber Commicus; no unit departures encoded in this slice.
+
+effect established: not established

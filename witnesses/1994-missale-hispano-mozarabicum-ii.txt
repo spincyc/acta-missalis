@@ -1,0 +1,13 @@
+Missale Hispano-Mozarabicum, Tomus II (Proprium de sanctis & complementary corpus), CEE / Archdiocese of Toledo, Barcelona, 1994
+
+language:   la
+printed:    1994
+attests:    mozarabicum-confirmatio-1994 (official-journal-notice)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Attested via Notitiae 30 (1994) p. 325, 31 (1995) p. 342, and 32 (1996) p. 765 (inspected in mozarabic.json).
+
+rights basis:
+Modern 1994 copyrighted liturgical edition; bibliographic and official-journal metadata only.

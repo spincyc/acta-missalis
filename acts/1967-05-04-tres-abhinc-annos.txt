@@ -1,0 +1,21 @@
+Tres abhinc annos permits an audible Roman Canon and simplifies Mass gestures
+
+station:    promulgated
+instrument: Second Instruction Tres abhinc annos (4 May 1967) and implementing Variationes (18 May 1967)
+authority:  Sacred Congregation of Rites and Consilium
+date:       1967-05-04 (day)
+kind:       instruction
+line:       typica
+citation:   Sacred Congregation of Rites and Consilium, Tres abhinc annos, 4 May 1967, in AAS 59 (1967), pp. 442-448 (registered edition volume-59-1967), and Variationes (18 May 1967) in Notitiae 3, no. 30 (1967), pp. 195-211 (inspected in roman.json).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+locus:      AAS 59 (1967), pp. 442-448; Notitiae 3 (1967), pp. 195-211 (inspected in roman.json).
+
+why this edge:
+Further revises the 1965 transitional Order of Mass; implementing Variationes in Ordinem Missae inducendae (18 May 1967, Notitiae 3 [1967] pp. 195-211) print synoptic 1965 vs. 1967 columns.
+
+effect:
+Permits audible Canon in Masses with the people, reduces genuflections/signs of the cross, and places the blessing before the dismissal.
+
+effect established: yes

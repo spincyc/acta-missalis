@@ -1,0 +1,20 @@
+Pope Francis erects the Eparchy of St. Nicholas of Ruski Krstur for Byzantine Catholics in Serbia
+
+station:    promulgated
+instrument: Holy See Bollettino 0906/01976 elevating the Apostolic Exarchate in Serbia to Eparchy of St. Nicholas of Ruski Krstur
+authority:  Pope Francis
+date:       2018-12-06 (day)
+kind:       papal-elevation
+line:       byzantine-croatia-serbia
+citation:   Holy See Press Office Bollettino 0906/01976, 6 December 2018.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Elevates the Serbian daughter jurisdiction (separated from Križevci in 2003) to full eparchial status.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,32 @@
+Gregorio de Gregoriis prints the 1519 Venetian Missale Aquileiense
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1519-missale-aquileiense-gregoriis
+date:       1519-09-15 (day)
+kind:       printing
+line:       aquileiense
+citation:   LILLIT/ICCU CNCE002271 (https://lillit.share-family.org/lillit/resource?uri=89480) and USUARIUM 6910 (https://usuarium.elte.hu/book/6910/view).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both Venetian printings declare the rite of the Church of Aquileia, and 1519 follows 1517 in chronological order without asserting direct copy-text setting.
+
+what each book declares its use to be:
+1517 declares Missale iuxta ritum almae Aquileiensis ecclesiae (BSB Res/4 Liturg. 393); 1519 declares Missale Aquileiensis ecclesiae (ICCU CNCE002271 / USUARIUM 6910).
+
+why this is a distinct edition:
+Venice printing by Gregorio de Gregoriis dated 15 September 1519 ([12]+308 leaves; ICCU CNCE002271 / USUARIUM 6910), distinct from the 1517 Pentius/Oswald and 1517 Liechtenstein Venetian editions.
+
+effect:
+No unit departure encoded in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Aquileiensis ecclesiae, Venice: Gregorio de Gregoriis, 15 September 1519
+
+language:   la
+printed:    1519
+attests:    aquileiense-1519 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this 15 September 1519 Venetian printing.
+
+rights basis:
+A 1519 printing; catalogue attestation only.

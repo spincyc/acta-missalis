@@ -1,0 +1,22 @@
+Later composite Missale Romanum: body 1951-1954, appendix 1970 or later
+
+language:   la
+printed:    assembled 1970 or later; body printed 1951-1954
+attests:    editio-typica-1920 (decree-printed-in-book)
+read from:  ocr-only
+rights:     unresolved
+artifact:   MissaleRomanum1920_djvu.txt, 123278 lines, 2918085 bytes
+source id:  artifact.catholic-church.missale-romanum.vatican-typica-1920.missale-romanum-1920-text-aa646196
+sha256:     aa6461961702b5cbae51460a7385f7a982c6f5a2649822d0bb8d5f13b6b387e0
+storage:    remote
+evidence:   structural-search-only
+target correspondence: unverified
+
+why it attests that act:
+The body reprints the DECRETUM APPROBATIONIS EDITIONIS TYPICAE VATICANAE at its head, so it witnesses the decree's words and the pre-1955 body it carries. Reprinting the decree does not identify the physical printing as the Vatican 1920 impression or establish exact correspondence with that target edition.
+
+rights basis:
+The canonical artifact record controls: these exact bytes combine a 1951-1954 body with a post-1970 appendix, are remote, and have rights_status unresolved. The public-domain status of the underlying 1920 edition does not clear the later composite artifact. No artifact words are published from this witness here.
+
+what was read:
+Holy Week is read only through the OCR body as a locator for headings, order, presence, and placement. The body retains pre-1955 Holy Week, but no reading is target-edition wording and no correspondence to an exact 1920 printing is claimed.

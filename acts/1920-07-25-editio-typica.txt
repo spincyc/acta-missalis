@@ -1,0 +1,43 @@
+The Vatican typical edition of 1920 is approved
+
+station:    promulgated
+instrument: Decretum approbationis editionis typicae Vaticanae
+authority:  Benedict XV, through the Sacred Congregation of Rites
+date:       1920-07-25 (day)
+kind:       promulgation
+line:       typica
+citation:   Sacred Congregation of Rites, Decretum approbationis editionis typicae Vaticanae, printed at the head of the 1920 Missale Romanum; the corpus records the promulgation as 25 July 1920.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      missale-romanum-later-composite-pre-1955-body OCR lines 7-60
+
+dateline as printed:
+Die 25 Julii 1920
+
+why this edge:
+The decree printed at the head of the edition states what it was made from and
+to: the Pontifical Commission instituted by Pius X on 2 July 1911, having
+prepared the typical edition of the Breviary approved 25 March 1914 to the norm
+of Divino afflatu and Abhinc duos annos, turned the same norms on the Missal.
+The edge therefore runs through the two acts it names, and not through any
+printing that happens to fall between 1634 and 1920.
+
+quoted for the edge:
+ad  normam  Bullae  Divino
+afflatu  et  Motu  Proprio  Abhinc  duos  an-
+nos  et  subsequentium  hujus  Sacrae  Con-
+gregationis  Decretorum,  concinnandam
+curavit
+
+effect:
+No departure in this slice has been established for it.
+
+on that effect:
+The decree's own account -- that the only innovation was what followed from
+recent prescriptions and from the Breviary's additions -- makes a Holy Week
+departure unlikely, but unlikely is not established, and nothing here was read
+unit by unit against the 1862 state to prove it. This act therefore stands with
+its Holy Week effect open rather than asserted empty.
+
+effect established: not established

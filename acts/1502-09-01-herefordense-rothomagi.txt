@@ -1,0 +1,28 @@
+The sole printed Hereford missal is printed at Rouen (Olivier & Mauditier for Jean Richard)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1502-missale-herefordense-rothomagi
+date:       1502-09-01 (day)
+kind:       printing
+line:       herefordense
+citation:   Missale ad usum percelebris ecclesiae Herfordensis, Rouen: Pierre Olivier & Jean Mauditier for Jean Richard, 1 September 1502; ed. W. G. Henderson (Leeds, 1874; https://archive.org/details/missaleadusumpe00churgoog).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The only printed edition of the Use of Hereford ever produced (Rouen: Pierre Olivier & Jean Mauditier for Jean Richard, 1 September 1502); medieval Hereford manuscripts (e.g., Whitchurch MS) are staged in eucharistic-stages/latin-uses.json.
+
+why this is a distinct edition:
+Sole printed Hereford Missal, Rouen 1 September 1502 (die vero prima mensis Septembris), edited in W. G. Henderson's 1874 Leeds critical edition.
+
+effect:
+No departure read in this slice; manuscript-to-1502 proper variants (Lent II Secret, St Dubricius) are recorded in eucharistic-stages/latin-uses.json.
+
+effect established: not established

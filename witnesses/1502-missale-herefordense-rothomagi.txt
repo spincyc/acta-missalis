@@ -1,0 +1,13 @@
+Missale ad usum percelebris ecclesiae Herfordensis, Rouen: Pierre Olivier & Jean Mauditier for Jean Richard, 1 September 1502 (ed. Henderson 1874)
+
+language:   la
+printed:    1502
+attests:    herefordense-rothomagi-1502 (critical-edition-of-the-use)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Sole printed Hereford Missal, reproduced and collated in W. G. Henderson's 1874 critical edition.
+
+rights basis:
+1502 printing and 1874 critical edition, both public domain.

@@ -1,0 +1,13 @@
+Missale Praemonstratense, Paris, 1578
+
+language:   la
+printed:    1578
+attests:    praemonstratense-parisiis-1578 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing.
+
+rights basis:
+A 1578 printing.

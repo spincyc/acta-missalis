@@ -1,0 +1,13 @@
+Missale Sanctae Lugdunensis Ecclesiae, Abp. Charles-François de Châteauneuf de Rochebonne, Lyon, 1737
+
+language:   la
+printed:    1737
+attests:    lugdunense-rochebonne-1737 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Registered in USUARIUM Origin 211 and western-eucharistic-books-timeline-v1.toml (western:lyon-1737-missal).
+
+rights basis:
+1737 printing, public domain.

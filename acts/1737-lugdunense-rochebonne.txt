@@ -1,0 +1,26 @@
+Archbishop Rochebonne promulgates a revised Lyon Missal
+
+station:    promulgated
+instrument: Archiepiscopal promulgation of the 1737 Missale Sanctae Lugdunensis Ecclesiae
+authority:  Archbishop Charles-François de Châteauneuf de Rochebonne of Lyon
+date:       1737 (year)
+kind:       revision
+line:       lugdunense
+citation:   USUARIUM Origin 211 (https://usuarium.elte.hu/origin/211/view); Catholic Encyclopedia, 'Lyons, Rite of' (https://www.newadvent.org/cathen/09472a.htm); tracked as western:lyon-1737-missal.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Revises the traditional post-Tridentine Lyonese printed missal lineage (intervening 1566 and 1620 Marquemont editions are staged in regional-variants.json).
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for lugdunense-rochebonne-1737 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+Introduced initial 18th-century Roman-leaning structural revisions into the Lyon Missal; leaf-level units not read in this slice.
+
+effect established: not established

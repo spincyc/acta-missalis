@@ -1,0 +1,10 @@
+parasceve.orationes.pro-iudaeis-oratio
+
+The state of this unit after this act is NOT ESTABLISHED.
+It is not carried forward from the inherited state, because carrying it
+forward would assert that nothing changed.
+
+Same case, same missing instrument. The 1962 witness prints `Omnipotens
+sempiterne Deus, qui Iudaeos etiam a tua misericordia non repellis`
+(benziger-iuxta-typicam-1962 39281-39284) where the pre-1955 books print `qui
+etiam judaicam perfidiam a tua misericordia non repellis`.

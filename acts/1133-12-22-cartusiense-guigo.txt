@@ -1,0 +1,19 @@
+Pope Innocent II confirms Guigo I's Consuetudines Cartusiae
+
+station:    promulgated
+instrument: Papal confirmation of 22 December 1133 approving Guigo I's Consuetudines Cartusiae
+authority:  Pope Innocent II, confirming Guigo I's Consuetudines Cartusiae (c. 1127)
+date:       1133-12-22 (day)
+kind:       promulgation
+line:       cartusiense
+citation:   Guigues Ier le Chartreux, Coutumes de Chartreuse, ed. Maurice Laporte, Sources Chrétiennes 313 (Paris: Cerf, 1984; https://sourceschretiennes.org/volume/sc-313); Archdale A. King, Liturgies of the Religious Orders (1955; https://archive.org/details/liturgiesofrelig00king).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Earliest legislative station on the Carthusian line: Guigo I's Consuetudines (c. 1121–1128) codified the unwritten customs of St. Bruno's hermitage (1084) and received formal papal confirmation on 22 December 1133.
+
+effect:
+No unit departure in this slice. Fixes the austere constitutional and liturgical discipline of the Carthusian Mass and Office.
+
+effect established: not established

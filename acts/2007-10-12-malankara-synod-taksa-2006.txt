@@ -1,0 +1,20 @@
+Syro-Malankara Synod promulgates revised Malayalam Taksa and concelebration rubrics
+
+station:    promulgated
+instrument: Holy Episcopal Synod Decision 5 (i-iii) and release of the 2006-approved Malayalam Taksa
+authority:  Syro-Malankara Fifth Ordinary Holy Episcopal Synod (9-12 October 2007)
+date:       2007-10-12 (day)
+kind:       synodal-decree
+line:       west-syriac-malankara
+citation:   Syro-Malankara Catholic Church official bulletin Vol. 3 No. 2, p. 40, Decision 5 (i-iii) (malankaracatholicchurch.in; authority act malankara-concelebration-2007).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+2006-2007 synodal revision succeeds the 1987 Takso as documented in eastern-expansion-2026-11.json.
+
+effect:
+Releases the 2006-approved revised Malayalam Taksa and legislates celebrant/concelebrant voice for institution/epiclesis and standing posture during intercessions.
+
+effect established: not established

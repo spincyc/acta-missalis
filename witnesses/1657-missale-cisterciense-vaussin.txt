@@ -1,0 +1,13 @@
+Missale Cisterciense juxta Romani recogniti correctionem, Paris: Sébastien Cramoisy, 1657 (FIDES 3755)
+
+language:   la
+printed:    1657
+attests:    cisterciense-vaussin-1655 (mandate-monitum-and-collated-ordinary)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+FIDES 3755 title (0005), Claude Vaussin mandate signed Paris 3 July 1655 reciting the May 1651 General Chapter (0007–0008), Monitum (0009), and Ordinary/Canon/calendar leaves collated in cistercian.json.
+
+rights basis:
+A seventeenth-century printing.

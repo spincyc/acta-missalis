@@ -1,0 +1,20 @@
+Abbot General Claude Vaussin mandates the 1657 Romanized Missale Cisterciense
+
+station:    promulgated
+instrument: Mandate of Abbot General Claude Vaussin signed at Paris, 3 July 1655, reciting the May 1651 General Chapter reform commission and printed in the 1657 Missale Cisterciense
+authority:  Abbot General Claude Vaussin, executing the May 1651 General Chapter commission (with papal confirmation under Alexander VII)
+date:       1655-07-03 (day)
+kind:       revision
+line:       cisterciense
+citation:   Missale Cisterciense juxta Romani recogniti correctionem (Paris: Sébastien Cramoisy, 1657), FIDES 3755 (https://digital.fides.org.pl/dlibra/publication/3978/edition/3755/content), mandate signed Paris 3 July 1655 at page-files 0007–0008 and Monitum at page-file 0009, inspected in cistercian.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1617 Paris printing on the Cistercian line; six bounded Ordinary, rubric, lectionary, and calendar revisions relative to 1606 are text-collated in cistercian.json.
+
+effect:
+No unit departure installed in this act tree. Overhauls the Confiteor, Orate fratres, offertory prayers, Holy Saturday Agnus rubric, post-Pentecost pericope numbering, and March calendar (six text-collated changes documented in cistercian.json).
+
+effect established: not established

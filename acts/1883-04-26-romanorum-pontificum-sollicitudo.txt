@@ -1,0 +1,24 @@
+Leo XIII mandates Ratisbon Medicean chant conformity in all new Roman Missals
+
+station:    promulgated
+instrument: SRC Decree Romanorum Pontificum sollicitudo (10/26 April 1883)
+authority:  Leo XIII, through the Sacred Congregation of Rites (decreed 10 April 1883, confirmed 26 April 1883)
+date:       1883-04-26 (day)
+kind:       rubrical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, Decree Romanorum Pontificum sollicitudo, 10 April 1883 / confirmed by Leo XIII 26 April 1883 (signed D. Card. Bartolinius & Laurentius Salvati), in Acta Sanctae Sedis 15 (1882-1883), pp. 507-510 (tracked repository edition 1898-acta-ass-015).
+instrument: cited-externally
+read from:  ocr-only
+edge:       line-order
+locus:      ASS 15 (1882-1883), printed pp. 507-510 (read directly in tracked historical.txt).
+
+dateline as printed:
+Et ita decrevit die 10 Aprilis 1883 ... die 26 eiusdem mensis et anni. D. CARD. BARTOLINIUS, PRAEFECTUS; Laurentius Salvati S. R. C. Secretarius.
+
+why this edge:
+Stands on the typica line immediately preceding the 1884 Ratisbon typical Missal, governing the chant notation of all new Missal editions.
+
+effect:
+Requires musical notations in all new editions of Roman Missals, Rituals, and Pontificals to conform to the Ratisbon edition.
+
+effect established: yes

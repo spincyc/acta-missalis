@@ -1,0 +1,29 @@
+Roman Propaganda Greek liturgical collection with three Byzantine Liturgies
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1738-rome-greek
+date:       1738-04 (month)
+kind:       printing
+line:       byzantine-roman-greek
+citation:   Ἀκολουθίαι τῶν ἀνωνύμων (April 1738), eastern:byz-greek-1738.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Early Roman Greek liturgical printing preceding the 1754 Propaganda Fide Euchologion revision.
+
+why this is a distinct edition:
+Google Books 9M7HYcUH61oC / eastern:byz-greek-1738 (April 1738): distinct pre-1754 Roman Greek service collection.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

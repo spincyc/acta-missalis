@@ -1,0 +1,13 @@
+Ἀκολουθίαι τῶν ἀνωνύμων (Rome, April 1738)
+
+language:   Greek (grc)
+printed:    1738-04
+attests:    greek-rome-1738 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `greek-rome-1738`.
+
+rights basis:
+Published 1738-04; pre-1929 United States public domain.

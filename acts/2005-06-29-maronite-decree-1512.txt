@@ -1,0 +1,20 @@
+Definitive eight-anaphora Kitab al-Quddas promulgated for exclusive use
+
+station:    promulgated
+instrument: Patriarchal Decree Prot. 1512/2005 (Bkerke, 29 June 2005)
+authority:  Patriarch Nasrallah Peter Sfeir (with Congregation for the Eastern Churches letter 381/2003 of 17 April 2005)
+date:       2005-06-29 (day)
+kind:       patriarchal-decree
+line:       west-syriac-maronite
+citation:   Patriarchal Decree Prot. 1512/2005 (Bkerke, 29 June 2005), viewed on PDF p. 4 of the 2012 approved English edition; confirmed by 2003-2006 Patriarchal Synod Text 12.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Decree 1512/2005 and the 2005 introduction expressly revise and supersede the 1992 edition following Congregation letter 381/2003.
+
+effect:
+Adds John Chrysostom and John Maron to the six 1992 anaphoras (including Sharar/Peter), orders use from First Sunday of November 2005, and forbids all other Mass books from 25 December 2005.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Parisiense, Bishop Pierre de Gondi, Paris, 1585 (USUARIUM 7366)
+
+language:   la
+printed:    1585
+attests:    parisiense-gondi-1585 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Catalogued in USUARIUM 7366 (tracked as western:french-paris-usuarium-7366).
+
+rights basis:
+1585 printing, public domain.

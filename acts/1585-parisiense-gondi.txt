@@ -1,0 +1,26 @@
+Bishop Pierre de Gondi promulgates the post-Tridentine Paris Missal preserving Quo primum exemption
+
+station:    promulgated
+instrument: Episcopal promulgation of the post-Tridentine Missale Parisiense (1585)
+authority:  Bishop Pierre de Gondi of Paris
+date:       1585 (year)
+kind:       revision
+line:       parisiense
+citation:   USUARIUM Origin 236 / Book 7366 (https://usuarium.elte.hu/origin/236/view); ASR study (https://journals.openedition.org/asr/pdf/5711); tracked as western:french-paris-usuarium-7366.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1481–1559 pre-Tridentine Paris printed continuum (USUARIUM 7347–7365) with a post-Tridentine episcopal edition preserving the Parisian rite after the 1583 royal Roman-adoption dispute.
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for parisiense-gondi-1585 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+Preserved the Parisian rite post-Trent with selective Tridentine rubrical accommodation; units not read in this slice.
+
+effect established: not established

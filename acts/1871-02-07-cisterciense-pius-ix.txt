@@ -1,0 +1,20 @@
+Pope Pius IX confirms the Cistercian liturgical books for both observances
+
+station:    promulgated
+instrument: Apostolic Brief Quae a sanctissimis (7 February 1871)
+authority:  Pope Pius IX
+date:       1871-02-07 (day)
+kind:       promulgation
+line:       cisterciense
+citation:   Pope Pius IX, Apostolic Brief Quae a sanctissimis, 7 February 1871, documented in Archdale A. King, Liturgies of the Religious Orders (1955; https://archive.org/details/liturgiesofrelig00king).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Confirms the reformed Cistercian-Roman liturgical books descended from Claude Vaussin's 1655/1657 settlement for both the Common and Strict Observances.
+
+effect:
+No unit departure installed in this slice. Confirms the legal continuity of Cistercian liturgical books for both OCist and OCSO.
+
+effect established: not established

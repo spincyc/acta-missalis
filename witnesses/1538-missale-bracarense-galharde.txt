@@ -1,0 +1,13 @@
+Missale Bracarense, Lisbon: Germão Galharde, 16 July 1538 (BNP RES-1633-A)
+
+language:   la
+printed:    1538
+attests:    bracarense-olissipone-1538 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+The station is this 16 July 1538 Lisbon printing; colophon fol. 184v directly viewed in latin-uses.json.
+
+rights basis:
+A 1538 printing preserved at Biblioteca Nacional de Portugal.

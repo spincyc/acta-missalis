@@ -1,0 +1,32 @@
+Germão Galharde prints a corrected Braga missal at Lisbon
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1538-missale-bracarense-galharde
+date:       1538-07-16 (day)
+kind:       printing
+line:       bracarense
+citation:   Missale Bracarense (Lisbon: Germão Galharde, 16 July 1538), Biblioteca Nacional de Portugal RES-1633-A, colophon fol. 184v (inspected in latin-uses.json; USUARIUM 9).
+instrument: none-claimed
+read from:  page-image
+edge:       use-continuity
+
+why this edge:
+Both books declare the Braga use, and Galharde's 16 July 1538 Lisbon edition follows the 1512 Salamanca printing without naming 1512 explicitly in its colophon.
+
+what each book declares its use to be:
+1512 declares the rite and custom of the Church of Braga (USUARIUM 6973); 1538 declares the Missale Bracarense (BNP RES-1633-A, colophon fol. 184v directly read in latin-uses.json).
+
+why this is a distinct edition:
+Lisbon printing by Germão Galharde, corrected by Fernandus Olegarius, colophon directly dated 16 July 1538 (decimo septimo kalendas Augusti 1538, BNP RES-1633-A fol. 184v), expressly listing added Masses, Gloria/Credo rules, and Coimbra preface notation.
+
+effect:
+No unit departure encoded in this slice; colophon and Palm Sunday blessing are inspected in latin-uses.json.
+
+effect established: not established

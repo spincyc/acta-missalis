@@ -1,0 +1,20 @@
+Pius X erects the Constantinople Ordinariate for Greek Byzantine Catholics under Isaias Papadopoulos
+
+station:    promulgated
+instrument: Erection of the Ordinariate for Greek Byzantine Catholics in Constantinople
+authority:  Pope Pius X
+date:       1911-06-11 (day)
+kind:       papal-erection
+line:       byzantine-roman-greek
+citation:   11 June 1911 erection of the Constantinople Greek Byzantine Ordinariate (Bishop Isaias Papadopoulos).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Stands on the Greek Byzantine Catholic line establishing proper hierarchy for Greek-speaking Byzantine Catholics.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

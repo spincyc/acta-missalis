@@ -1,0 +1,32 @@
+Propaganda Fide prints the revised Roman Greek Euchologion
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1754-rome-euchologion
+date:       1754 (year)
+kind:       printing
+line:       byzantine-roman-greek
+citation:   Εὐχολόγιον (Rome: Propaganda Fide, 1754), eastern:byz-greek-1754.
+instrument: none-claimed
+read from:  page-image
+edge:       use-continuity
+
+why this edge:
+Continues the Roman Greek Euchologion printing series with prefatory papal-commemoration instructions.
+
+what each book declares its use to be:
+Roman Catholic Greek Byzantine Euchologion
+
+why this is a distinct edition:
+Rome Propaganda Fide 1754 Euchologion (eastern:byz-greek-1754): distinct revised edition subsequently examined by Benedict XIV in 1756.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

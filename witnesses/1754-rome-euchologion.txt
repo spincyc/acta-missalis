@@ -1,0 +1,13 @@
+Εὐχολόγιον (Rome: Propaganda Fide, 1754)
+
+language:   Greek (grc)
+printed:    1754
+attests:    greek-rome-1754 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `greek-rome-1754`.
+
+rights basis:
+Published 1754; pre-1929 United States public domain.

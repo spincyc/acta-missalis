@@ -1,0 +1,20 @@
+Missale Bracarense, editio typica, 1924
+
+language:   la
+printed:    1924
+attests:    decretum-missalis-bracarensis-1924 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The book prints both its own instruments in its front matter: the bull of Pius
+XI of 8 December 1924 and the Sacred Congregation of Rites decree of 9 December
+1924 declaring the Vatican edition of this Missal to be held as typical. Both
+were read at the bytes by the missal acquisition audit in the whole OCR text
+layer of this item.
+
+rights basis:
+A 1924 printing, before the pre-1931 United States line, and an ARCHDIOCESAN
+book rather than a Holy See imprint, so the post-1929 Holy See class does not
+reach it. This is the only twentieth-century missal of a use in this file that
+is both whole and publishable.

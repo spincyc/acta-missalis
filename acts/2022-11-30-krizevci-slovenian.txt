@@ -1,0 +1,20 @@
+Official Slovenian Služebnik (Chrysostom and Basil) approved for the Eparchy of Križevci
+
+station:    promulgated
+instrument: Dicastery Approval Prot. 152/2022 (30 November 2022) and Eparchial Approval No. 14/2023
+authority:  Dicastery for the Eastern Churches & Eparchy of Križevci
+date:       2022-11-30 (day)
+kind:       dicastery-approval
+line:       byzantine-croatia-serbia
+citation:   Dicastery Prot. 152/2022 (30 Nov 2022); Eparchial No. 14/2023; eastern:byzantine-regional-slovenian2022.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Translated from the 1942 Rome Ruthenian Liturgikon, restoring antiphons abridged in 1965 (presented 25 May 2023).
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

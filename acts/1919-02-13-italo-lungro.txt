@@ -1,0 +1,20 @@
+Benedict XV erects the Eparchy of Lungro for Continental Italo-Albanians
+
+station:    promulgated
+instrument: Apostolic Constitution Catholici fideles
+authority:  Pope Benedict XV
+date:       1919-02-13 (day)
+kind:       apostolic-constitution
+line:       byzantine-italo-albanian
+citation:   Pope Benedict XV, Catholici fideles, 13 February 1919, AAS 11 (1919), pp. 222–226.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Creates autonomous Byzantine eparchial governance in Calabria, ending Latin-ordinary jurisdiction.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Praemonstratense, Mechelen: H. Dessain, 1936 (Abbot General Gummarus Crets)
+
+language:   la
+printed:    1936
+attests:    praemonstratense-crets-1936 (title-and-preface)
+read from:  page-image
+rights:     unresolved
+
+why it attests that act:
+Title (PDF 3) and Abbot General Gummarus Crets's preface dated 2 September 1936 (PDF 4, implementing the 1934 General Chapter and naming the 1902 Westmalle predecessor) inspected in repository review (western:premon-1936).
+
+rights basis:
+1936 Belgian ecclesiastical printing; title and preface metadata only.

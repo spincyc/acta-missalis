@@ -1,0 +1,8 @@
+Stations between this act and its parent that this record does not hold:
+
+  - 1902 Westmalle Missale Praemonstratense
+
+The edge below this commit therefore means 'descends from', not
+'immediately follows'.
+
+Abbot General Gummarus Crets's 1936 preface explicitly cites the 1902 Westmalle Missale Praemonstratense (not separately carried as a station here) between 1890 and 1936 (narrowed per Cold Review NCR-21).

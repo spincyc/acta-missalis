@@ -1,0 +1,20 @@
+Abbot General Gummarus Crets promulgates the 1936 Mechelen Premonstratensian missal
+
+station:    promulgated
+instrument: Preface of 2 September 1936 promulgating the Mechelen (H. Dessain, 1936) Missale Praemonstratense
+authority:  Abbot General Gummarus Crets, executing the 1934 General Chapter decree
+date:       1936-09-02 (day)
+kind:       revision
+line:       praemonstratense
+citation:   Missale Praemonstratense (Mechelen: H. Dessain, 1936; https://drive.google.com/file/d/1PJrIXNaELcBcBl3zgorq-eUzzoxandRW/view), title PDF 3 and Abbot General Gummarus Crets's preface dated 2 September 1936 at PDF 4, visually inspected in repository review (western:premon-1936).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Gummarus Crets's directly inspected 2 September 1936 preface explicitly cites the prior Westmalle edition (1902 successor to 1890) and states that the new book adds Masses and changes in text and chant.
+
+effect:
+No unit departure installed in this slice. Preface declares newly added Masses and text and chant revisions; exact unit delta remains uncollated.
+
+effect established: not established

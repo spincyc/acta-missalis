@@ -1,0 +1,13 @@
+Divina Liturgia S. Joannis Chrysostomi, Russian-use Vulgata (Rome, 1940)
+
+language:   Church Slavonic (cu)
+printed:    1940
+attests:    russian-vulgata-1940 (unstated)
+read from:  not-read
+rights:     holy-see-post-1929
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `russian-vulgata-1940`.
+
+rights basis:
+Published 1940 in Rome/Vatican; post-1929 Holy See publication rights retained. No text carried in this slice.

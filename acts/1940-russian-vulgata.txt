@@ -1,0 +1,29 @@
+Rome prints Russian-use Vulgata Chrysostom Liturgy (distinct from Ruthenian recension)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1940-rome-vulgata-chrysostom
+date:       1940 (year)
+kind:       printing
+line:       byzantine-russian
+citation:   Divina Liturgia S. Joannis Chrysostomi (Rome, 1940), Raes 1947 pp. 85–88; byzantine-stages:vulgata1940.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Roman Slavonic Vulgata series explicitly issued for Russian-use Byzantine Catholics separately from the Ruthenian recension (Raes 1947).
+
+why this is a distinct edition:
+Rome 1940 Vulgata Chrysostom (112 pp.; eastern:byz-vulgata-chrysostom-1940): distinct Russian-use printing.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

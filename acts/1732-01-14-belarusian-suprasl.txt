@@ -1,0 +1,32 @@
+Supraśl post-Zamość Liturgikon completed (begun 1727 under Kyshka; finished 14 January 1732)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1732-suprasl-liturgikon
+date:       1732-01-14 (day)
+kind:       printing
+line:       byzantine-belarusian
+citation:   Леитоургикон си ест Служебник (Supraśl, 1727–1732), eastern-expansion-2026-11:belarusian-suprasl-1727-1732.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Forks the Belarusian Uniate Sluzhebnyk print sequence from the shared 1695 Vilnius/Supraśl Ruthenian Uniate printing (retaining ruthenian-vilnius-1617 as the single 1617 Mamonych station per Cold Review BLK-10/NCR-09).
+
+what each book declares its use to be:
+1695 Vilnius/Supraśl printing declares the Kyivan Uniate Church Slavonic Sluzhebnyk; 14 January 1732 Supraśl printing declares the same Kyivan Uniate Sluzhebnyk for the Grand Duchy of Lithuania/Belarusian Uniate eparchies.
+
+why this is a distinct edition:
+RNB OR VII.3.15 (478 pp., colophon 14 Jan 1732; eastern:byzantine-slavic-suprasl1727-1732): distinct post-Zamość Supraśl edition.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

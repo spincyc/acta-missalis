@@ -1,0 +1,13 @@
+Леитоургикон си ест Служебник (Supraśl, 1727 – 14 January 1732)
+
+language:   Church Slavonic (cu)
+printed:    1732-01-14
+attests:    belarusian-suprasl-1732 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `belarusian-suprasl-1732`.
+
+rights basis:
+Published 1732-01-14; pre-1929 United States public domain.

@@ -1,0 +1,13 @@
+Книга Служебникъ (Vilnius: Leon Mamonych, 1617)
+
+language:   Church Slavonic (cu)
+printed:    1617-01-01
+attests:    ruthenian-vilnius-1617 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `ruthenian-vilnius-1617`.
+
+rights basis:
+Published 1617-01-01; pre-1929 United States public domain.

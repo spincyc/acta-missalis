@@ -1,0 +1,29 @@
+Vilnius Mamonych Sluzhebnik: first Catholic Ruthenian liturgical printing
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1617-vilnius-mamonych
+date:       1617-01-01 (day)
+kind:       printing
+line:       byzantine-ruthenian-ukrainian
+citation:   Книга Служебникъ (Vilnius: Leon Mamonych, 1617; dedication 1 Jan 1617), eastern:byzantine-slavic-vilnius1617-mamonych.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+First printed Sluzhebnik issued for the Kyivan Uniate Church after the Union of Brest (dedication 1 January 1617).
+
+why this is a distinct edition:
+Kniga Belarusi no. 80 / eastern:byzantine-slavic-vilnius1617-mamonych: distinct 1617 Vilnius Mamonych first Catholic Ruthenian printing.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

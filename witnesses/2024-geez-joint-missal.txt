@@ -1,0 +1,13 @@
+Joint Ethiopian–Eritrean Catholic Ge’ez Missal with integrated chant notation is published
+
+language:   Ge'ez / Tigrinya / Amharic (gez, ti, am)
+printed:    Asmara / Addis Ababa / Rome: Joint Ethiopian-Eritrean Catholic Commission, 2024/2025
+attests:    geez-joint-missal-2024 (unstated)
+read from:  page-image
+rights:     restricted
+
+why it attests that act:
+Distinct 2024 edition (Valore Italiano, ISBN 979-12-81584-24-2; Editorial Note signed by Cardinal Claudio Gugerotti on 27 September 2024; presented at the Vatican 27 May 2025), expressly replacing the 1945 edition and adding integrated musical notation. Kept as a printed station because no formal approval or effective-date decree has been inspected.
+
+rights basis:
+Published 2024/2025; modern ecclesiastical liturgical copyright retained (Editorial Note preview 03 inspected).

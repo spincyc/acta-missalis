@@ -1,0 +1,29 @@
+Joint Ethiopian–Eritrean Catholic Ge’ez Missal with integrated chant notation is published
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   2024-geez-joint-missal
+date:       2024-09-27 (day)
+kind:       printing
+line:       alexandrian-ethiopian-eritrean
+citation:   Editorial Note preview 03 (https://valoreitalianobookstore.com/cdn/shop/files/MESSALE_GHE_EZ__03.jpg?v=1769445095); Vatican News 27 May 2025.
+instrument: none-claimed
+read from:  page-image
+edge:       book-states-it
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-vatican-missal-1945` (book-states-it; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+why this is a distinct edition:
+Distinct 2024 edition (Valore Italiano, ISBN 979-12-81584-24-2; Editorial Note signed by Cardinal Claudio Gugerotti on 27 September 2024; presented at the Vatican 27 May 2025), expressly replacing the 1945 edition and adding integrated musical notation. Kept as a printed station because no formal approval or effective-date decree has been inspected.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

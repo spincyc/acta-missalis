@@ -1,0 +1,20 @@
+Patriarchal Decree 279/06 authorizes the 2007 Zmmar bilingual low-Mass book for a three-year experiment
+
+station:    promulgated
+instrument: Patriarchal Decree 279/06 (7 November 2006) issuing the 2007 Zmmar bilingual classical/Western Armenian low-Mass book ad experimentum
+authority:  Armenian Catholic Patriarchate of Cilicia (following Bishops' Synod of March 2006)
+date:       2006-11-07 (day)
+kind:       patriarchal-decree
+line:       armenian-catholic
+citation:   https://armeniancatholic.org/wp-content/uploads/2017/07/Khorhrtadedre-Sourp-Badaraki.pdf, title PDF 3, credits PDF 4, decree 279/06 PDF 6 (7 Nov 2006), classical Creed PDF 41–45.
+instrument: cited-in-corpus
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `armenian-catholic` following `armenian-patriarchal-revision-1994` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Mosul Dominican Chaldean Missal and complementary Proprium missarum
+
+station:    promulgated
+instrument: Latin imprimatur of 22 October 1901 in Missale juxta ritum Ecclesiae Syrorum Orientalium (Mosul, 1901/1902)
+authority:  Archbishop Henricus Altmayer OP, Apostolic Delegate of Babylon
+date:       1901-10-22 (day)
+kind:       episcopal-imprimatur
+line:       east-syriac-chaldean
+citation:   Missale juxta ritum Ecclesiae Syrorum Orientalium, id est Chaldaeorum, Mosul: Dominican Press, 1901, PDF 102 (ULB Bonn 3058397; authority act chald-1901-imprimatur-1901-10-22; actual release 1902 per Delly 1957).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Delly (OCP 23, 1957) documents the 1894-1902 revision process succeeding the 1767 Rome edition.
+
+effect:
+Issues the standard Mesopotamian Chaldean ordinary (with text-collated revisions relative to 1767, e.g., life-giving gospel locus) alongside the 1901 Proprium missarum and 1900 Lectionaries.
+
+effect established: not established

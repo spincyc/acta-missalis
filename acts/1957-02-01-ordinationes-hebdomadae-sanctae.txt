@@ -1,0 +1,21 @@
+SRC issues twenty-two binding clarifications for the restored Holy Week
+
+station:    promulgated
+instrument: SRC Ordinationes et declarationes circa Ordinem hebdomadae sanctae instauratum (1 February 1957)
+authority:  Pius XII, through the Sacred Congregation of Rites
+date:       1957-02-01 (day)
+kind:       rubrical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, Ordinationes et declarationes circa Ordinem hebdomadae sanctae instauratum, 1 February 1957 (signed Card. Cicognani & Abp. Carinci), in Acta Apostolicae Sedis 49 (1957), pp. 91-95.
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+locus:      AAS 49 (1957), pp. 91-95 (verified repository passage p-91-95).
+
+why this edge:
+Explicitly incorporates the 15 March 1956 declaration and preserves the 16 November 1955 decree and instruction except where modified by its twenty-two provisions (verified in passage.holy-see.acta-apostolicae-sedis.volume-49-1957.p-91-95).
+
+effect:
+Issues twenty-two numbered provisions for Palm Sunday and the Sacred Triduum.
+
+effect established: yes

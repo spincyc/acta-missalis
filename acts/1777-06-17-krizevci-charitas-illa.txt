@@ -1,0 +1,20 @@
+Pius VI suppresses the Marča vicariate and erects the permanent Eparchy of Križevci
+
+station:    promulgated
+instrument: Papal Bull Charitas illa
+authority:  Pope Pius VI
+date:       1777-06-17 (day)
+kind:       papal-bull
+line:       byzantine-croatia-serbia
+citation:   Pope Pius VI, Charitas illa, 17 June 1777 (Eparchy of Križevci).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Reorganizes the 1611 Marča jurisdiction into the permanent Eparchy of Križevci.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

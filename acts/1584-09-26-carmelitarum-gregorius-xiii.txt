@@ -1,0 +1,20 @@
+Pope Gregory XIII authorizes the post-Tridentine Carmelite liturgical reform and printing privilege
+
+station:    promulgated
+instrument: Apostolic Brief of 26 September 1584 concerning the reformed Carmelite Breviary and missal printing privilege (reprinted in the 1621 Venice Missale, PDF p. 5)
+authority:  Pope Gregory XIII
+date:       1584-09-26 (day)
+kind:       promulgation
+line:       carmelitarum
+citation:   Reprinted brief dated 26 September 1584 at PDF p. 5 of Missale fratrum Carmelitarum (Venice: Giunta, 1621; https://archive.org/details/bub_gb_PUEgJFAvalgC), visually inspected in latin-uses.json; Archdale King (1955) documents the resulting 1584 Breviary and 1587 Rome Missal.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1574 Venice Giunta printing on the Carmelite line and precedes the 1621 Fantoni restoration (which directly reprints this 26 September 1584 brief).
+
+effect:
+No unit departure installed in this slice. Initiates post-Tridentine papal regulation of the Carmelite Breviary and Missal.
+
+effect established: not established

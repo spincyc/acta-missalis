@@ -1,0 +1,26 @@
+The 1663 Premonstratensian missal curtails the Order's proper sequence repertory
+
+station:    promulgated
+instrument: Revision embodied in the 1663 Missale Praemonstratense reducing non-Pian sequences to Laetabundus
+authority:  Premonstratensian Order (mid-seventeenth-century chapter revision)
+date:       1663 (year)
+kind:       revision
+line:       praemonstratense
+citation:   Archdale A. King, Liturgies of the Religious Orders (1955), p. 177 (https://archive.org/details/liturgiesofrelig00king), cited in canonical-orders.json.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1622 Paris revision on the Premonstratensian line; sequence reduction between 1622 and 1663 is documented in canonical-orders.json.
+
+on the missing instrument:
+A 1660/1663 Premonstratensian General Chapter revision behind the 1663 Missale Praemonstratense is reported in Archdale King (1955), p. 177, but neither the chapter decree nor a surviving copy of the 1663 print has been located or read here.
+
+what was searched, and where not-found stops:
+Searched Internet Archive, Google Books, MDZ/BSB, BnF Gallica, USUARIUM, and tracked repository inventories on 2026-12-08; only King (1955) p. 177 secondary report located.
+
+effect:
+No unit departure installed in this act tree. Retains Laetabundus for Christmas as the sole non-Pian sequence (canonical-orders.json).
+
+effect established: not established

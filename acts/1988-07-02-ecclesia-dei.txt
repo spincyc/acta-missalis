@@ -1,0 +1,24 @@
+Ecclesia Dei calls for a wide application of the 1984 directives
+
+station:    promulgated
+instrument: Apostolic letter motu proprio Ecclesia Dei
+authority:  John Paul II
+date:       1988-07-02 (day)
+kind:       motu-proprio
+line:       usus-antiquior
+citation:   John Paul II, Ecclesia Dei, 2 July 1988; registered in this repository as work.john-paul-ii.ecclesia-dei, with a complete-text passage verified 2026-07-25.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      Not read here. src/sources/works/john-paul-ii/ecclesia-dei [recorded].
+
+why this edge:
+The motu proprio's own footnote identifies the letter Quattuor abhinc annos of
+3 October 1984, and its text calls for a wide and generous application of those
+directives. Summorum Pontificum, read here, then treats the two together as the
+documents it replaces.
+
+effect:
+No departure. It institutes a commission and directs how an existing permission is to be applied.
+
+effect established: yes

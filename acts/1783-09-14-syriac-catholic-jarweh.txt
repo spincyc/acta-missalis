@@ -1,0 +1,20 @@
+Permanent unbroken Syriac Catholic patriarchal line confirmed by Pius VI
+
+station:    promulgated
+instrument: Papal confirmation of Patriarch Ignatius Michael III Jarweh (14 September 1783; pallium 15 December 1783)
+authority:  Pope Pius VI
+date:       1783-09-14 (day)
+kind:       papal-confirmation
+line:       west-syriac-catholic
+citation:   e-GEDSH 'Syriac Catholic Church' and 'Sharfeh'; Ignace Ziade DTC 14.2: profession 1782, Dayr al-Zafaran enthronement 22 January 1783, Pius VI confirmation 14 September 1783, pallium 15 December 1783.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Restores the Syriac Catholic patriarchal line initiated under Akhijian in 1662 after an interregnum.
+
+effect:
+Restores the permanent Syriac Catholic patriarchate after an 18th-century vacancy, leading directly to the 1786 foundation of Sharfeh. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,20 @@
+Eparchy of Keren approves the bilingual Blin–Ge’ez Mass translated from the 1945 Vatican missal
+
+station:    promulgated
+instrument: Eparchial imprimatur for the Keren Blin–Ge’ez bilingual Mass book (27 April 2008)
+authority:  Bishop Kidane Yebio, Eparchy of Keren
+date:       2008-04-27 (day)
+kind:       eparchial-imprimatur
+line:       alexandrian-ethiopian-eritrean
+citation:   Bishop Kidane Yebio (16 June 2009), http://www.eparchyofkeren.com/topics/History.Blin.Mass.pdf, p. 2; eastern:alex-keren-blin-geez-mass-2008.
+instrument: cited-in-corpus
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-vatican-missal-1945` (book-states-it; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

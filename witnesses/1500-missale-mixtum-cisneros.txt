@@ -1,0 +1,13 @@
+Missale mixtum secundum regulam beati Isidori dictum Mozarabes, Toledo: Petrus Hagenbach for Melchior Gorricius, 9 January 1500
+
+language:   la
+printed:    1500
+attests:    mozarabicum-cisneros-1500 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+The station is this editio princeps; colophon directly image-read at position 965 of Biblioteca de Castilla-La Mancha Inc. 1.
+
+rights basis:
+A 1500 incunable printing; Castilla-La Mancha institutional images carry CC BY 4.0.

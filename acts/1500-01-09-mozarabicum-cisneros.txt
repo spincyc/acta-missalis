@@ -1,0 +1,28 @@
+Cardinal Cisneros's Missale mixtum is printed at Toledo by Peter Hagenbach (editio princeps)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1500-missale-mixtum-cisneros
+date:       1500-01-09 (day)
+kind:       printing
+line:       mozarabicum
+citation:   Missale mixtum secundum regulam beati Isidori dictum Mozarabes (Toledo: Petrus Hagenbach for Melchior Gorricius, 9 January 1500), Biblioteca de Castilla-La Mancha Inc. 1, colophon position 965 (https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100617795&formato=jpg&registrardownload=0).
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+The editio princeps of the printed Hispano-Mozarabic Missal, compiled by Alfonso Ortiz under Cardinal Francisco Jiménez de Cisneros and completed at Toledo by Peter Hagenbach for Melchior Gorricius on 9 January 1500 (colophon directly read at position 965 of Biblioteca de Castilla-La Mancha Inc. 1). Medieval manuscript exemplars lie prior to the printed-act slice.
+
+why this is a distinct edition:
+Original 9 January 1500 Toledo editio princeps (ISTC im00732000; Biblioteca de Castilla-La Mancha Inc. 1, 973 image positions), antecedent to Lesley 1755 and Lorenzana 1804.
+
+effect:
+No unit departure encoded in this slice; Benedictio panis and Dominica I Adventus Ordo core are independently bound in mozarabic.json.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Holy See promulgates Recensio Ruthena revision principles and de-Latinized rubrical rules
+
+station:    promulgated
+instrument: Two Circulars, Prot. N. 1219/28 (10 September 1941)
+authority:  Sacred Congregation for the Eastern Church
+date:       1941-09-10 (day)
+kind:       dicastery-circular
+line:       byzantine-ruthenian-ukrainian
+citation:   S. Congregatio pro Ecclesia Orientali, Prot. N. 1219/28, 10 Sept 1941, printed in Orientalia Christiana Periodica 8 (1942) pp. 136–143.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Revises the 1905 Lviv private-celebration provisions and establishes the de-Latinized Roman Ruthenian recension.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

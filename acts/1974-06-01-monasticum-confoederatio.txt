@@ -1,0 +1,20 @@
+Rome confirms the postconciliar Latin Proprium Missarum of the Benedictine Confederation
+
+station:    promulgated
+instrument: Confirmation Prot. n. 1268/74 (1 June 1974) of the Latin Proprium Missarum ad usum Confoederationis Ordinis S. Benedicti (following calendar confirmation Prot. n. 829/72 of 22 June 1972)
+authority:  Sacred Congregation for Divine Worship (Cardinal James Robert Knox, Prefect; Archbishop Annibale Bugnini, Secretary)
+date:       1974-06-01 (day)
+kind:       promulgation
+line:       monasticum
+citation:   Notitiae 10 (1974), printed p. 291 (PDF p. 9), Prot. n. 1268/74 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-10-%281974%29/Notitiae-097-1974.pdf), visually inspected in permissions-batch4-2026-10-21; printed in Proprium Missarum ad usum Confoederationis Ordinis S. Benedicti (Rome, 1975; https://archive.org/details/PropMissaOSB).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the preconciliar Missale Romano-Monasticum on the Benedictine monastic line, establishing the Confederation's postconciliar proper supplement attached to the Roman Missal of Paul VI.
+
+effect:
+No unit departure installed in this slice. Confirms the common postconciliar Latin Mass proper of the Benedictine Confederation.
+
+effect established: not established

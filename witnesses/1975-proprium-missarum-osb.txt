@@ -1,0 +1,13 @@
+Proprium Missarum ad usum Confoederationis Ordinis S. Benedicti, Rome, 1975 (CDW 1 June 1974, Prot. n. 1268/74)
+
+language:   la
+printed:    1975
+attests:    monasticum-confoederatio-1974 (printed-typical-proper-with-decree)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Archive.org PropMissaOSB prints the 1 June 1974 CDW decree (Cardinal Knox and Archbishop Bugnini); Notitiae 10 (1974) p. 291 supplies Prot. n. 1268/74.
+
+rights basis:
+1975 Benedictine Confederation proper; metadata and decree citation only.

@@ -1,0 +1,13 @@
+Dumnezeeştile Liturghii (Blaj, 1756; BRV 300)
+
+language:   Romanian (ro)
+printed:    1756
+attests:    romanian-blaj-1756 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `romanian-blaj-1756`.
+
+rights basis:
+Published 1756; pre-1929 United States public domain.

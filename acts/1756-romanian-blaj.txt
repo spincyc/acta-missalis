@@ -1,0 +1,29 @@
+First Blaj Romanian Cyrillic Dumnezeeştile Liturghii printed under Bishop Petru Pavel Aron
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1756-blaj-liturghii
+date:       1756 (year)
+kind:       printing
+line:       byzantine-romanian-blaj
+citation:   Dumnezeeştile Liturghii (Blaj, 1756), BCU Cluj BRV 300.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+First altar book printed at the Blaj eparchial press established after the Făgăraș seat moved to Blaj.
+
+why this is a distinct edition:
+BCU Cluj BRV 300 (Blaj, 1756): distinct first Blaj Cyrillic printing.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

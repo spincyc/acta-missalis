@@ -1,0 +1,13 @@
+Missale Ambrosianum, Milan: Antonio Zarotto, 1475 (Vatican Inc. III. 420)
+
+language:   la
+printed:    1475
+attests:    ambrosianum-mediolani-1475 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this editio princeps; Vatican Inc. III. 420 (445 IIIF canvases, ff. 35r–36r visually inspected in ambrosian.json).
+
+rights basis:
+A 1475 incunable printing; Vatican IIIF watermarked derivatives are not redistributed.

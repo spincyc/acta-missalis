@@ -1,0 +1,28 @@
+The Ambrosian missal is printed at Milan by Antonio Zarotto (editio princeps)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1475-missale-ambrosianum-zarotto
+date:       1475 (year)
+kind:       printing
+line:       ambrosianum
+citation:   See witness 1475-missale-ambrosianum-zarotto (Vatican Library Inc. III. 420, https://digi.vatlib.it/view/Inc.III.420; ISTC im00644100).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The earliest printed Missale Ambrosianum (editio princeps, Milan: Antonio Zarotto, 1475; ISTC im00644100; Vatican Inc. III. 420 inspected in ambrosian.json). Medieval manuscript witnesses (Biasca, Bergamo, Ariberto, Bedero, 13th–15th c. plenary missals) lie prior to the printed-act slice, so no act-history edge runs behind this root.
+
+why this is a distinct edition:
+Antonio Zarotto's 1475 Milan editio princeps (Vatican Inc. III. 420, 445 IIIF canvases; ISTC im00644100 gives 23 March 1475), twenty-four years earlier than Leonhard Pachel's 1499 printing.
+
+effect:
+No departure. No Ordinary unit of this use has been transcribed in this slice.
+
+effect established: not established

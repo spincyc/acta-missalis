@@ -1,0 +1,20 @@
+Full Rome Recensio Ruthena Slavonic Liturgikon assembled and published
+
+station:    promulgated
+instrument: Rome 1942 Recensio Ruthena Liturgikon (completed June 1942)
+authority:  Sacred Congregation for the Eastern Church
+date:       1942-06 (month)
+kind:       typical-edition
+line:       byzantine-ruthenian-ukrainian
+citation:   Літургіконъ сіесть Служебникъ (Rome: Grottaferrata press, June 1942; 678 pp.), Raes 1947 pp. 85–88; eastern:byz-ruthenian-1942.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Circular I of 10 September 1941 explicitly announces the full Liturgikon then at press at Grottaferrata.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Літургіконъ сіесть Служебникъ (Rome: Grottaferrata press, June 1942)
+
+language:   Church Slavonic (cu)
+printed:    1942-06
+attests:    ruthenian-1942-liturgikon (unstated)
+read from:  not-read
+rights:     holy-see-post-1929
+
+why it attests that act:
+Official published altar book attesting promulgated station `ruthenian-1942-liturgikon`.
+
+rights basis:
+1942 Rome Ruthenian Liturgikon issued by the Congregation for the Oriental Church; post-1929 Holy See publication rights retained.

@@ -1,0 +1,38 @@
+Urban VIII issues the further emended Missal
+
+station:    promulgated
+instrument: Apostolic constitution Si quid est in rebus humanis
+authority:  Urban VIII
+date:       1634-09-02 (day)
+kind:       revision
+line:       typica
+citation:   Urban VIII, Si quid est in rebus humanis, 2 September 1634.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      pustet-1862 OCR lines 409-447
+
+dateline as printed:
+die Secunda Septembris M.DC.XXXIV. Pontificatus nostri anno duodecimo.
+
+why this edge:
+The bull names both predecessors and says it follows in their steps: the manner
+and prayers of celebrating which Pius V and Clement VIII had most diligently
+revised and restored, it ordered examined again and anything corrupted by the
+course of time restored. The edge to Clement VIII is the nearer of the two it
+names; Pius V is reached through him.
+
+quoted for the edge:
+Summi  Pontifices  praedecessores  no-
+stri  Pius  V.  et  Clemens  VIII.  diiigentissime  recognosci  atque  instaurari
+curaverunt;  Nos  quoque  eorum  vestigiis  inhaerentes,  iterum  examinari,
+et  si  quid  forte  in  iis  assiduus  (quod  plerumque  contin^it)  temporis  cur-
+sus  corruperit,  restitui  jusserimus.
+
+effect:
+No departure in this slice has been established for it.
+
+on that effect:
+The witnesses this tracer read for units are the 1862 printing, the later composite's pre-reform body, and the 1962 printing; none of them separates the 1604 state from the 1634 state.
+
+effect established: not established

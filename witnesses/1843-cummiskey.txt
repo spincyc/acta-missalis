@@ -1,0 +1,30 @@
+The Roman Missal translated into the English language for the use of the laity, Philadelphia: Eugene Cummiskey, 1843
+
+language:   en
+printed:    1843
+attests:    si-quid-est-1634 (date-bound)
+read from:  ocr-only
+rights:     public-domain
+artifact:   TheRomanMissal1843_djvu.txt, 46030 lines, 1721622 bytes
+
+why it attests that act:
+As for the 1806: the book states no Latin exemplar, and the edge is a date bound and nothing more.
+
+why it is not a station:
+Its title page carries a civil copyright registration -- `Entered according to
+the Act of Congress, in the year 1843, by EUGENE CUMMISKEY, in the Clerk's
+Office of the District Court for the Eastern District of Pennsylvania` -- which
+is an act, dated, by a named party, in a named jurisdiction, and is not an act
+about the rite. The historical explanation prefixed to it is by John England,
+late Bishop of Charleston, and is an author's name on a prefixed treatise, not
+an approbation of the translation. No approbation was found in the book.
+
+rights basis:
+1843 printing, long out of copyright; the Internet Archive item is a Google digitisation of a public-domain book.
+
+related record:
+This repository already holds 162 English orations read from the 1861 Cummiskey
+printing, in src/sources/inventories/roman-1962-proper-translations-v1.toml, of
+which 108 have been collated against that printing's page images. The 1843 and
+the 1861 are different printings by the same publisher and must not be conflated;
+nothing collated for the 1861 is transferred here.

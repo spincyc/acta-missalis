@@ -1,0 +1,20 @@
+Bkerke 1992 reform restores Antiochene structure and six anaphoras including Sharar
+
+station:    promulgated
+instrument: Reformed Maronite Qurbono (General Introduction signed Bkerke, 31 July 1992)
+authority:  Maronite Patriarchal Liturgical Commission (Bkerke, under Patriarch Nasrallah Peter Sfeir)
+date:       1992-07-31 (day)
+kind:       patriarchal-promulgation
+line:       west-syriac-maronite
+citation:   Boutros Gemayel, Qurbono: General Introduction and Explanation, Bkerke, 31 July 1992 (stmaron.org/qurbono).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Official 1992 General Introduction traces the comprehensive reform directly out of the 1973 experimental stage.
+
+effect:
+Restores Antiochene liturgical structure, removes major Latinizations, and issues six reformed anaphoras (Twelve Apostles, Peter/Sharar, James, John, Mark, Sixtus).
+
+effect established: not established

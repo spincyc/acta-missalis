@@ -1,0 +1,13 @@
+Missale Ambrosianum ex decreto Concilii Vaticani II instauratum (editio typica), Milan, 1981
+
+language:   la
+printed:    1981
+attests:    ambrosianum-martini-editio-latina-1981 (decree-printed-in-book)
+read from:  page-image
+rights:     restricted
+
+why it attests that act:
+Prints the 1974 Roman confirmation (PDF 12), Colombo's 11 April 1976 promulgation (pp. V–VII), Martini's 8 September 1981 note (p. VII), and Preces Eucharisticae V–VI (pp. 527, 535), all directly viewed in ambrosian.json.
+
+rights basis:
+Modern 1981 copyrighted liturgical book; metadata and decree loci only, zero protected text reproduced.

@@ -1,0 +1,20 @@
+Archbishop Martini promulgates the 1981 first postconciliar Latin typical edition
+
+station:    promulgated
+instrument: Archiepiscopal note promulgating post-1976 confirmed amendments in the 1981 Latin typical edition
+authority:  Carlo Maria Martini, Archbishop of Milan
+date:       1981-09-08 (day)
+kind:       promulgation
+line:       ambrosianum
+citation:   Carlo Maria Martini, promulgation note dated 8 September 1981, printed in Missale Ambrosianum (Milan, 1981), p. VII / PDF 11 (https://archive.org/details/missale-ambrosianum-1981).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Martini's 8 September 1981 note stands directly beneath Colombo's 11 April 1976 decree (p. VII / PDF 11 of the 1981 Latin book) and promulgates the subsequent confirmed adjustments incorporated into the 1981 Latin edition.
+
+effect:
+Promulgates post-1976 confirmed amendments in the 1981 Latin typical edition; no unit departures encoded in this slice.
+
+effect established: not established

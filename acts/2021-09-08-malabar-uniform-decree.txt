@@ -1,0 +1,20 @@
+Revised Malayalam Raza Qurbana Taksa editio typica and uniform-mode mandate promulgated
+
+station:    promulgated
+instrument: Promulgation Decree Prot. No. 0775/2021 (8 September 2021; Synod uniform-mode circular 27 August 2021; effective 28 November 2021)
+authority:  Major Archbishop Cardinal George Alencherry and Syro-Malabar Bishops' Synod (recognitio Prot. N. 248/2004 of 9 June 2021; Pope Francis letter 3 July 2021)
+date:       2021-09-08 (day)
+kind:       major-archiepiscopal-decree
+line:       east-syriac-malabar
+citation:   Official 544-page 2021 Malayalam Raza Qurbana Taksa PDF pp. 3-8 (authority acts malabar-recognitio-248-2004 & malabar-decree-0775-2021) and Vatican.va Pope Francis letter of 3 July 2021.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Decree Prot. No. 0775/2021 and recognitio Prot. N. 248/2004 expressly revise the 1989 Qurbana Taksa and abrogate all other Malayalam texts.
+
+effect:
+Promulgates the revised Malayalam editio typica (modifying 1989 including the third g'hanta of Addai and Mari), abrogates other Malayalam texts, and mandates uniform celebration mode (versus populum for Word, ad orientem during Anaphora) effective 28 November 2021.
+
+effect established: not established

@@ -1,0 +1,32 @@
+The monastic missal of the Cassinese congregation is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1580-missale-monasticum-casinense
+date:       1580 (year)
+kind:       printing
+line:       monasticum
+citation:   See the witness record 1580-missale-monasticum-casinense for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Once the 1506 Venice Giunta Cassinese missal is added, linking the 1580 Venice Cassinese missal via use-continuity connects the two Venice printings of the same Congregation of St. Justina / Cassinese use.
+
+what each book declares its use to be:
+Both catalogued titles declare the Cassinese / St. Justina Benedictine use: 1506 ('Missale monasticum secundum morem et ritum Casinensis congregationis, alias Sanctae Iustinae', Venice: Giunta, USUARIUM 751) and 1580 ('Missale monasticum iuxta ritum Casinensis Congregationis, alias Sanctae Iustinae ordinis d. Benedicti', Venice: Nicolinus, witness 1580-missale-monasticum-casinense). Neither names the other.
+
+why this is a distinct edition:
+The 1580 Venice printing by Domenico Nicolini, 563 images.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

@@ -1,4 +1,4 @@
-# Rome 1677 Propaganda Fide Lyturgia Armena (Biblioteca Angelica bound copy): core Armenian Badarak Anaphora constituent
+# Venice 1823 San Lazzaro Lyturgia Armena: core Armenian Badarak Anaphora constituent
 
 This is a complete snapshot within its explicitly reviewed native extent.
 See coverage.json for whole-book versus constituent coverage and exclusions.
@@ -10,8 +10,8 @@ Historical date bounds and their event role remain in reconstruction.json.
 ## Visual Git Diffing
 
 Text files use clause-per-line serialization (`act-history-ventilate/v1`) at semantic liturgical paths.
-- Aligned witness (`armenian-1642-badarak-anaphora`, 6 shared semantic path(s); comparison only, not parentage): `git diff --word-diff=color version/armenian-1642-badarak-anaphora version/armenian-1677-badarak-anaphora -- text/`
-- Aligned witness (`armenian-1823-badarak-anaphora`, 6 shared semantic path(s); comparison only, not parentage): `git diff --word-diff=color version/armenian-1823-badarak-anaphora version/armenian-1677-badarak-anaphora -- text/`
+- Verified parent (`armenian-1677-badarak-anaphora`, 6 shared semantic path(s)): `git diff --word-diff=color version/armenian-1677-badarak-anaphora version/armenian-1823-badarak-anaphora -- text/`
+- Aligned witness (`armenian-1642-badarak-anaphora`, 6 shared semantic path(s); comparison only, not parentage): `git diff --word-diff=color version/armenian-1642-badarak-anaphora version/armenian-1823-badarak-anaphora -- text/`
 
 ## Commit-Graph & `git gc` Warning
 

@@ -1,0 +1,13 @@
+First Lebanese monastic printing at Qozhaya with daily Gospel selections
+
+language:   Syriac / Garshuni (syr, ar)
+printed:    Qozhaya: St. Anthony Monastery Press, 1816
+attests:    maronite-qozhaya-1816 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+First Lebanese printing (Qozhaya, 1816) adding daily Gospel selections; later 1838/1855/1872 Qozhaya reprints are not separate stations.
+
+rights basis:
+Published 1816; pre-1929 United States public domain.

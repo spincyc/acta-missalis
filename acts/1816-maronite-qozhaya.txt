@@ -1,0 +1,29 @@
+First Lebanese monastic printing at Qozhaya with daily Gospel selections
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1816-maronite-qozhaya
+date:       1816 (year)
+kind:       printed-edition
+line:       west-syriac-maronite
+citation:   Gemayel official 1992 Introduction (stmaron.org/qurbono) and Dib (DTC 10.1): fourth edition printed at Qozhaya 1816 (reprinted 1838, 1855, 1872).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Fourth edition in the Maronite Qurbono line succeeding the 1762-1763 third Roman edition.
+
+why this is a distinct edition:
+First Lebanese printing (Qozhaya, 1816) adding daily Gospel selections; later 1838/1855/1872 Qozhaya reprints are not separate stations.
+
+effect:
+Transfers Maronite missal printing to Mount Lebanon and appends daily Gospel selections.
+
+effect established: not established

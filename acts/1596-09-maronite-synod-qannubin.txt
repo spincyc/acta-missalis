@@ -1,0 +1,20 @@
+Synod of Qannubin receives and enjoins the 1592-1594 Medici Missal
+
+station:    promulgated
+instrument: Synod of Qannubin liturgical reception decree (September 1596)
+authority:  Patriarch Sarkis (Sergius) al-Rizzi and Papal Legate Jerome Dandini SJ
+date:       1596-09 (month)
+kind:       patriarchal-synod
+line:       west-syriac-maronite
+citation:   Reported in Beggiani (1998, pp. 18-21) and Gemayel's official 1992 Introduction (stmaron.org/qurbono); verbatim 1596 acts not directly read.
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Scholarly and official retrospective accounts agree the September 1596 Synod of Qannubin acted directly on the newly arrived 1592-1594 Medici Missal.
+
+effect:
+Overcomes Patriarch Sarkis al-Rizzi's initial prohibition and formally prescribes use of the 1592-1594 Medici printed missal across the Maronite Church.
+
+effect established: not established

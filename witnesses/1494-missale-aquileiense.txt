@@ -1,0 +1,13 @@
+Missale Aquileiense, 1494
+
+language:   la
+printed:    1494
+attests:    aquileiense-1494 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing.
+
+rights basis:
+A 1494 printing. The item carries no licence field; the basis is the printing date alone, and the weakness is on the record.

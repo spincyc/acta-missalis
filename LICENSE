@@ -1,0 +1,43 @@
+# Licensing — spincyc/acta-missalis
+
+This repository is a derived build artifact generated from
+[Triptych](https://github.com/spincyc/triptych) via `tools/act-history publish-repo`.
+These license statements cover only rights that Triptych contributors hold and can
+license, and preserve the distinct legal status of historical liturgical texts.
+
+## 1. Editorial Apparatus, Structure, and Metadata: CC BY 4.0
+
+Triptych's project-created editorial apparatus — including README guides, branch
+and tree organization, chronological stage descriptions, JSON schemas, provenance
+commentary, and research annotations — is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+<https://creativecommons.org/licenses/by/4.0/>.
+
+Reasonable attribution:
+
+> Adapted from *Triptych: AI Driven Studies in Catholic Faith, Worship, and Law*
+> (`spincyc/triptych` / `spincyc/acta-missalis`) by Triptych contributors,
+> licensed under CC BY 4.0.
+
+## 2. Historical Liturgical Texts: United States Public Domain (Not Relicensed)
+
+Historical liturgical texts reproduced under `text/`, `editions/`, and liturgical
+unit files (`holy-week/`, `ordo-missae/`, etc.) are **not** licensed or relicensed
+under CC BY 4.0. Every reproduced historical text is recorded as public domain in
+the United States on the specific witness and rights basis documented in
+`THIRD_PARTY.md`, per-unit `provenance/` files, and `witnesses/` records.
+
+Triptych claims no exclusive right in the underlying historical wording, grants
+no license to third-party or public-domain material, makes no legal warranty, and
+makes no determination for jurisdictions outside the United States.
+
+## 3. Withheld and Restricted Material
+
+Modern restricted liturgical editions and translations — including post-1929 Holy
+See texts where withheld, ICEL English translations, and USCCB/CCD texts — are
+excluded from this repository. Where an act-history unit records a withholding
+banner (`[incipit withheld: ...]`), no protected wording enters any Git object.
+
+## 4. Project Identity
+
+No trademark, endorsement, or ecclesiastical-approval rights are granted.

@@ -1,0 +1,20 @@
+Patriarchal decree mandates the Unified Melkite Liturgical Prayer Books (published 1997–2000)
+
+station:    promulgated
+instrument: 1996 Decree establishing exclusive use of the Unified Liturgical Prayer Books (from Pascha 1997)
+authority:  Melkite Greek Catholic Patriarchate & Holy Synod
+date:       1996 (year)
+kind:       patriarchal-decree
+line:       byzantine-melkite
+citation:   Patriarchal decree of 1996, exclusive use from Pascha 1997 (eastern-expansion-2026-11:melkite-office-corpus-1997-2000).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Standardizes the office and proper corpus across the Patriarchate after the 1992 experimental Divine Liturgy.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,21 @@
+Inter Oecumenici orders the first postconciliar changes to the Order of Mass
+
+station:    promulgated
+instrument: First Instruction Inter Oecumenici (26 September 1964)
+authority:  Sacred Congregation of Rites and Consilium for the Implementation of the Constitution on the Sacred Liturgy
+date:       1964-09-26 (day)
+kind:       instruction
+line:       typica
+citation:   Sacred Congregation of Rites and Consilium, Instruction Inter Oecumenici, 26 September 1964, in Acta Apostolicae Sedis 56 (1964), pp. 877-900 (registered edition volume-56-1964).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      AAS 56 (1964), pp. 877-900, arts. 48-60.
+
+why this edge:
+Issued expressly for the proper implementation of Sacrosanctum Concilium (4 December 1963).
+
+effect:
+Mandates omission of Ps. 42, audible Secret and Canon doxology, shortened Communion formula, vernacular readings facing the people, mandatory homily, and Universal Prayer.
+
+effect established: yes

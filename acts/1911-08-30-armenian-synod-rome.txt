@@ -1,0 +1,20 @@
+Pope St. Pius X convokes the National Synod of the Armenians in Rome to codify discipline and the Sacred Liturgy
+
+station:    promulgated
+instrument: Epistola Vobis plane (30 August 1911, AAS 3 [1911], pp. 645–648) convoking the National Council of the Armenians in Rome; Acta et decreta confirmed 14 February 1913
+authority:  Pope St. Pius X and Catholicos-Patriarch Boghos Bedros XIII Terzian
+date:       1911-08-30 (day)
+kind:       papal-convocation-and-synod
+line:       armenian-catholic
+citation:   AAS 3 (1911), pp. 645–648; quoted verbatim in John Paul II, Sacri Canones (18 October 1990), https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jpii_apc_19901018_sacri-canones.html; Holy See confirmation 14 February 1913.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `armenian-catholic` following `armenian-vienna-1904-permission` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

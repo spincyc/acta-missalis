@@ -1,4 +1,4 @@
-# latin-missal: The Roman line: Tridentine mandate, typical editions, postconciliar editions
+# latin-missal: The acts governing use of the 1962 Missal after 1970
 
 Part of the unified derived repository `spincyc/acta-missalis` (https://github.com/spincyc/acta-missalis).
 It is a replaceable build artifact generated from Triptych's tracked inventories
@@ -134,11 +134,18 @@ from the working tree."
 That ruling stands unchanged and is narrowed by nothing written here. This
 paragraph restates it, in its own terms, for the repository you are holding.
 
-One line, from the Council of Trent's decree committing the missal to the Roman
-Pontiff to the emended reprint of 2008. It is drawn as ONE line and not two
-because every act on it names its predecessor or stands in its sequence, and
-because the constitution of 1969 opens by reciting Quo primum and Pius V's
-promulgation of 1570 in its first sentence, with a footnote citing the bull by
-title and date. Whether the rite after 1969 is the same rite is a question this
-file does not answer and does not need to: the line records descent of
-authority, and the departures record what changed.
+A line born at an act, as every line here is. It carries the instruments
+regulating whether and how the 1962 typical edition may still be used after the
+Missal of Paul VI: the indult of 1984, Ecclesia Dei, Summorum Pontificum,
+Universae Ecclesiae, Traditionis custodes, the Responsa and the rescript of
+2023.
+
+It forks from `editio-typica-1962` and never rejoins the Roman line, and the
+reason is the rule rather than a judgement: these acts do not revise the Missal
+of Paul VI, and the acts on that line do not revise these. They run beside each
+other. Whether the two are one rite in two forms or two rites is precisely what
+the documents on this line disagree about between 2007 and 2021, and a merge
+would assert an answer.
+
+NOTHING ON THIS LINE CARRIES A DEPARTURE. These are acts about which book may be
+used, not acts that change a text, and the line's whole content is its stations.

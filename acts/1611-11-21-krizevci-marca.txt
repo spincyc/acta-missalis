@@ -1,0 +1,19 @@
+Paul V confirms Bishop Simeon Vratanja's union and erects the Byzantine Eparchy of Marča
+
+station:    promulgated
+instrument: Apostolic Letter Divinae Maiestatis arbitrio
+authority:  Pope Paul V
+date:       1611-11-21 (day)
+kind:       apostolic-letter
+line:       byzantine-croatia-serbia
+citation:   Pope Paul V, Divinae Maiestatis arbitrio, 21 November 1611 (Marča).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Foundational canonical act of the Byzantine Catholic Church in Croatia and Serbia; earlier Slavic manuscript/print exemplars at Marča remain uncatalogued.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,20 @@
+Križevci Eparchy promulgates official Croatian Chrysostom Liturgikon translated from Rome 1970 Recensio Ruthena
+
+station:    promulgated
+instrument: Eparchial Decree No. 5/2018 (30 January 2018; ad experimentum five years)
+authority:  Eparchy of Križevci (following Congregation for the Eastern Churches Prot. N. 64/2016 of 2 February 2017)
+date:       2018-01-30 (day)
+kind:       eparchial-decree
+line:       byzantine-croatia-serbia
+citation:   Congregation approval Prot. N. 64/2016 (2 Feb 2017); Križevci Decree 5/2018 (30 Jan 2018); eastern:byzantine-regional-croatian2018.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+First official eparchial Croatian altar Chrysostom Liturgikon (expressly naming Rome 1970 Recensio Ruthena on p. 4).
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

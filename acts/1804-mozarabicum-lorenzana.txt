@@ -1,0 +1,29 @@
+Lorenzana and Arévalo issue the corrected Rome edition of the Missale Gothicum (Mozarabicum)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1804-missale-gothicum-lorenzana
+date:       1804 (year)
+kind:       printing
+line:       mozarabicum
+citation:   Missale Gothicum secundum regulam beati Isidori hispalensis episcopi (Rome: Antonius Fulgonius, 1804), BSB bsb10869679 (https://www.digitale-sammlungen.de/en/view/bsb10869679).
+instrument: none-claimed
+read from:  page-image
+edge:       book-states-it
+
+why this edge:
+Faustino Arévalo's Illustratio (cols. 1145–1146, BSB canvas 667) explicitly declares his reuse of Lesley's 1755 dissertation and notes, correction of faulty readings, and republication of the 1500/1755 colophon (even repeating 1755's 'Bagembach' misprint).
+
+why this is a distinct edition:
+Posthumous Lorenzana–Arévalo Rome edition (Fulgonius, 1804; BSB Res/2 Liturg. 222 m, 854 canvases), distinct from Lesley 1755 and Migne 1862 PL 85 (which reprinted 1755 rather than 1804); relocates Benedictio panis to p. XVI and adjusts the Advent IV Memento/Creed rubric.
+
+effect:
+No unit departure encoded in this slice; Benedictio panis relocation and Advent IV rubric adjustment are collated in mozarabic.json.
+
+effect established: not established

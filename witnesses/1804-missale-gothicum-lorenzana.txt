@@ -1,0 +1,13 @@
+Missale Gothicum secundum regulam beati Isidori (Lorenzana–Arévalo), Rome: Fulgonius, 1804
+
+language:   la
+printed:    1804
+attests:    mozarabicum-lorenzana-1804 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+The station is this 1804 Rome printing; BSB Res/2 Liturg. 222 m (bsb10869679) title, Arévalo Illustratio, and selected pages visually inspected in mozarabic.json.
+
+rights basis:
+An 1804 printing; BSB hosted images carry NoC-NC/1.0 conditions.

@@ -1,0 +1,21 @@
+Norms are given for applying Summorum Pontificum
+
+station:    promulgated
+instrument: Instruction Universae Ecclesiae
+authority:  Pontifical Commission Ecclesia Dei, with the approval of Benedict XVI
+date:       2011-04-30 (day)
+kind:       instruction
+line:       usus-antiquior
+citation:   Pontifical Commission Ecclesia Dei, Universae Ecclesiae, 30 April 2011, in Acta Apostolicae Sedis 103 (2011) 413-420; registered as work.holy-see.universae-ecclesiae.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      Not read here. src/sources/works/holy-see/universae-ecclesiae [recorded].
+
+why this edge:
+The instruction's own title and subject are the application of the motu proprio Summorum Pontificum of 7 July 2007.
+
+effect:
+No departure.
+
+effect established: yes

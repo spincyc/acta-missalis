@@ -1,0 +1,20 @@
+The Sacred Congregation of Rites approves the transitional 1965 Dominican Order of Mass
+
+station:    promulgated
+instrument: Decree Prot. n. 55/965 (4 May 1965) approving the 1965 Dominican Order of Mass (printed alongside 1960 rubric and 1961 calendar approvals)
+authority:  Sacred Congregation of Rites (under Master General Aniceto Fernández)
+date:       1965-05-04 (day)
+kind:       revision
+line:       praedicatorum
+citation:   Missale S. Ordinis Praedicatorum (Rome: Santa Sabina, 1965), PDF p. 4 printing SRC Prot. n. 55/965 dated 4 May 1965 (https://www.musicasacra.com/dominican/M65.pdf), inspected in repository review.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1939 Rome edition as the final preconciliar/transitional Dominican altar missal incorporating 1960, 1961, and 1965 decrees.
+
+effect:
+No unit departure installed in this slice. Incorporates the 1960 rubric, 1961 calendar, and 4 May 1965 Order of Mass decrees.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Sacri Ordinis Praedicatorum, Rome: Santa Sabina, 1965
+
+language:   la
+printed:    1965
+attests:    praedicatorum-src-1965 (title-and-front-matter-decrees)
+read from:  page-image
+rights:     unresolved
+
+why it attests that act:
+Original title and front-matter decrees inspected in repository review, including SRC Prot. n. 55/965 dated 4 May 1965 (PDF p. 4) alongside 1960 and 1961 approvals.
+
+rights basis:
+1965 ecclesiastical printing; metadata and protocol citations only.

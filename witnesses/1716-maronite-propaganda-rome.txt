@@ -1,0 +1,13 @@
+Second Roman Maronite Missal introducing Roman Church anaphora and Good Friday Sharar
+
+language:   Syriac / Garshuni (syr, ar)
+printed:    Rome: Propaganda Fide, 1716
+attests:    maronite-propaganda-1716 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Second Roman edition (1716), adding the Roman Church anaphora and shifting Sharar to a Good Friday adaptation.
+
+rights basis:
+Published 1716; pre-1929 United States public domain.

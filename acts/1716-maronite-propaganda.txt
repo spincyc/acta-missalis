@@ -1,0 +1,29 @@
+Second Roman Maronite Missal introducing Roman Church anaphora and Good Friday Sharar
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1716-maronite-propaganda-rome
+date:       1716 (year)
+kind:       printed-edition
+line:       west-syriac-maronite
+citation:   Missale Syriacum, Rome: Propaganda Fide, 1716 (described via Gemayel 1970, Kaufhold 1988, and Braidense catalogue MILE040858).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Second Roman printed Maronite missal standing on the same Antiochene Maronite line after the 1596 reception; original 1716 front-matter decree unread.
+
+why this is a distinct edition:
+Second Roman edition (1716), adding the Roman Church anaphora and shifting Sharar to a Good Friday adaptation.
+
+effect:
+Reorganizes the fourteen-anaphora roster, introduces the Anaphora of the Roman Church, and adapts Sharar for Good Friday.
+
+effect established: not established

@@ -1,0 +1,38 @@
+Clement VIII issues the emended Missal
+
+station:    promulgated
+instrument: Apostolic constitution Cum sanctissimum Eucharistiae sacramentum
+authority:  Clement VIII
+date:       1604-07-07 (day)
+kind:       revision
+line:       typica
+citation:   Clement VIII, Cum sanctissimum Eucharistiae sacramentum, 7 July 1604.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      pustet-1862 OCR lines 286-406
+
+dateline as printed:
+Datum Romae apud S. Marcum sub Annulo Piscatoris die vii. Julii M.DC.IV. Pontificatus nostri Anno xiii.
+
+why this edge:
+The bull says so itself: it recites that Pius V had the Missale Romanum restored
+by decree of the Council of Trent and printed at Rome, that printers' and others'
+rashness had since let errors into the books, and that it therefore emends what
+Pius V issued. The edge is the act's own account of what it is revising.
+
+quoted for the edge:
+tum  in  primis  fel.  rec.
+Pius  Paia  Quintus  Missale  Roraanum  ex  Decreto  Sac.  Concilii  Triden-
+tini  ad  veterem,  et  emendatiorem  normam  restitui,  Romaeque  imprimi
+curavit.
+
+effect:
+No departure in this slice has been established for it.
+
+on that effect:
+Not a claim that it changed nothing in Holy Week. The 1604 witness in this
+corpus is a two-column scan whose OCR interleaves the columns, so its Holy Week
+could not be read unit by unit; the question is open, not answered.
+
+effect established: not established

@@ -1,0 +1,28 @@
+Rome prints a 35-page celebrant's Khorhrdatetr paired with the 1777 Čašoc‘ lectionary
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1777-armenian-rome-khorhrdatetr
+date:       1777 (year)
+kind:       printing
+line:       armenian-catholic
+citation:   Voskanian et al. (1988), https://arar.sci.am/Content/263047/matenaget%2040.pdf, entries 677–678; NLA Koha an=40092.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Issued 'by command of the superiors' without an inspected exemplar declaration naming 1677; kept as an honest root until textually collated.
+
+why this is a distinct edition:
+Distinct 35-page two-column Rome 1777 Khorhrdatetr bound after p. 416 of the Rome 1777 Čašoc‘ (Bibliography 1512–1800 entries 677–678; NLA Koha record).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

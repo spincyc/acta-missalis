@@ -1,0 +1,13 @@
+Rome prints a 35-page celebrant's Khorhrdatetr paired with the 1777 Čašoc‘ lectionary
+
+language:   Classical Armenian (xcl)
+printed:    Rome: Propaganda Fide, 1777
+attests:    armenian-rome-khorhrdatetr-1777 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Distinct 35-page two-column Rome 1777 Khorhrdatetr bound after p. 416 of the Rome 1777 Čašoc‘ (Bibliography 1512–1800 entries 677–678; NLA Koha record).
+
+rights basis:
+Published 1777; pre-1929 United States public domain.

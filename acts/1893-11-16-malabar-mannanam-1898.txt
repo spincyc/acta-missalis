@@ -1,0 +1,20 @@
+Mannanam Qurbana preparation and pre-anaphoral Solemn Raza book approved
+
+station:    promulgated
+instrument: Imprimatur of 16 November 1893 (Changanacherry) in Mannanam Qurbana preparation and Solemn Raza book (1898)
+authority:  Bishop Charles Lavigne SJ, Vicar Apostolic of Kottayam
+date:       1893-11-16 (day)
+kind:       episcopal-imprimatur
+line:       east-syriac-malabar
+citation:   Mannanam 1898 Mar Yusuf Press book, PDF 232-233 (ULB Bonn 6834153; authority act malabar-1898-imprimatur-1893-11-16).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Local Kerala liturgical publication standing on the pre-restoration Malabar line.
+
+effect:
+Approves Syriac prayer selections by P. Cherubim and pre-anaphoral Solemn Raza rubrics.
+
+effect established: not established

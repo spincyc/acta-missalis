@@ -1,0 +1,20 @@
+Council of Hierarchs promulgates the Revised English Divine Liturgies (2006 imprint; mandatory 29 June 2007)
+
+station:    promulgated
+instrument: Signed Promulgation Foreword (6 January 2007; mandatory use 29 June 2007)
+authority:  Metropolitan Basil M. Schott and the Council of Hierarchs of the Byzantine Catholic Metropolitan Church of Pittsburgh
+date:       2007-01-06 (day)
+kind:       metropolitan-promulgation
+line:       byzantine-ruthenian-pittsburgh
+citation:   The Divine Liturgies of Our Holy Fathers John Chrysostom and Basil the Great (Pittsburgh 2006), pp. 1–3; eastern:pittsburgh-promulgation-2007.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Replaces the legacy 1964–1965 and 1978 English books with a freshly translated text from Greek compared with Slavonic across all four Metropolia eparchies.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Misal hruacki, Rijeka: Bishop Šimun Kožičić Benja, 28 April 1531 (NSK 15235)
+
+language:   cu
+printed:    1531
+attests:    slavonico-fluminis-1531 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+NSK 15235 (519 canvases) tracked as western:roman-adaptations-slavonic1531.
+
+rights basis:
+1531 printing, public domain.

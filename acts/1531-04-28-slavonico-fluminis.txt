@@ -1,0 +1,29 @@
+Bishop Šimun Kožičić Benja publishes the revised Misal hruacki at Rijeka
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1531-misal-hruacki-rijeka
+date:       1531-04-28 (day)
+kind:       revision
+line:       slavonico
+citation:   NSK 15235 (https://glagolitic.eu/?books=i&id=15235; 519 canvases); Milan Mihaljević, Slovo (2012, https://hrcak.srce.hr/87676).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Succeeds the 1483/1494/1528 Croatian Glagolitic printed sequence with an episcopally edited, vernacularized Croatian Church Slavonic redaction of the Canon and Mass text.
+
+why this is a distinct edition:
+Bishop Šimun Kožičić Benja's 28 April 1531 Rijeka private-press print (Misal hruacki), distinct from Venice 1528 by its vernacularized Croatian Church Slavonic Canon and episcopal editorial recast (Mihaljević 2012; converted to printed station per NCR-26).
+
+effect:
+Introduced substantial lexical and syntactic revisions into the Canon Missae documented in Mihaljević 2012; textual units not transcribed in this slice.
+
+effect established: not established

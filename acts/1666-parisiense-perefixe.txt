@@ -1,0 +1,26 @@
+Archbishop Hardouin de Péréfixe promulgates the 1666 Paris Missal
+
+station:    promulgated
+instrument: Archiepiscopal promulgation of the 1666 Missale Parisiense
+authority:  Archbishop Hardouin de Péréfixe de Beaumont of Paris
+date:       1666 (year)
+kind:       revision
+line:       parisiense
+citation:   Annuaire EPHE / ASR Parisian liturgy study (https://journals.openedition.org/asr/pdf/5711).
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Succeeds Gondi's 1585 edition (distinct from Archbishop Harlay's later 1685 Neo-Gallican Missal).
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for parisiense-perefixe-1666 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+17th-century revision preceding Harlay's 1685 Neo-Gallican turn; units not collated in this slice.
+
+effect established: not established

@@ -1,4 +1,4 @@
-# latin-missal: The Roman line: Tridentine mandate, typical editions, postconciliar editions
+# latin-missal: The exempting clause of Quo primum
 
 Part of the unified derived repository `spincyc/acta-missalis` (https://github.com/spincyc/acta-missalis).
 It is a replaceable build artifact generated from Triptych's tracked inventories
@@ -134,11 +134,20 @@ from the working tree."
 That ruling stands unchanged and is narrowed by nothing written here. This
 paragraph restates it, in its own terms, for the repository you are holding.
 
-One line, from the Council of Trent's decree committing the missal to the Roman
-Pontiff to the emended reprint of 2008. It is drawn as ONE line and not two
-because every act on it names its predecessor or stands in its sequence, and
-because the constitution of 1969 opens by reciting Quo primum and Pius V's
-promulgation of 1570 in its first sentence, with a footnote citing the bull by
-title and date. Whether the rite after 1969 is the same rite is a question this
-file does not answer and does not need to: the line records descent of
-authority, and the departures record what changed.
+Quo primum did not abolish every other use. It excepted those whose institution
+was approved by the Apostolic See or whose custom had been kept above two
+hundred years, and said of them in terms that it took their manner of
+celebrating away by no means.
+
+THE FIRST VERSION OF THIS NOTE ENDED: `This tracer holds no witness for any of
+them, so the line has its birth act and nothing after it. An empty branch that
+is honestly empty is the point.` That was true of the Holy Week slice and is no
+longer true of this one.
+
+The clause is still a line of ONE act, and deliberately. It is the legal fact
+that the other uses were not abolished; it is not their ancestor. Not one of the
+lines below descends from it, because Quo primum did not give those rites
+anything -- it declined to take them away, and several of them are three
+centuries older than it. Drawing an edge from this clause into the Dominican or
+the Ambrosian line would assert a derivation in exactly the direction history
+did not run.

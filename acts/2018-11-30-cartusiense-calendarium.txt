@@ -1,0 +1,20 @@
+Rome confirms the revised Carthusian proper calendar incorporated in the 2021 Missale Cartusiense
+
+station:    promulgated
+instrument: Confirmation Prot. 156/18 (30 November 2018) of the Calendarium proprium Ordinis Cartusiensis
+authority:  Congregation for Divine Worship and the Discipline of the Sacraments (confirmed calendar printed in the 2021 Missale Cartusiense)
+date:       2018-11-30 (day)
+kind:       revision
+line:       cartusiense
+citation:   Notitiae 54 (2018), printed p. 102 (PDF p. 104): Ordinis Cartusiensis: Calendarium proprium (30 nov. 2018; Prot. 156/18), https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2010/notitiae-54-%282018%29/Notitiae-595-NS-003-2018.pdf; 2021 Missale Cartusiense title and Praenotanda §2 inspected in latin-uses.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1981 postconciliar Carthusian Missal; the 2021 Missale Cartusiense prints the 2018 calendar and states in Praenotanda §2 revisions to prayers, prefaces, commons, and ritual order.
+
+effect:
+No unit departure installed in this slice. Confirms the 2018 proper calendar; 2021 Praenotanda §2 separately reports prayer, preface, common, and ritual-order changes.
+
+effect established: not established

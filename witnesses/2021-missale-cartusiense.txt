@@ -1,0 +1,13 @@
+Missale Cartusiense, Grande Chartreuse, 2021 (incorporating the 30 November 2018 calendar)
+
+language:   la
+printed:    2021
+attests:    cartusiense-calendarium-2018 (title-and-praenotanda)
+read from:  page-image
+rights:     restricted
+
+why it attests that act:
+Title page and Praenotanda §§1–2 (PDF pp. 1–5) inspected in repository review (western:monastic-carthusian-2021); Notitiae 54 (2018) p. 102 confirms the 30 November 2018 Calendarium proprium (Prot. 156/18).
+
+rights basis:
+2021 Carthusian Order edition; metadata and Praenotanda summary only, no liturgical text reproduced.

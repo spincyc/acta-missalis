@@ -1,0 +1,20 @@
+Second Alexandrian Synod prepares common ritual directions for the three Coptic anaphoras
+
+station:    promulgated
+instrument: Synodal work establishing unified common ritual directions for the three anaphoras
+authority:  Second Alexandrian Synod of the Coptic Catholic Church
+date:       1957-03-12 (day)
+kind:       synodal-decree
+line:       alexandrian-coptic
+citation:   Istifanus Daniel Girgis, coptcatholic.net/30600/ (final numbered work-list item 2); original synodal act uninspected.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `alexandrian-coptic` following `coptic-synodus-alexandrina-1898` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

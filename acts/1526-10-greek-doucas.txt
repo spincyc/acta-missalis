@@ -1,0 +1,28 @@
+Editio princeps of the Greek Divine Liturgies printed in Rome by Demetrios Doucas
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1526-doucas-rome
+date:       1526-10 (month)
+kind:       printing
+line:       byzantine-roman-greek
+citation:   EDIT16 CNCE 12035; USTC 819881; Legrand BH I 76 (printed Rome, October 1526 under Clement VII printing license).
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+Earliest printed station on the Roman Greek line; medieval Greek manuscripts (Barberini gr. 336, Sinai gr. 957, Grottaferrata Γ.β.VII) stand in the stage dossiers without an asserted print stemma.
+
+why this is a distinct edition:
+EDIT16 CNCE 12035 / USTC 819881: first printed edition of Chrysostom, Basil, and Presanctified in Greek (Rome, October 1526), distinct from all later Venetian and Propaganda printings.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

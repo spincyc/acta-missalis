@@ -1,0 +1,13 @@
+Αἱ θεῖαι λειτουργίαι (Rome: Demetrios Doucas, October 1526)
+
+language:   Greek (grc)
+printed:    1526-10
+attests:    greek-doucas-1526 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `greek-doucas-1526`.
+
+rights basis:
+Published 1526-10; pre-1929 United States public domain.

@@ -1,0 +1,29 @@
+First post-war Slovak Gréckokatolícky liturgikon published by Spolok sv. Vojtecha (ed. Emil Korba)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1976-presov-slovak-liturgikon
+date:       1976 (year)
+kind:       printing
+line:       byzantine-slovak
+citation:   Gréckokatolícky liturgikon (1976), Boháč 2014 (Theologos 2014/2).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Prepared under Prešov Ordinary Ján Hirka following the 1968 restoration (revised 1986).
+
+why this is a distinct edition:
+Trnava/Prešov: Spolok sv. Vojtecha, 1976 (ed. Emil Korba): distinct first post-war Slovak altar Liturgikon.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

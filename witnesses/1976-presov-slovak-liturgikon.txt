@@ -1,0 +1,13 @@
+Gréckokatolícky liturgikon (Spolok sv. Vojtecha, ed. Emil Korba, 1976)
+
+language:   Slovak / Church Slavonic (sk, cu)
+printed:    1976
+attests:    slovak-liturgikon-1976 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `slovak-liturgikon-1976`.
+
+rights basis:
+Published 1976; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

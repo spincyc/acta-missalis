@@ -1,0 +1,20 @@
+Ratisbon approves the fifth edition of the Missale Romano-Monasticum (1937)
+
+station:    promulgated
+instrument: Ratisbon ecclesiastical approbation of 15 August 1937 for the fifth edition of Missale Romano-Monasticum
+authority:  Ecclesiastical approbation of Ratisbon (15 August 1937; prefatory letter 24 June 1937), juxta typicam Vaticanam ac S.R.C. normas
+date:       1937-08-15 (day)
+kind:       revision
+line:       monasticum
+citation:   Missale Romano-Monasticum, Editio quinta rubric extract (https://archive.org/download/missale-romano-monasticum-1937-rubrics/Missale%20Romano-Monasticum%20%281937%29%20Rubrics.pdf), PDF p. 1 title and PDF p. 3 letter (24 June 1937) and Ratisbon approval (15 August 1937), inspected in repository review (western:monastic-benedictine-1937).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Stands on the monastic line after Paul V's 1615 unified monastic missal (intervening Urban VIII 1634, 1915, and complete 1962 editions remain open for primary acquisition).
+
+effect:
+No unit departure installed in this slice. Conforms monastic rubrics to the post-Pius X / 1920 Vatican typical Roman Missal.
+
+effect established: not established

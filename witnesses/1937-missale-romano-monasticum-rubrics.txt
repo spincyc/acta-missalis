@@ -1,0 +1,13 @@
+Missale Romano-Monasticum, Editio quinta (27-page rubric extract with 24 June 1937 letter and 15 August 1937 Ratisbon approval)
+
+language:   la
+printed:    1937
+attests:    monasticum-ratisbon-1937 (preliminary-letter-and-approval)
+read from:  page-image
+rights:     unresolved
+
+why it attests that act:
+PDF p. 1 title and PDF p. 3 prefatory letter (24 June 1937) and Ratisbon approval (15 August 1937) inspected in repository review (western:monastic-benedictine-1937).
+
+rights basis:
+1937 ecclesiastical rubric extract; metadata only.

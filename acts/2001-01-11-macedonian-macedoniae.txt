@@ -1,0 +1,20 @@
+John Paul II erects the Apostolic Exarchate of Macedonia separated from Križevci
+
+station:    promulgated
+instrument: Apostolic Constitution Macedoniae
+authority:  Pope John Paul II
+date:       2001-01-11 (day)
+kind:       apostolic-constitution
+line:       byzantine-macedonian
+citation:   Pope John Paul II, Macedoniae, 11 January 2001, AAS 93 (2001), p. 339.
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Macedoniae explicitly separates Macedonian Byzantine-rite faithful from the Eparchy of Križevci.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

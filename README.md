@@ -1,4 +1,4 @@
-# eastern-liturgies: Byzantine Catholic Church of Croatia and Serbia (Križevci & Ruski Krstur)
+# eastern-liturgies: Macedonian Greek Catholic Church (Eparchy of Strumica–Skopje)
 
 Part of the unified derived repository `spincyc/acta-missalis` (https://github.com/spincyc/acta-missalis).
 It is a replaceable build artifact generated from Triptych's tracked inventories
@@ -168,4 +168,4 @@ from the working tree."
 That ruling stands unchanged and is narrowed by nothing written here. This
 paragraph restates it, in its own terms, for the repository you are holding.
 
-From the 1611 Marča Union and 1777 Eparchy of Križevci erection through the 1933 and 1965 Slovenian editions, the 2017–2018 Croatian Chrysostom decree, the 2018 Ruski Krstur Eparchy, and the 2022–2023 official Slovenian Služebnik.
+Forks from the Eparchy of Križevci (1777) at the 2001 Apostolic Constitution Macedoniae, through the 9 December 2009 Holy See recognitio of Macedonian Chrysostom and Basil, to the 2018 Eparchy of Strumica–Skopje elevation.

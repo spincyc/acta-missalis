@@ -1,0 +1,13 @@
+Sacrae liturgiae / Αἱ θεῖαι λειτουργίαι for Italo-Greek Basilians (Rome: Zannettus, 1601)
+
+language:   Greek (grc)
+printed:    1601
+attests:    italo-grottaferrata-1601 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `italo-grottaferrata-1601`.
+
+rights basis:
+Published 1601; pre-1929 United States public domain.

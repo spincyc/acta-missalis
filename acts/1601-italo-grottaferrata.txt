@@ -1,0 +1,28 @@
+Rome Zannettus prints Sacrae liturgiae explicitly for the Italo-Greek Basilians of Grottaferrata
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1601-rome-zannettus
+date:       1601 (year)
+kind:       printing
+line:       byzantine-italo-albanian
+citation:   Sacrae liturgiae / Αἱ θεῖαι λειτουργίαι (Rome: Zannettus, 1601), eastern-local-round2:grottaferrata-1601.
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+Earliest printed Italo-Greek Basilian liturgical edition; medieval Grottaferrata manuscripts (Γ.β.VII, 1299/1300 Typikon) stand in the stage dossiers.
+
+why this is a distinct edition:
+Rome: Aloysius Zannettus, 1601 (52-leaf quarto, eastern:byzantine-greek-rome1601): distinct earliest printed book naming the Grottaferrata Typikon.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

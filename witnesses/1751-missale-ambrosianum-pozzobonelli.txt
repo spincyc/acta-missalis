@@ -1,0 +1,13 @@
+Missale Ambrosianum (editio Puteobonelliana), Milan, 1751 (mediated by Ratti & Magistretti 1913)
+
+language:   la
+printed:    1751
+attests:    ambrosianum-pozzobonelli-1751 (scholarly-attestation)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Attested via BnF FRBNF 36814098 (Missale ambrosianum duplex 1913) and Calloni 2019 p. 142.
+
+rights basis:
+A 1751 printing; no direct 1751 scan inspected here.

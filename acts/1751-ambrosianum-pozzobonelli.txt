@@ -1,0 +1,29 @@
+Cardinal Giuseppe Pozzobonelli issues the 1751 Ambrosian Missal
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1751-missale-ambrosianum-pozzobonelli
+date:       1751 (year)
+kind:       promulgation
+line:       ambrosianum
+citation:   BnF FRBNF 36814098 (https://catalogue.bnf.fr/ark:/12148/cb368140989) for Ratti & Magistretti 1913 Missale Ambrosianum duplex pairing Pozzobonelli 1751 with Ferrari 1902; Calloni 2019 p. 142 (https://iris.unive.it/retrieve/4e9c1eb0-fc5c-4f11-b523-9668f91a101b/956189-1197788.pdf).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Ratti and Magistretti's Missale Ambrosianum duplex (1913) and Calloni (2019, p. 142) identify Pozzobonelli's 1751 edition as the standard eighteenth-century archiepiscopal baseline preceding the 1902 restoration.
+
+why this is a distinct edition:
+1751 editio Puteobonelliana paired against Cardinal Ferrari's 1902 typical edition in Ratti & Magistretti's 1913 Missale Ambrosianum duplex (BnF FRBNF 36814098); converted to a printed station per Cold Review NCR-12 until Cardinal Pozzobonelli's 1751 decree is read.
+
+effect:
+No unit departure encoded in this slice.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Synod of Zamość mandates Filioque and papal commemoration and prohibits liturgical sponge and zeon
+
+station:    promulgated
+instrument: Decrees of the Synod of Zamość
+authority:  Metropolitan Lev Kyshka and the Provincial Synod of Zamość
+date:       1720-09 (month)
+kind:       provincial-synod
+line:       byzantine-ruthenian-ukrainian
+citation:   Synodus Provincialis Ruthenorum habita in civitate Zamosciae (Aug–Sept 1720), Huculak 1990.
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Standardizes Kyivan Uniate liturgy after 1692–1695 printings while codifying binding Latinizations and halting ad-hoc drift.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

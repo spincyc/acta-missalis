@@ -1,0 +1,20 @@
+Rome approves the restored Solemn Raza (inaugurated by John Paul II 8 Feb 1986)
+
+station:    promulgated
+instrument: Decree Prot. N. 955/65 (19 December 1985), AAS 78 (1986), 588-589
+authority:  Congregatio pro Ecclesiis Orientalibus
+date:       1985-12-19 (day)
+kind:       congregation-decree
+line:       east-syriac-malabar
+citation:   AAS 78 (1986), pp. 588-589 (Prot. N. 955/65, 19 December 1985; authority act malabar-955-65-1985-12-19) and 1986 Trivandrum Raza PDF 9-10.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Decree Prot. N. 955/65 expressly recites the 1962 introduction and 15 August 1968 experimental phase before approving the corrected Solemn Raza.
+
+effect:
+Approves the corrected Most Solemn Raza and orders publication; inaugurated by Pope John Paul II at Kottayam on 8 February 1986.
+
+effect established: not established

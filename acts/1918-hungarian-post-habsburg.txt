@@ -1,0 +1,20 @@
+Miklósy circulars omit imperial ruler petitions (1918) and revise Holy Cross propers (1919)
+
+station:    promulgated
+instrument: Circular 4471/1918 (and 808/1919)
+authority:  Bishop István Miklósy of Hajdúdorog
+date:       1918 (year)
+kind:       eparchial-circular
+line:       byzantine-hungarian-hajdudorog
+citation:   Miklósy Circulars 4471/1918 and 808/1919 (Ivancsó, Athanasiana 26 [2007]).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Modifies liturgical intercessions and propers after the 1918 Habsburg abdication.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale secundum ordinem Fratrum Carmelitarum, Brescia: Boninus de Boninis de Ragusia, 14 August 1490
+
+language:   la
+printed:    1490
+attests:    carmelitarum-brixiae-1490 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Earliest printed Carmelite missal (GW M24129), BnF Réserve VELINS-262, digitized at Gallica ark:/12148/bpt6k5578012t.
+
+rights basis:
+A fifteenth-century printing.

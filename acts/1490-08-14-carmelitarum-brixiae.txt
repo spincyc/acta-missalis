@@ -1,0 +1,28 @@
+Boninus de Boninis prints the editio princeps of the Carmelite missal at Brescia
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1490-missale-carmelitarum-brixiae
+date:       1490-08-14 (day)
+kind:       printing
+line:       carmelitarum
+citation:   BnF Réserve VELINS-262 / Gallica https://gallica.bnf.fr/ark:/12148/bpt6k5578012t (GW M24129).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Carmelite missal (14 August 1490, GW M24129, BnF VELINS-262). Kept as an honest root rather than inferring a direct text edge from the 1312 Ordinal or into 1574.
+
+why this is a distinct edition:
+Brescia printing by Boninus de Boninis de Ragusia dated 14 August 1490 (GW M24129; BnF VELINS-262; Gallica ark:/12148/bpt6k5578012t), distinct in city, printer, century, and setting from the 1574 Venice Giunta printing.
+
+effect:
+No departure in this slice.
+
+effect established: not established

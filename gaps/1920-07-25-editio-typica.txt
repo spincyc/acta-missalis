@@ -1,0 +1,19 @@
+Stations between this act and its parent that this record does not hold:
+
+  - typical edition of 1900
+
+The edge below this commit therefore means 'descends from', not
+'immediately follows'.
+
+The same decree says the text was drawn from the other typical edition, that of
+1900: `In qua editione, ex altera typica anni 1900 deprompta, illud tantum
+innovatum est, quod ex recentibus praescriptionibus liturgicis et ex additionibus
+et variationibus, in Breviario typico inductis, consequeretur.` That edition is
+not in this corpus and no act promulgating it is cited here, so the edge from the
+1634 revision down to 1920 crosses at least one station this record does not
+hold. It is drawn as descent, not as succession.
+
+The quotation also bounds the 1920 edition's own reach, and is why this act
+carries so few departures: it says that the only thing made new was what followed
+from the recent liturgical prescriptions and from the additions and variations
+introduced in the typical Breviary.

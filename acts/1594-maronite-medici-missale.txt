@@ -1,0 +1,28 @@
+First printed Maronite Missal (Medici Press, Rome)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1594-maronite-medici-rome
+date:       1594 (year)
+kind:       printed-edition
+line:       west-syriac-maronite
+citation:   Missale Chaldaicum iuxta ritum Ecclesiae nationis Maronitarum, Rome: Typographia Medicea, 1592/1594, 300 pp. (archive.org bub_gb_5Eqy8WGF9aQC).
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+Earliest surviving printed Maronite missal; medieval Maronite manuscripts (from 1454 BnF syr. 71 and 1566 Vat. sir. 431) precede it and are not drawn as printed stations.
+
+why this is a distinct edition:
+Editio princeps of the printed Maronite Qurbono (Rome, Medici Press, 1592/1594, 300 pp.); distinct from the 1608 beta-group reissue altering commemorated names.
+
+effect:
+Brings the Maronite Qurbono (including Sharar) into print with Roman-edited words of institution and altered epicleses relative to the 1566 manuscript tradition.
+
+effect established: not established

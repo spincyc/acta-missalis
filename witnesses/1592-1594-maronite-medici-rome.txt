@@ -1,0 +1,13 @@
+First printed Maronite Missal (Medici Press, Rome)
+
+language:   Syriac / Garshuni / Latin (syr, ar, la)
+printed:    Rome: Typographia Medicea, 1592/1594
+attests:    maronite-medici-missale-1594 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Editio princeps of the printed Maronite Qurbono (Rome, Medici Press, 1592/1594, 300 pp.); distinct from the 1608 beta-group reissue altering commemorated names.
+
+rights basis:
+Published 1592/1594; pre-1929 United States public domain (Archive.org bub_gb_5Eqy8WGF9aQC inspected).

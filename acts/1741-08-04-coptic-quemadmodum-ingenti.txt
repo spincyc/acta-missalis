@@ -1,0 +1,19 @@
+Benedict XIV establishes episcopal jurisdiction for Coptic Catholics in Egypt under Bishop Athanasius of Jerusalem
+
+station:    promulgated
+instrument: Bull Quemadmodum ingenti
+authority:  Pope Benedict XIV
+date:       1741-08-04 (day)
+kind:       papal-bull
+line:       alexandrian-coptic
+citation:   Cited to 4 August 1741; archival compilation lead in R. De Martinis, Iuris Pontificii de Propaganda Fide, Pars prima, Tomus III (https://archive.org/details/iurispontificii03martgoog); exact Latin folio uninspected.
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Earliest jurisdictional act on the Coptic Catholic line; no instrument links it textually to Tuki's 1736 printing.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,13 @@
+Messale Ambrosiano (seconda edizione), Premesse/Praenotanda official consultation PDF, Milan, 2024 (with 2026 Latin editio typica altera)
+
+language:   la
+printed:    2024
+attests:    ambrosianum-delpini-promulgatio-2024 (decree-printed-in-book)
+read from:  page-image
+rights:     restricted
+
+why it attests that act:
+Official archdiocesan consultation PDF prints full signed texts of Mediolanensis Ecclesia (7 December 2023, Prot. 183/22, p. XI) and Delpini's promulgation decree (28 March 2024, Prot. Gen. 00822/24, pp. V–VIII), visually inspected in ambrosian.json.
+
+rights basis:
+Modern 2024 protected consultation PDF; metadata and decree citations only, no protected liturgical text reproduced.

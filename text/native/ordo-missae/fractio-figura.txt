@@ -1,0 +1,9 @@
+corporatio 1.
+nativitas 2.
+circumcisio 3.
+apparitio 4.
+passio 5.
+mors 6.
+resurrectio 7.
+gloria 8.
+regnum 9.

@@ -1,0 +1,13 @@
+Snagov Greek–Arabic Liturgikon of Athanasios Dabbas (Snagov, 1701)
+
+language:   Greek (grc)
+printed:    1701
+attests:    melkite-snagov-1701 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `melkite-snagov-1701`.
+
+rights basis:
+Published 1701; pre-1929 United States public domain.

@@ -1,0 +1,28 @@
+Athanasios Dabbas prints the Snagov Greek–Arabic Liturgikon (pre-1724 shared Antiochian recension)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1701-snagov-dabbas
+date:       1701 (year)
+kind:       printing
+line:       byzantine-melkite
+citation:   Snagov Greek–Arabic Liturgikon (1701), Feodorov 2023 (OAPEN 20.500.12657/76898).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Greek–Arabic Liturgikon on the Antiochian-Melkite line; earlier manuscript revision by Meletios Karmé (1612) stands in the stage dossier.
+
+why this is a distinct edition:
+Snagov 1701 Greek–Arabic Liturgikon (eastern:byzantine-greek-snagov1701): distinct earliest printed Antiochian Greek–Arabic Liturgikon, later used in the 1743 Roman correction project.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

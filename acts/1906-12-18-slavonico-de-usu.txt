@@ -1,0 +1,20 @@
+The Holy See codifies territorial privilege and edition discipline for the Slavonic Roman liturgy
+
+station:    promulgated
+instrument: Decree De usu linguae slavonicae in sacra liturgia (18 December 1906, ASS 40 [1907] pp. 54–58; republished AAS 1 [1909], pp. 577–580)
+authority:  Sacred Congregation of Rites (republished by the Sacred Consistorial Congregation in AAS 1909)
+date:       1906-12-18 (day)
+kind:       instruction
+line:       slavonico
+citation:   AAS 1 (1909), pp. 577–580 (https://www.vatican.va/archive/aas/documents/AAS-01-1909-ocr.pdf), formally republishing the SRC decree of 18 December 1906 (ASS 40 [1907], pp. 54–58).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows Parčić's 1893 Vatican Polyglot printing by regulating where and under what disciplinary conditions the approved Slavonic Roman Missal may be celebrated (reconciling 1906 and 1909 references as one instrument).
+
+effect:
+Defined the Slavonic Roman liturgy as a strictly local privilege in the provinces of Gorizia, Zadar, and Zagreb under Vatican-approved editions.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Acta Apostolicae Sedis, vol. 1 (1909), pp. 577–580 — Consistorial republication of SRC Decree De usu linguae slavonicae (18 Dec 1906)
+
+language:   la
+printed:    1909
+attests:    slavonico-de-usu-1906 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Official Vatican AAS vol. 1 (1909) republication of the 18 December 1906 SRC decree.
+
+rights basis:
+Pre-1929 AAS volume (1909), public domain.

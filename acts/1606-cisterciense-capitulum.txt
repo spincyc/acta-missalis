@@ -1,0 +1,20 @@
+The 1601 and 1605 General Chapters adopt Roman conformity in the Cistercian Canon
+
+station:    promulgated
+instrument: Decrees of the 1601 and 1605 General Chapters attested in the Annotanda of the 1606 Paris Missale ad usum Sacri Ordinis Cisterciensis
+authority:  Cistercian General Chapters of 1601 and 1605
+date:       1606 (year)
+kind:       revision
+line:       cisterciense
+citation:   Missale ad usum Sacri Ordinis Cisterciensis (Paris, 1606), BSB bsb10496382 (https://www.digitale-sammlungen.de/en/view/bsb10496382), Annotanda canvas 27 and Ordinary/Canon canvases 234–254 inspected in cistercian.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1487 Cîteaux mandate on the Cistercian line; four bounded Ordinary, Canon, and rubric revisions between 1487 and 1606 are text-collated in cistercian.json.
+
+effect:
+No unit departure installed in this act tree. Adopts Roman conformity in the Canon while preserving traditional Cistercian Confiteor and preparation forms (four text-collated changes documented in cistercian.json).
+
+effect established: not established

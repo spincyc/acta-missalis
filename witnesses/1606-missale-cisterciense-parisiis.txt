@@ -1,0 +1,13 @@
+Missale ad usum Sacri Ordinis Cisterciensis, Paris, 1606 (BSB bsb10496382)
+
+language:   la
+printed:    1606
+attests:    cisterciense-capitulum-1606 (title-annotanda-and-collated-ordinary)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+BSB bsb10496382 title (canvas 1), Annotanda citing 1601 and 1605 General Chapters (canvases 27–28), and Ordinary/Canon/March calendar leaves inspected and collated in cistercian.json.
+
+rights basis:
+A seventeenth-century printing.

@@ -1,0 +1,29 @@
+The Roman Missal is printed in Old Church Slavonic in the Glagolitic script
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1893-missale-romanum-slavonico
+date:       1893 (year)
+kind:       printing
+line:       slavonico
+citation:   See the witness record 1893-missale-romanum-slavonico for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Dragutin Parčić's 1893 Vatican Polyglot edition succeeds and revises Matija Karaman's 1741 Propaganda Fide edition in the Vatican-printed Slavonic Roman Missal sequence (attributed via Vajs 1927 and Croatian Glagolitic bibliography).
+
+why this is a distinct edition:
+The 1893 Vatican Polyglot printing. Nothing else in this file is in this language or this script.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

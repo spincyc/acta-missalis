@@ -1,0 +1,17 @@
+Missale Romanum Slavonico idiomate, Rome: Ex Typographia Polyglotta, 1893
+
+language:   cu
+printed:    1893
+attests:    slavonico-1893 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing. The item's own title is set in GLAGOLITIC
+CHARACTERS beside the Latin one, and its language field is `chu`, Church
+Slavonic [verified]. This is the Roman rite in another language and another
+script, printed by the Vatican Polyglot Press -- not a use exempted by Quo
+primum, and not a lay translation.
+
+rights basis:
+An 1893 printing, before the pre-1931 United States line; CC public-domain mark [verified].

@@ -1,0 +1,16 @@
+Ordo missalis secundum ritum ordinis Premonstratensis, [Strasbourg], [circa 1510]
+
+language:   la
+printed:    1510
+attests:    praemonstratense-argentorati-1510 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, and the book's own opening words are its title in
+the catalogue and its declaration of use: `Jn nomine d[omi]ni Jncipit ordo
+missalis s[e]c[un]d[u]m ritu[is] ordinis Premonstraten[sis]` [verified at the
+IIIF manifest].
+
+rights basis:
+An early sixteenth-century printing.

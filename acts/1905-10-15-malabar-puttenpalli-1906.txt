@@ -1,0 +1,20 @@
+Puttenpalli reorganized travel missal with SRC-approved appended Masses
+
+station:    promulgated
+instrument: Approval of 15 October 1905 (citing 10 June 1904 permission and SRC 31 July 1905) in Puttenpalli travel missal (1906)
+authority:  Bishop Aloysius Pareparambil, Vicar Apostolic of Ernakulam (citing SRC 31 July 1905)
+date:       1905-10-15 (day)
+kind:       episcopal-approval
+line:       east-syriac-malabar
+citation:   Ordo Chaldaicus, Puttenpalli: Mar Thoma Shliha Press, 1906, PDF 6 & PDF 508-509 (ULB Bonn 3724391; authority acts malabar-1906-approval-1905-10-15 & malabar-permission-1904-06-10).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Bishop Pareparambil's 10 June 1904 permission and 15 October 1905 approval expressly name the 1775/1845 Propaganda exemplar being reorganized.
+
+effect:
+Gathers the scattered Ordo of the 1775/1845 Propaganda exemplar into one location, moves Rogation readings into proper places, and appends new Masses granted by SRC on 31 July 1905.
+
+effect established: not established

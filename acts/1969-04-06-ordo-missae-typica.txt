@@ -1,0 +1,21 @@
+The 1969 Ordo Missae and General Instruction are issued as typical
+
+station:    promulgated
+instrument: SCR Decree promulgating Ordo Missae editio typica and Institutio Generalis (6 April 1969)
+authority:  Sacred Congregation of Rites (Benno Card. Gut, Prefect; Annibale Bugnini, Secretary)
+date:       1969-04-06 (day)
+kind:       promulgation
+line:       typica
+citation:   Sacred Congregation of Rites, Decree of 6 April 1969 promulgating Ordo Missae editio typica, in Notitiae 5 (1969), p. 147; cataloged in Notitiae 21 (1985), p. 397 item I.1.1.4.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      Notitiae 5 (1969), p. 147.
+
+why this edge:
+Directly executes Paul VI's 3 April 1969 Apostolic Constitution Missale Romanum three days later (Easter Sunday, 6 April 1969), publishing the 174-page typical Ordo Missae ahead of the 26 March 1970 complete Missal.
+
+effect:
+Publishes the typical postconciliar Ordo Missae and original Institutio Generalis Missalis Romani.
+
+effect established: yes

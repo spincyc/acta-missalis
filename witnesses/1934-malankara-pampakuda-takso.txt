@@ -1,0 +1,13 @@
+First Catholic Syro-Malankara printed Qurbana at Pampakuda
+
+language:   Syriac / Malayalam (syr, ml)
+printed:    Pampakuda, Kerala: Mar Julius Press, 1934
+attests:    malankara-pampakuda-1934 (unstated)
+read from:  not-read
+rights:     unresolved
+
+why it attests that act:
+1934 two-anaphora Catholic Syriac printing at Pampakuda, distinct from the non-Catholic 1886/1931 Pampakuda editions.
+
+rights basis:
+Published 1934 outside US; rights status unresolved, no text carried in this slice.

@@ -1,0 +1,29 @@
+First Catholic Syro-Malankara printed Qurbana at Pampakuda
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1934-malankara-pampakuda-takso
+date:       1934 (year)
+kind:       printed-edition
+line:       west-syriac-malankara
+citation:   Attested in Eugene Tisserant DTC 14.2 col. 3158 and Lugmayr (2013) / contemporary page image (eastern:malankara-pampakuda-1934).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+First local Catholic printing of the Syro-Malankara West Syriac Qurbana after the 1930 reunion.
+
+why this is a distinct edition:
+1934 two-anaphora Catholic Syriac printing at Pampakuda, distinct from the non-Catholic 1886/1931 Pampakuda editions.
+
+effect:
+Provides an early Catholic two-anaphora Syriac Qurbana printing in Kerala following the 1930 reunion.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Synod of Alexandria codifies the three-anaphora Euchologion norm and Mass rubrics
+
+station:    promulgated
+instrument: Synodus Alexandrina Coptorum habita Cairi in Aegypto anno MDCCCXCVIII (Rome, 1899)
+authority:  Synod of Alexandria of the Copts (recognized by S.C. de Propaganda Fide pro negotiis ritus orientalis, 1 May 1899 after papal audience 23 April 1899)
+date:       1898-06-03 (day)
+kind:       synodal-decree
+line:       alexandrian-coptic
+citation:   ULB Bonn 324533 (https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/324533/manifest), Sectio II pp. 51–53, 90–92, 105–108, recognitio p. 266 (sessions 18 January–3 June 1898).
+instrument: cited-in-corpus
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `alexandrian-coptic` following `coptic-christi-domini-1895` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

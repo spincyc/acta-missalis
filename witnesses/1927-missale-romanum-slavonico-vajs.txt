@@ -1,0 +1,13 @@
+Missale Romanum Slavonico idiomate, ed. Josef Vajs (Rome: Typis Polyglottis Vaticanis, 1927) & SRC Decree Zagrabien. et aliarum (AAS 19, p. 156)
+
+language:   cu
+printed:    1927
+attests:    slavonico-vajs-1927 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Official 9 March 1927 SRC decree in AAS 19 (1927), p. 156 and Vajs's 1927 Vatican Polyglot Press edition.
+
+rights basis:
+Pre-1929 Vatican printing and AAS vol. 19 (1927), public domain.

@@ -1,0 +1,20 @@
+The Holy See approves Vajs's 1927 Slavonic Roman Missal in Latin characters with parallel Glagolitic Canon
+
+station:    promulgated
+instrument: Decree Zagrabien. et aliarum (9 March 1927, AAS 19 [1927], p. 156) authorizing Josef Vajs's 1927 Vatican Polyglot Press Missale Romanum Slavonico idiomate
+authority:  Sacred Congregation of Rites (under Pope Pius XI)
+date:       1927-03-09 (day)
+kind:       promulgation
+line:       slavonico
+citation:   SRC Decree Zagrabien. et aliarum, 9 March 1927, AAS 19 (1927), p. 156 (https://www.vatican.va/archive/aas/documents/AAS-19-1927-ocr.pdf); Missale Romanum Slavonico idiomate, ed. Josef Vajs (Rome: Typis Polyglottis Vaticanis, 1927; https://books.google.com/books?id=e6cgAQAAMAAJ).
+instrument: cited-externally
+read from:  ocr-only
+edge:       line-order
+
+why this edge:
+The 9 March 1927 SRC decree explicitly authorizes the new typical Vatican Polyglot edition edited by Josef Vajs for the Slavic dioceses regulated under the 1906/1909 discipline.
+
+effect:
+Conformed the Slavonic Roman Missal to the 1920 typical Roman Missal and introduced the Latin alphabet for the main Church Slavonic text while retaining Glagolitic in parallel columns for the Canon Missae.
+
+effect established: not established

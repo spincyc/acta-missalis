@@ -1,0 +1,32 @@
+A 1500 Lyon missal is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1500-missale-lugdunense
+date:       1500 (year)
+kind:       printing
+line:       lugdunense
+citation:   USUARIUM Book 7242 (https://usuarium.elte.hu/book/7242/view); tracked as western:french-lyon-usuarium-7242.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the Use of Lyon in chronological print order preceding Janon Carcan's 1503 edition.
+
+what each book declares its use to be:
+1487 ISTC im00670000 declares 'Missale Lugdunense'; 1500 USUARIUM 7242 records 'Missale Lugdunense'.
+
+why this is a distinct edition:
+1500 printing catalogued in USUARIUM 7242 (western:french-lyon-usuarium-7242), distinct in year from 1487 Neumeister and 1503 Carcan.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

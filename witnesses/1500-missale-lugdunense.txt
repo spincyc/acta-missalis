@@ -1,0 +1,13 @@
+Missale Lugdunense, Lyon, 1500 (USUARIUM 7242)
+
+language:   la
+printed:    1500
+attests:    lugdunense-1500 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Catalogued in USUARIUM Book 7242 (tracked as western:french-lyon-usuarium-7242).
+
+rights basis:
+1500 incunable, public domain.

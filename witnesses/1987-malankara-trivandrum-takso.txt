@@ -1,0 +1,13 @@
+1987 Syro-Malankara Qurbono Takso with expanded anaphora repertoire
+
+language:   Malayalam / Syriac (ml, syr)
+printed:    Trivandrum: Syro-Malankara Catholic Archieparchy, 1987
+attests:    malankara-takso-1987 (unstated)
+read from:  page-image
+rights:     restricted
+
+why it attests that act:
+1987 printed Takso with expanded anaphoral selection, distinct from 1966 and the 2006-2007 synodally revised Taksa.
+
+rights basis:
+Published 1987; modern ecclesiastical copyright retained, no text carried in this slice.

@@ -1,0 +1,29 @@
+1987 Syro-Malankara Qurbono Takso with expanded anaphora repertoire
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1987-malankara-trivandrum-takso
+date:       1987 (year)
+kind:       printed-edition
+line:       west-syriac-malankara
+citation:   1987 Syro-Malankara Takso scan (archive.malankaralibrary.com; eastern:syriac-malankara-mal-1987-takso).
+instrument: none-claimed
+read from:  page-image
+edge:       attributed
+
+why this edge:
+Subsequent Syro-Malankara Qurbono Takso witness prior to the 2006-2007 synodal revision.
+
+why this is a distinct edition:
+1987 printed Takso with expanded anaphoral selection, distinct from 1966 and the 2006-2007 synodally revised Taksa.
+
+effect:
+Expands the printed Syro-Malankara anaphora repertoire relative to the earlier two-anaphora 1934 book.
+
+effect established: not established

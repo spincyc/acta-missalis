@@ -1,0 +1,20 @@
+Postconciliar experimental simplified Maronite Qurbono approved
+
+station:    promulgated
+instrument: Patriarchal Decree 43/1973 (cited in the 2005 Patriarchal Introduction)
+authority:  Maronite Patriarchate (Bkerke)
+date:       1973 (year)
+kind:       patriarchal-decree
+line:       west-syriac-maronite
+citation:   Cited as Decree 43/1973 in the 2005 Patriarchal Introduction printed in the 2012 approved English Qurbono PDF p. 6; official 1992 Introduction (stmaron.org/qurbono).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+First official postconciliar patriarchal liturgical decree on the Maronite line following the pre-Vatican II Dibs tradition.
+
+effect:
+Approves the simplified postconciliar Arabic/Syriac Qurbono experiment replacing informal 1959 practical editions.
+
+effect established: not established

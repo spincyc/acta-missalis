@@ -1,0 +1,28 @@
+Lucantonio Giunta prints the Cassinese (Santa Giustina) monastic missal at Venice
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1506-missale-casinense-venetiis
+date:       1506-04-18 (day)
+kind:       printing
+line:       monasticum
+citation:   USUARIUM 751 (https://usuarium.elte.hu/book/751/view), verified in monastic-2026-10-20.json.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Cassinese / Santa Giustina monastic missal (Venice: Lucantonio Giunta, 18 April 1506; USUARIUM 751), standing on a distinct Italian congregational branch from the German Bursfelde books.
+
+why this is a distinct edition:
+Venice printing by Lucantonio Giunta dated 18 April 1506 (USUARIUM 751, colophon p. 246), distinct in press, year, and setting from the 1580 Domenico Nicolini Cassinese printing.
+
+effect:
+No departure in this slice.
+
+effect established: not established

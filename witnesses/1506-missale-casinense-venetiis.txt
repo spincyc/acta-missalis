@@ -1,0 +1,13 @@
+Missale Casinense, alias Sanctae Iustinae, Venice: Lucantonio Giunta, 18 April 1506 (USUARIUM 751)
+
+language:   la
+printed:    1506
+attests:    monasticum-casinense-1506 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Venice 18 April 1506 Giunta printing for the Cassinese / Santa Giustina Congregation (USUARIUM 751, colophon p. 246).
+
+rights basis:
+A sixteenth-century printing.

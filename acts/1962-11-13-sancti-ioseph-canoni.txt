@@ -1,0 +1,21 @@
+John XXIII inserts St. Joseph into the Communicantes of the Roman Canon
+
+station:    promulgated
+instrument: SRC Decree De S. Ioseph nomine Canoni Missae inserendo (13 November 1962)
+authority:  John XXIII, through the Sacred Congregation of Rites
+date:       1962-11-13 (day)
+kind:       liturgical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, De S. Ioseph nomine Canoni Missae inserendo, 13 November 1962 (effective 8 December 1962), in Acta Apostolicae Sedis 54 (1962), p. 873 (inspected page image in roman.json roman-stages-source-joseph).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+locus:      AAS 54 (1962), p. 873 (inspected in roman.json).
+
+why this edge:
+Directly amends the Communicantes of the 1962 typical Roman Missal effective 8 December 1962.
+
+effect:
+Inserts 'sed et beati Ioseph, eiusdem Virginis Sponsi' into the Roman Canon Communicantes.
+
+effect established: yes

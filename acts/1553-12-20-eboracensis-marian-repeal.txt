@@ -1,0 +1,20 @@
+Mary I's First Statute of Repeal restores Catholic York liturgy (sustained via existing prints and updated MSS)
+
+station:    promulgated
+instrument: First Statute of Repeal (1 Mary sess. 2 c. 2), effective 20 December 1553
+authority:  Crown in Parliament of England (Mary I)
+date:       1553-12-20 (day)
+kind:       promulgation
+line:       eboracensis
+citation:   Statute 1 Mary sess. 2 c. 2 (effective 20 December 1553), repealed in 1 Eliz. 1 c. 2 (https://www.legislation.gov.uk/aep/Eliz1/1/2); Marian York celebration attested in BL Add MS 43380.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Repeals the Edwardian Acts of Uniformity; Marian celebration in York is materially attested by 1554–1558 Philip & Mary reconciliation collects entered into BL Add MS 43380, though no new printed York edition appeared.
+
+effect:
+Temporarily restored lawful celebration of the York rite (1553–1559) without new printed editions.
+
+effect established: not established

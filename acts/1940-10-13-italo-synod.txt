@@ -1,0 +1,20 @@
+First Inter-Eparchial Synod at Grottaferrata establishes shared Byzantine liturgical renewal principles
+
+station:    promulgated
+instrument: First Inter-Eparchial Synod at Grottaferrata (13–16 October 1940)
+authority:  Bishops of Lungro and Piana and Archimandrite of Grottaferrata
+date:       1940-10-13 (day)
+kind:       inter-eparchial-synod
+line:       byzantine-italo-albanian
+citation:   First Inter-Eparchial Synod, 13–16 October 1940 (eastern:byzantine-greek-italian1940).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Unites the three autonomous Italo-Albanian circumscriptions in a common Byzantine liturgical renewal program.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,29 @@
+Cairo Catholic St. Mark Press prints the Coptic-Arabic Euchologion with relocated intercessions
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1898-coptic-cairo-khulagi
+date:       1898 (year)
+kind:       printing
+line:       alexandrian-coptic
+citation:   M. Chaîne, ROC 17 (1912), p. 229; H. Lietzmann, Messe und Herrenmahl (1926), p. 12; E. Hammerschmidt (1957), p. 4.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Chronological and historical succession within line `alexandrian-coptic` following `coptic-tuki-1736` (attributed; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+why this is a distinct edition:
+Distinct Cairo 1898 printing (Catholic St. Mark press, 317 pp., Kammerer 1410), attested by Chaîne (1912, p. 229) as a modified re-edition of Tuki 1736 and by Lietzmann (1926, p. 12) as relocating the entire intercession before all anaphoras. Kept as a printed station because the inspected 1898 synod acts do not name or promulgate this printing.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Cairo Catholic St. Mark Press prints the Coptic-Arabic Euchologion with relocated intercessions
+
+language:   Coptic / Arabic (cop, ar)
+printed:    Cairo: Catholic Coptic Patriarchate, 1898
+attests:    coptic-cairo-khulagi-1898 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Distinct Cairo 1898 printing (Catholic St. Mark press, 317 pp., Kammerer 1410), attested by Chaîne (1912, p. 229) as a modified re-edition of Tuki 1736 and by Lietzmann (1926, p. 12) as relocating the entire intercession before all anaphoras. Kept as a printed station because the inspected 1898 synod acts do not name or promulgate this printing.
+
+rights basis:
+Published 1898; pre-1929 United States public domain (attested via Chaîne 1912 & Lietzmann 1926).

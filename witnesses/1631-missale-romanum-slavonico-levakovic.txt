@@ -1,0 +1,13 @@
+Missale Romanum Slavonico idiomate, ed. Rafael Levaković, Rome: Propaganda Fide, 1631 (NSK RIIA-4-2a)
+
+language:   cu
+printed:    1631
+attests:    slavonico-ecclesia-catholica-1631 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Carries Urban VIII's brief Ecclesia catholica (29 April 1631) in front matter; inspected in slavonic-roman.json.
+
+rights basis:
+1631 printing, public domain.

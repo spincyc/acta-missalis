@@ -1,0 +1,20 @@
+Urban VIII promulgates the post-Tridentine Propaganda Fide Glagolitic Missal (Levaković)
+
+station:    promulgated
+instrument: Apostolic Brief Ecclesia catholica (29 April 1631; posted 29 November 1631) promulgating Rafael Levaković's Glagolitic Roman Missal
+authority:  Pope Urban VIII (Sacred Congregation de Propaganda Fide)
+date:       1631-04-29 (day)
+kind:       promulgation
+line:       slavonico
+citation:   NSK Zagreb RIIA-4-2a (https://urn.nsk.hr/urn:nbn:hr:238:717907); Urban VIII brief Ecclesia catholica (29 April 1631); staged as slavonic-roman:1631.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Resumes Glagolitic Roman Missal printing a century after Kožičić's 1531 Rijeka print, now under direct Roman Propaganda Fide authority.
+
+effect:
+Conformed the Slavonic missal to the post-Tridentine Urbanian Roman Missal with East Slavonic linguistic redaction; body units not transcribed in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Parisiense, Paris: Jean Dupré & Didier Huym, 22 September 1481 (GW M24596)
+
+language:   la
+printed:    1481
+attests:    parisiense-dupre-1481 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Digitized copy OEXV228 and GW M24596 inspected in french-local-round2.json.
+
+rights basis:
+1481 incunable, public domain.

@@ -1,0 +1,28 @@
+The Paris missal editio princeps is printed (Jean Dupré & Didier Huym)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1481-missale-parisiense-dupre
+date:       1481-09-22 (day)
+kind:       printing
+line:       parisiense
+citation:   GW M24596 (https://www.gesamtkatalogderwiegendrucke.de/docs/M24596.htm); digitized witness https://archive.org/details/OEXV228.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Missale Parisiense (22 September 1481, Paris: Jean Dupré & Didier Huym, GW M24596; already staged as french-local-round2-paris:book).
+
+why this is a distinct edition:
+22 September 1481 Paris editio princeps (GW M24596; digitized copy OEXV228 on Internet Archive), foundational printed witness of the Parisian use.
+
+effect:
+No departure read in this slice; establishes the printed root of the parisiense line.
+
+effect established: not established

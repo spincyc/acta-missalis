@@ -1,0 +1,17 @@
+Missale fratrum Carmelitarum Ordinis beatae Dei genitricis Mariae, Venice: apud Iuntas, 1621
+
+language:   la
+printed:    1621
+attests:    carmelitarum-capitulum-1621 (instrument-on-the-title-page)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The title states the two instruments together: `Capituli Generalis decreto, ad
+praescriptum Breuiarij eiusdem Ordinis auctoritate apostolica approbati,
+restitutum. Et reuerendissimi prioris generalis magistri Sebastiani Fantoni
+Romani iussu` -- restored by decree of the General Chapter, and by the order of
+the Prior General [verified at the Internet Archive metadata record].
+
+rights basis:
+A 1621 printing; CC public-domain mark, National Central Library of Rome [verified].

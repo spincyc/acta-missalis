@@ -1,0 +1,20 @@
+Pope Francis elevates the Apostolic Exarchate to the Eparchy of the Assumption in Strumica–Skopje
+
+station:    promulgated
+instrument: Holy See Bollettino B0399 elevating Macedonian Exarchate to Eparchy of Strumica–Skopje
+authority:  Pope Francis
+date:       2018-05-31 (day)
+kind:       papal-elevation
+line:       byzantine-macedonian
+citation:   Holy See Press Office Bollettino B0399, 31 May 2018 (00873).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Elevates the Macedonian Greek Catholic Church to full eparchial rank under Bishop Kiro Stojanov.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

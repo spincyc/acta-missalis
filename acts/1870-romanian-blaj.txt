@@ -1,0 +1,29 @@
+Latinizing Blaj Liturghier of 1870 shifts Romanian liturgical vocabulary toward Latin forms
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1870-blaj-liturghier
+date:       1870 (year)
+kind:       printing
+line:       byzantine-romanian-blaj
+citation:   Blaj 1870 Liturghier, romanian-blaj:1870-revision.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Latin-script linguistic revision of the Blaj Liturghier documented in Foia basericesca (1885) and Bălan (1915).
+
+why this is a distinct edition:
+Blaj 1870 Liturgiariulu (romanian-blaj:1870-revision): distinct Latin-script linguistic revision.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

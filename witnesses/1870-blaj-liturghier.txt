@@ -1,0 +1,13 @@
+Liturgiariulu (Blaj, 1870)
+
+language:   Romanian (ro)
+printed:    1870
+attests:    romanian-blaj-1870 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `romanian-blaj-1870`.
+
+rights basis:
+Published 1870; pre-1929 United States public domain.

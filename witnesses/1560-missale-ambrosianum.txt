@@ -1,0 +1,13 @@
+Missale iuxta morem sanctissimi doctoris et pontificis Ambrosii, 1560 (Amiet 0038 / USUARIUM 6039)
+
+language:   la
+printed:    1560
+attests:    ambrosianum-mediolani-1560 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this catalogued 1560 printing.
+
+rights basis:
+A 1560 printing; catalogue attestation only, no digital copy acquired.

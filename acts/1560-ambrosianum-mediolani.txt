@@ -1,0 +1,32 @@
+The Ambrosian missal is printed in 1560 prior to post-Tridentine revision
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1560-missale-ambrosianum
+date:       1560 (year)
+kind:       printing
+line:       ambrosianum
+citation:   USUARIUM 6039 (Amiet 0038), https://usuarium.elte.hu/book/6039/view.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the Ambrosian use of Milan, and 1560 follows 1499 in chronological order without claiming direct typesetting descent.
+
+what each book declares its use to be:
+1499 declares Missale Ambrosianum; 1560 declares Missale iuxta morem sanctissimi doctoris et pontificis Ambrosii (USUARIUM 6039 / Amiet 0038).
+
+why this is a distinct edition:
+Sixteenth-century pre-Tridentine printing catalogued as Amiet 0038 / USUARIUM 6039, sixty-one years after Pachel 1499 and thirty-four years before Visconti 1594.
+
+effect:
+No departure. No unit of this use has been read in this slice.
+
+effect established: not established

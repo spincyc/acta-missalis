@@ -1,0 +1,20 @@
+Benedict XIII confirms the liturgical and disciplinary decrees of the Synod of Zamość
+
+station:    promulgated
+instrument: Papal Brief Apostolatus officium
+authority:  Pope Benedict XIII
+date:       1724-07-19 (day)
+kind:       papal-brief
+line:       byzantine-ruthenian-ukrainian
+citation:   Pope Benedict XIII, Apostolatus officium, 19 July 1724 (Huculak 1990).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Apostolatus officium formally confirms and invests the 1720 Synod of Zamość decrees with papal authority.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

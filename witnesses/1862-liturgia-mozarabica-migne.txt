@@ -1,0 +1,16 @@
+Liturgia Mozarabica secundum regulam beati Isidori, Paris: J.-P. Migne, 1862
+
+language:   la
+printed:    1862
+attests:    mozarabicum-migne-1862 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, and its own title says what it reprints: the first
+volume contains the Missale mixtum adorned with the preface, notes and
+appendices of Alexander Lesley. That statement is what the edge from the 1755
+station rests on, and it is the only `book-states-it` edge among the uses.
+
+rights basis:
+An 1862 printing; marked NOT_IN_COPYRIGHT, Harvard copy [verified].

@@ -1,0 +1,13 @@
+Леітоургіаріон или Служебникъ, 4th impression (Pochaiv, 1788)
+
+language:   Church Slavonic (cu)
+printed:    1788
+attests:    belarusian-pochaiv-1788 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `belarusian-pochaiv-1788`.
+
+rights basis:
+Published 1788; pre-1929 United States public domain.

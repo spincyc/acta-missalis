@@ -1,0 +1,32 @@
+Pochaiv 1788 fourth impression with expanded priestly preparation rubrics
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1788-pochaiv-fourth
+date:       1788 (year)
+kind:       printing
+line:       byzantine-belarusian
+citation:   Леітоургіаріон или Служебникъ (Pochaiv, 1788), byzantine-stages:pochaiv1788.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Late 18th-century Basilian printing circulating across Belarusian and Ukrainian Uniate parishes before Russian partitions.
+
+what each book declares its use to be:
+Kyivan Uniate Basilian Sluzhebnik
+
+why this is a distinct edition:
+Pochaiv 1788 4th impression (eastern:byzantine-slavic-pochaiv1788): distinct fourth impression with expanded preparation rubrics.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

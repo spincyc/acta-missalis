@@ -1,0 +1,20 @@
+Pius XI creates the Apostolic Exarchate of Greece centered in Athens under Bishop George Calavassy
+
+station:    promulgated
+instrument: Division into the Apostolic Exarchates of Greece (Athens) and Istanbul
+authority:  Pope Pius XI
+date:       1932-06-11 (day)
+kind:       papal-reorganization
+line:       byzantine-roman-greek
+citation:   11 June 1932 division establishing Exarchatus Apostolicus Graeciae (Athens) and Istanbul (AAS 24 [1932]).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Divides the 1911 Constantinople jurisdiction into Athens (Greece) and Istanbul (Turkey) following the 1922–1923 population exchange.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

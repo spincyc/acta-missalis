@@ -1,0 +1,20 @@
+Pope Julius II ratifies the Capilla Mozárabe foundation for daily Mozarabic Mass
+
+station:    promulgated
+instrument: Papal bull Admonet nos ratifying Cardinal Cisneros's Capilla Mozárabe (Corpus Christi Chapel) in Toledo Cathedral
+authority:  Julius II
+date:       1508-09-20 (day)
+kind:       approval
+line:       mozarabicum
+citation:   Julius II, bull Admonet nos, 20 September 1508 (following Cisneros's 26 constitutions of 18 September 1508), documented in Carmen Julia Gutiérrez, Mélanges de la Casa de Velázquez (https://journals.openedition.org/mcv/9834).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Carmen Julia Gutiérrez (Mélanges de la Casa de Velázquez, mcv/9834) connects Cisneros's 1500 Missale mixtum and 1502 Breviarium to his 18 September 1508 chapel constitutions and Julius II's 20 September 1508 bull Admonet nos establishing permanent daily celebration in Toledo Cathedral.
+
+effect:
+Canonically ratifies the Capilla Mozárabe endowment and daily celebration of the Mozarabic Mass in Toledo Cathedral; no textual departures encoded in this slice.
+
+effect established: not established

@@ -1,0 +1,29 @@
+The Carmelite missal is printed at Venice, conformed to the custom of Jerusalem
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1574-missale-carmelitarum-venetiis
+date:       1574 (year)
+kind:       printing
+line:       carmelitarum
+citation:   See the witness record 1574-missale-carmelitarum-venetiis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  page-image
+locus:      Title and bounded selected source pages independently inspected; exact loci, hashes and normalization are retained by passage.carmelite-order.missale.1574-venice-giunta.october-05-calendar-entry. This is not complete-book collation.
+
+why this is a root:
+The earliest Carmelite printing located, and the record starts here. A 1490 Brescia printing is reported at the Bibliotheque nationale de France in the acquisition audit and was not reached; no edge runs behind this station.
+
+why this is a distinct edition:
+The 1574 Venice printing by the Giunta press, 653 images. Distinct in press and year from the 1621 station.
+
+effect:
+No text departure is installed in this recovered act tree. A bounded selected calendar row is now independently transcribed and compared in the separate book-stage and text-corpus projections.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale romanum nouiter impressum, Venice: Lucantonio Giunta, 1501
+
+language:   la
+printed:    1501
+attests:    romanum-venetiis-1501 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing.
+
+rights basis:
+A 1501 printing; CC public-domain mark, contributed by the National Central Library of Rome [verified].

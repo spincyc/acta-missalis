@@ -1,0 +1,20 @@
+Official English six-anaphora Qurbono Takso promulgated for North American Exarchate
+
+station:    promulgated
+instrument: Eparchial Pastoral Letter EPL 3/2012 (27 November 2012)
+authority:  Syro-Malankara Catholic Exarchate in the USA
+date:       2012-11-27 (day)
+kind:       episcopal-circular
+line:       west-syriac-malankara
+citation:   EPL 3/2012 p. 2 and EPL 2/2012 (mccna.org; eastern:malankara-2012-takso).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Exarchate English liturgical expression following the 2006-2007 synodal Malayalam Taksa (scoped to exarchate rather than universal rite revision).
+
+effect:
+Declares the 2012 English Qurbono Takso (six anaphoras plus variable proemion-sedro) and companion four-column people's book official for exarchate use.
+
+effect established: not established

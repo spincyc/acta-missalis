@@ -1,0 +1,28 @@
+The Dominican missal is printed at Venice
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1484-missale-praedicatorum-venetiis
+date:       1484 (year)
+kind:       printing
+line:       praedicatorum
+citation:   See the witness record 1484-missale-praedicatorum-venetiis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The earliest Dominican printing located, and the record starts here. The order's rite is two centuries older and nothing behind this book is carried.
+
+why this is a distinct edition:
+Nicolaus de Frankfordia's Venice printing of 1484, 598 images. Distinct from the 1550 Giunta edition in press, year and setting.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

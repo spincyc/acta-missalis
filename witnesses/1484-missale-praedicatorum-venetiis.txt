@@ -1,0 +1,13 @@
+Incipit missale secundum Ordinem Fratrum Predicatorum, [Venice]: Nicolaus de Frankfordia, 1484
+
+language:   la
+printed:    1484
+attests:    praedicatorum-venetiis-1484 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, and its first words are its declaration of use: `Incipit missale secundum Ordinem Fratrum Predicatorum`.
+
+rights basis:
+A 1484 printing; CC public-domain mark, Boston Public Library copy [verified].

@@ -1,0 +1,13 @@
+Johannes Burchard, Ordo Missae (expanded recension), Rome: Johann Besicken, 1502 (mediated via J. Wickham Legg, Tracts on the Mass, HBS 27, 1904)
+
+language:   la
+printed:    1502
+attests:    burchard-ordo-1502 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+The station IS the expanded standalone 1502 Rome Ordo Missae recension inspected via Legg 1904 pp. xxvi-xxvii in roman.json (roman-stages-source-legg).
+
+rights basis:
+1502 printing and 1904 HBS critical edition; pre-1931 public domain.

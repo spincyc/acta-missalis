@@ -1,0 +1,30 @@
+Burchard's expanded standalone Ordo Missae (Rome, Besicken, 1502)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1502-burchard-ordo-romae
+date:       1502 (year)
+kind:       printed-ceremonial
+line:       romana-curia
+citation:   Johannes Burchard, Ordo Missae (Rome: Johann Besicken, 1502), collated in Tracts on the Mass, ed. J. Wickham Legg, Henry Bradshaw Society vol. 27 (London, 1904), pp. 121-178; inspected in src/sources/inventories/eucharistic-stages/roman.json.
+instrument: none-claimed
+read from:  page-image
+edge:       attributed
+locus:      Page-image reading of Legg's Henry Bradshaw Society vol. 27 critical edition (1904), pp. 121-178, collating Burchard's revised 1502 Roman edition.
+
+why this edge:
+J. Wickham Legg (Tracts on the Mass, 1904, pp. xxvi-xxvii, inspected in roman.json roman-stages-expand-burchard) demonstrates that the 1502 Rome Besicken edition expands the shorter 1501 Liechtenstein recension with substantial added ceremonial directions.
+
+why this is a distinct edition:
+Distinct 1502 Rome standalone printing by Johann Besicken carrying Burchard's expanded Ordo Missae recension.
+
+effect:
+Substantive expansion of Roman ceremonial rubrics documented in roman.json; no Holy Week/Ordinary unit row in this slice.
+
+effect established: yes

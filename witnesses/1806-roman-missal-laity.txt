@@ -1,0 +1,26 @@
+The Roman Missal for the Use of the Laity, London: P. Keating, 1806
+
+language:   en
+printed:    1806
+attests:    si-quid-est-1634 (date-bound)
+read from:  ocr-only
+rights:     public-domain
+artifact:   RomanMissal1806_djvu.txt, 36485 lines, 1463916 bytes
+
+why it attests that act:
+The book names no Latin exemplar. Its front matter is a publisher's
+introduction explaining how to use a missal, and a search of it for an
+approbation, an imprimatur, a licence, a permissu, or the Vicars Apostolic
+returns nothing. So the edge rests on the printing's date alone: 1806 falls
+after the 1634 revision and before the 1911 reform, and the state it can be
+translating is that one. This is the weakest edge in the file and it is labelled
+as such. It is drawn only because a date bound is a real bound; it asserts
+nothing about which printing was on the translator's desk.
+
+why it is not a station:
+A lay translation is not an act. Nothing in this book changes the missal, and no
+decree, edict or approbation for it was found. It attaches beneath the history
+as a witness in another language, and the history draws no English line.
+
+rights basis:
+1806 printing, long out of copyright; the Internet Archive item is marked public domain.

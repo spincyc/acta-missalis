@@ -1,0 +1,19 @@
+Pope Francis erects the Apostolic Administration for the Faithful of Byzantine Rite in Belarus
+
+station:    promulgated
+instrument: Holy See Decree erecting the Apostolic Administration for Byzantine Catholics in Belarus (Bollettino B0239)
+authority:  Pope Francis
+date:       2023-03-30 (day)
+kind:       papal-erection
+line:       byzantine-belarusian
+citation:   Holy See Press Office Bollettino B0239, 30 March 2023 (00529).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Post-suppression canonical root for the modern Belarusian Greek Catholic Church. The Imperial Russian Orthodox Synod of Polotsk (February 1839) forcibly suppressed the historic Uniate hierarchy in Belarus (not modeled as a Catholic liturgical act per Cold Review NCR-10), leaving an 1839–2023 canonical hiatus before Pope Francis erected the Apostolic Administration on 30 March 2023.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

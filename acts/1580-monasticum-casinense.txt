@@ -1,0 +1,28 @@
+The monastic missal of the Cassinese congregation is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1580-missale-monasticum-casinense
+date:       1580 (year)
+kind:       printing
+line:       monasticum
+citation:   See the witness record 1580-missale-monasticum-casinense for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The only station on this line, and the record starts here.
+
+why this is a distinct edition:
+The 1580 Venice printing by Domenico Nicolini, 563 images.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

@@ -1,0 +1,18 @@
+Missale monasticum iuxta ritum Casinensis Congregationis, alias Sanctae Iustinae ordinis d. Benedicti, Venice: apud Dominicum Nicolinum, 1580
+
+language:   la
+printed:    1580
+attests:    monasticum-casinense-1580 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing. Its catalogued title continues `ex decreto
+generalium comitiorum & regiminis` -- by decree of the general chapter and of the
+government of the congregation -- which NAMES an instrument without giving its
+date, its incipit or its text. The station is therefore `printed` and not
+`promulgated`: naming that an act exists is not citing one, and the difference is
+what `act_citation` is for.
+
+rights basis:
+A 1580 printing; CC public-domain mark, National Library of Naples [verified].

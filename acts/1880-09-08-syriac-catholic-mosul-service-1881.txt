@@ -1,0 +1,20 @@
+Mosul Dominican deacon and server book approved for Syriac Catholics
+
+station:    promulgated
+instrument: Arabic approval of 8 September 1880 and Latin imprimatur in Service de la Messe (Mosul, 1881)
+authority:  Syriac Catholic Archbishop of Mosul and Apostolic Delegate Fr. Eug. Ludovicus-Maria Lion
+date:       1880-09-08 (day)
+kind:       episcopal-imprimatur
+line:       west-syriac-catholic
+citation:   Service de la Messe selon le rit syrien, Mosul: Dominican Press, 1881, PDF 383-384 (ULB Bonn 310934; authority act syr-mosul-1881-approval-1880-09-08).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Auxiliary minister's book standing alongside the 1843 celebrant Missale on the Syriac Catholic line.
+
+effect:
+Approves the auxiliary deacon/server service book accompanying the Syriac Catholic celebrant missal.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Act of Uniformity 1558/1559 (1 Eliz. 1 c. 2; citing 2 & 3 Edw. 6 c. 1 and 1 Mary sess. 2 c. 2)
+
+language:   en
+printed:    1559
+attests:    sarum-act-of-uniformity-1559 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Official UK Legislation text of 1 Eliz. 1 c. 2 attesting the 1559 enactment and explicitly citing the 1549 Act of Uniformity and 1553 Marian First Statute of Repeal.
+
+rights basis:
+16th-century English statutory law (Open Government Licence / public-domain historical statute).

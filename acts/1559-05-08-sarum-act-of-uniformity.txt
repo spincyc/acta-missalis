@@ -1,0 +1,20 @@
+Elizabeth I's Act of Uniformity definitively ends public celebration of the Sarum missal
+
+station:    promulgated
+instrument: Act of Uniformity 1558/1559 (1 Eliz. 1 c. 2), Royal Assent 8 May 1559, effective 24 June 1559
+authority:  Crown in Parliament of England (Elizabeth I)
+date:       1559-05-08 (day)
+kind:       promulgation
+line:       sarum
+citation:   Statute 1 Eliz. 1 c. 2 (Act of Uniformity 1558/1559, Royal Assent 8 May 1559, effective 24 June 1559; https://www.legislation.gov.uk/aep/Eliz1/1/2). Same statute applied to York and Hereford.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Civil statutory prohibition closing the Marian Sarum print sequence across England and Wales.
+
+effect:
+Definitively prohibited public Sarum Latin celebration; English Catholic recusancy subsequently received the 1570 Roman Missal via continental seminaries.
+
+effect established: not established

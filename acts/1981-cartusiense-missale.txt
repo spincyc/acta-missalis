@@ -1,0 +1,26 @@
+The Grande Chartreuse issues the postconciliar Latin Missale Cartusiense of 1981
+
+station:    promulgated
+instrument: Internal promulgation of the postconciliar Latin Missale Cartusiense (Grande Chartreuse, 1981)
+authority:  Dom André Poisson, Prior of the Grande Chartreuse and Minister General of the Carthusian Order
+date:       1981 (year)
+kind:       revision
+line:       cartusiense
+citation:   Nouvelle Bibliographie Cartusienne 1 p. 162 (https://www.cartusiana.org/sites/default/files/NBC%201.pdf); official Carthusian liturgical notice (https://chartreux.org/moines/ressources/textes/); negative Notitiae check in permissions-batch4-2026-10-21.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1883 Montreuil-sur-Mer edition as the post-Vatican II revision of the Carthusian Missal.
+
+on the missing instrument:
+The Order's official site (chartreux.org) states that the revised Carthusian Missal received Roman recognition without stating a date or protocol, while scholarship notes publication under the Prior General's internal authority at the Grande Chartreuse in 1981; no separate Holy See recognitio decree was located in Notitiae.
+
+what was searched, and where not-found stops:
+Searched Notitiae 1965–1975 cumulative index (Notitiae-113-1976 PDF p. 135 lists only Color ceruleus 9 (1973) 129) and Notitiae 1965–1995 OCR text layers (orders-batch5-2026-10-22 & permissions-batch4-2026-10-21).
+
+effect:
+No unit departure installed in this slice. Retains the distinct Carthusian rite while adapting introductory rites (e.g., replacing Pone Domine with Adjutorium nostrum and permitting communal Confiteor).
+
+effect established: not established

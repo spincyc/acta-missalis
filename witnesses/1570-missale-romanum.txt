@@ -1,0 +1,20 @@
+Missale Romanum, Rome 1570
+
+language:   la
+printed:    1570
+attests:    quo-primum-1570 (item-identification)
+read from:  ocr-only
+rights:     public-domain
+artifact:   MissaleRomanum1570_djvu.txt, 84442 lines, 1636559 bytes
+
+why it attests that act:
+The Internet Archive item identifies itself as the 1570 Missal of Pius V. The
+identification was not checked against the book's own title page, whose OCR in
+this scan is not legible enough to read. Treat the attribution as the item's
+claim.
+
+rights basis:
+Pre-1900 printing; the Internet Archive item is marked public domain. The Google digitisation layer's own rights are unresolved and no bytes of it are retained here.
+
+what was read:
+Holy Week is locatable at roughly OCR lines 24000-32200 but the blackletter and long-s OCR was not read unit by unit.

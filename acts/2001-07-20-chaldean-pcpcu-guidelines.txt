@@ -1,0 +1,20 @@
+Holy See formally recognizes the validity of Addai and Mari without an explicit Institution Narrative
+
+station:    promulgated
+instrument: Guidelines for Admission to the Eucharist between the Chaldean Church and the Assyrian Church of the East (20 July 2001)
+authority:  Pontifical Council for Promoting Christian Unity (with CDF & Congregation for Oriental Churches, approved by Pope John Paul II 17 January 2001)
+date:       2001-07-20 (day)
+kind:       vatican-guidelines
+line:       east-syriac-chaldean
+citation:   Holy See Press Office Bulletin (25 October 2001, press.vatican.va) and PCPCU official English text (christianunity.va); L'Osservatore Romano 26 October 2001.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Major Vatican doctrinal act governing the Chaldean Eucharist prior to the 2002-2006 synodal reform.
+
+effect:
+Recognizes the theological and sacramental validity of the traditional Anaphora of Addai and Mari without a sequential Institution Narrative and authorizes pastoral Eucharistic sharing between Chaldean and Assyrian faithful.
+
+effect established: not established

@@ -1,0 +1,29 @@
+A 1617 Paris Cistercian missal is issued under General Chapter decrees of Roman conformity
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1617-missale-cisterciense-parisiis
+date:       1617 (year)
+kind:       printing-order
+line:       cisterciense
+citation:   Missale ad usum sacri Ordinis Cisterciensis (Paris, 1617), Archive.org bub_gb_MUSVRjksEEkC (https://archive.org/download/bub_gb_MUSVRjksEEkC/bub_gb_MUSVRjksEEkC.pdf), title page PDF p. 5 inspected in repository review (western:monastic-cistercian-1617).
+instrument: none-claimed
+read from:  page-image
+edge:       attributed
+
+why this edge:
+Stands between the 1606 Paris edition and Claude Vaussin's 1655/1657 reform on the Cistercian line.
+
+why this is a distinct edition:
+Distinct 1617 Paris folio (465 pp., Archive.org bub_gb_MUSVRjksEEkC) declaring newly accented and augmented contents under existing General Chapter Roman-conformity norms (converted to printed station per Cold Review NCR-19).
+
+effect:
+No unit departure installed in this slice. Title states General Chapter decrees, Roman conformity, and newly accented and augmented contents.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale ad usum sacri Ordinis Cisterciensis, Paris, 1617 (Archive.org bub_gb_MUSVRjksEEkC)
+
+language:   la
+printed:    1617
+attests:    cisterciense-paris-1617 (title-page)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Title page at PDF p. 5 of the 465-page Archive.org facsimile inspected in repository review (western:monastic-cistercian-1617).
+
+rights basis:
+A seventeenth-century printing.

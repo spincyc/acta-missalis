@@ -1,0 +1,16 @@
+Missale Romanum, Lyon: Claude Gibolet, [circa 1496-1497]
+
+language:   la
+printed:    1496
+attests:    romanum-lugduni-1496 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station IS this printing. There is no act to attest; the book is the whole of the claim.
+
+rights basis:
+A fifteenth-century printing. The Internet Archive item carries the Creative Commons public-domain mark [verified].
+
+what was read:
+No unit of this book was read. Its OCR text layer exists and was not opened: this file claims no pre-Tridentine text.

@@ -1,0 +1,32 @@
+A Roman missal is printed at Lyon
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1496-missale-romanum-lugduni
+date:       1496 (year)
+kind:       printing
+line:       romana-curia
+citation:   See the witness record 1496-missale-romanum-lugduni for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+No longer the root of romana-curia once the 1474 Milan editio princeps (romanum-mediolani-1474) is carried; both books declare Roman curial use, and use-continuity records chronological sequence without asserting copy-setting descent.
+
+what each book declares its use to be:
+1474 Milan editio princeps declares 'Ordo missalis secundum consuetudinem Romane curie' (Lippe, HBS 17); 1496 Lyon printing declares 'Missale secundum vsum Romane curie'.
+
+why this is a distinct edition:
+The Lyon printing of Claude Gibolet, catalogued `[circa 1496-1497]`. It is a distinct edition and not a rescan: no other item in this file shares its printer, place or catalogue date.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

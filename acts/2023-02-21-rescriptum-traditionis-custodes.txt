@@ -1,0 +1,21 @@
+Dispensations are reserved to the Apostolic See
+
+station:    promulgated
+instrument: Rescriptum ex audientia Ss.mi
+authority:  Dicastery for Divine Worship and the Discipline of the Sacraments, from the audience of 20 February 2023
+date:       2023-02-21 (day)
+kind:       rescript
+line:       usus-antiquior
+citation:   Dicastery for Divine Worship and the Discipline of the Sacraments, Rescriptum ex audientia, from the audience of 20 February 2023; registered as work.holy-see.rescriptum-traditionis-custodes-2023.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      Not read here. src/sources/works/holy-see/rescriptum-traditionis-custodes-2023 [recorded].
+
+why this edge:
+The rescript confirms the 2021 Responsa and reserves to the Apostolic See the dispensations at issue in them.
+
+effect:
+No departure.
+
+effect established: yes

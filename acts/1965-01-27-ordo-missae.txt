@@ -1,0 +1,21 @@
+The 1965 transitional Order of Mass booklet implements Inter Oecumenici
+
+station:    promulgated
+instrument: Ordo Missae, Ritus servandus in celebratione Missae, et De defectibus (editio typica, 27 January 1965)
+authority:  Sacred Congregation of Rites and Consilium
+date:       1965-01-27 (day)
+kind:       promulgation
+line:       typica
+citation:   Ordo Missae, Ritus servandus in celebratione Missae et De defectibus, editio typica (Typis Polyglottis Vaticanis, decree 27 January 1965), inspected in roman.json (roman-stages-source-1965-ordo).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+locus:      Ordo Missae (Vatican, 1965), inspected in roman.json (roman-stages-1965-ordo).
+
+why this edge:
+Codifies into a typical liturgical booklet the interim Order of Mass revisions mandated by Inter Oecumenici (26 September 1964).
+
+effect:
+Text-collated omission of Judica me and Last Gospel, audible Canon doxology, and shortened Communion formula (documented in roman.json).
+
+effect established: yes

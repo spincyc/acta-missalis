@@ -1,0 +1,13 @@
+Missale ad usum ecclesie Eboracensis, Paris: François Regnault, 1533 (STC 16224)
+
+language:   la
+printed:    1533
+attests:    eboracensis-parisiis-1533 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Collated in Henderson 1874 (Surtees Society 59) as the fifth and final printed York Missal.
+
+rights basis:
+1533 printing, public domain.

@@ -1,0 +1,32 @@
+The fifth and final York missal is printed at Paris (François Regnault)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1533-missale-eboracensis-parisiis
+date:       1533 (year)
+kind:       printing
+line:       eboracensis
+citation:   STC 16224; Paris: François Regnault, 1533; Henderson, Surtees Society 59 (1874, https://archive.org/details/missaleadusumin00churgoog).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both editions declare the Use of York; 1533 Paris Regnault is the final printed edition in the five-print York series.
+
+what each book declares its use to be:
+1530 Rouen quarto declares 'Missale ad usum ecclesie Eboracensis'; 1533 Paris quarto declares 'Missale ad usum ecclesie Eboracensis' (François Regnault, STC 16224).
+
+why this is a distinct edition:
+Paris 1533 quarto printed by François Regnault (STC 16224), distinct in city, printer, and year from the 1530 Rouen edition; no Marian York edition was ever printed.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

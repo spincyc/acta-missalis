@@ -1,0 +1,20 @@
+Rome approves the second typical edition of the Missale Ambrosianum
+
+station:    promulgated
+instrument: Decree Mediolanensis Ecclesia (Prot. 183/22)
+authority:  Francis, through the Dicastery for Divine Worship and the Discipline of the Sacraments
+date:       2023-12-07 (day)
+kind:       confirmation
+line:       ambrosianum
+citation:   Dicastery for Divine Worship and the Discipline of the Sacraments, Mediolanensis Ecclesia, 7 December 2023, Prot. 183/22, printed in Messale Ambrosiano 2024 Premesse/Praenotanda p. XI / PDF 11 (https://www.chiesadimilano.it/wp-content/uploads/sites/83/2024/11/Premesse_praenotanda_portale.pdf).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Mediolanensis Ecclesia (7 December 2023, Prot. 183/22, image-inspected at p. XI / PDF 11 of the 2024 front matter) approves the editio typica altera replacing the 1981 Latin typical edition.
+
+effect:
+Approves the second Latin typical edition and Italian translation; no unit departures encoded in this slice.
+
+effect established: not established

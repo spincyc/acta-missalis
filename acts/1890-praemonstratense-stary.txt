@@ -1,0 +1,26 @@
+The 1889 General Chapter under Abbot General Starý restores the Westmalle Premonstratensian missal
+
+station:    promulgated
+instrument: 1889 General Chapter mandate producing the 1890 Westmalle Missale canonicorum Praemonstratensis ordinis (and 1900/1902 Westmalle successors)
+authority:  1889 General Chapter under Abbot General Sigismund Starý
+date:       1890 (year)
+kind:       revision
+line:       praemonstratense
+citation:   Archdale A. King (1955, https://archive.org/details/liturgiesofrelig00king) and repository candidate western:premon-1890-westmalle; 1902 Westmalle successor explicitly cited in Abbot General Gummarus Crets's 2 September 1936 preface.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1739 revision on the Premonstratensian line after nineteenth-century restoration of the Order.
+
+on the missing instrument:
+Official order promulgation decree/preface for praemonstratense-stary-1890 is attested in secondary liturgical scholarship (King 1955) and catalogued editions, but the decree text itself has not been directly inspected here (narrowed per Cold Review NCR-20).
+
+what was searched, and where not-found stops:
+Searched Internet Archive, Google Books, Vatican/AAS indices, and tracked repository inventories on 2026-12-08; primary order decree text not directly inspected.
+
+effect:
+No unit departure installed in this slice. Restores standardized printed Premonstratensian altar missals at Westmalle Abbey.
+
+effect established: not established

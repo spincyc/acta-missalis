@@ -1,0 +1,13 @@
+Missale canonicorum Praemonstratensis ordinis, Westmalle: Typographia Abbatiae Westmallensis, 1890
+
+language:   la
+printed:    1890
+attests:    praemonstratense-stary-1890 (bibliographic-witness)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Attested under Abbot General Sigismund Starý and the 1889 General Chapter (repository candidate western:premon-1890-westmalle; succeeded by 1900/1902 Westmalle editions cited in the 1936 preface).
+
+rights basis:
+A nineteenth-century printing (1890).

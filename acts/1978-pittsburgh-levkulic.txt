@@ -1,0 +1,29 @@
+Msgr. William Levkulic publishes The Divine Liturgy: A Book of Prayer (Byzantine Seminary Press)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1978-pittsburgh-levkulic
+date:       1978 (year)
+kind:       printing
+line:       byzantine-ruthenian-pittsburgh
+citation:   Msgr. William Levkulic, The Divine Liturgy: A Book of Prayer (Pittsburgh, 1978), cited at mci.archpitt.org.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Standard Metropolia pew book built on the legacy 1964–1965 English translation era.
+
+why this is a distinct edition:
+Pittsburgh: Byzantine Seminary Press, 1978 (Msgr. William Levkulic): distinct widely used pew book preceding 2006–2007.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

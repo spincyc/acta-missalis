@@ -1,0 +1,13 @@
+Msgr. William Levkulic, The Divine Liturgy: A Book of Prayer (Pittsburgh, 1978)
+
+language:   English (en)
+printed:    1978
+attests:    pittsburgh-levkulic-1978 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `pittsburgh-levkulic-1978`.
+
+rights basis:
+Published 1978; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

@@ -1,0 +1,24 @@
+Missale Romanum, editio typica, Typis Polyglottis Vaticanis, 1970
+
+language:   la
+printed:    1970
+attests:    celebrationis-eucharisticae-1970 (decree-printed-in-book)
+read from:  ocr-only
+rights:     holy-see-post-1929
+artifact:   MissaleRomanum1970_djvu.txt, 54,658 lines, 1,130,868 bytes
+
+why it attests that act:
+The book prints at its head the decree Celebrationis eucharisticae, Prot. n.
+166/70, declaring this edition typical, and then the apostolic constitution
+Missale Romanum of 1969 which the decree executes. Its title page reads
+`MISSALE ROMANUM / EX DECRETO SACROSANCTI OECUMENICI CONCILII VATICANI II
+INSTAURATUM / AUCTORITATE PAULI PP. VI PROMULGATUM / EDITIO TYPICA / TYPIS
+POLYGLOTTIS VATICANIS / MCMLXX`.
+
+rights basis:
+A 1970 typical edition of the Holy See. THE TEXT MAY BE READ AND MAY NOT BE
+PUBLISHED, and the two are separate acts. The 2002 edition's copyright leaf,
+read here, names the Administration of the Patrimony of the Apostolic See as the
+holder for the series. Every departure recorded against this witness below is
+therefore an ABSENCE or a slot, established by searching, and not a
+transcription: not one word of this book is copied into this file.

@@ -1,0 +1,48 @@
+The first postconciliar typical edition is declared typical
+
+station:    promulgated
+instrument: Decree Celebrationis eucharisticae, Prot. n. 166/70
+authority:  Sacred Congregation for Divine Worship, by mandate of Paul VI
+date:       1970-03-26 (day)
+kind:       promulgation
+line:       typica
+citation:   Sacred Congregation for Divine Worship, Celebrationis eucharisticae, Prot. n. 166/70, 26 March 1970, printed at the head of the 1970 typical edition; registered as work.holy-see.decretum-de-editione-typica-missalis-romani-1970.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      1970-missale-romanum-typica OCR lines 89-135; the same decree stands in the 2002 typical edition at 2002-missale-romanum-typica-tertia lines 22-44
+
+dateline as printed:
+Ex adibus Sacre Congregationis pro Cultu Divino, die 26 martii anni 1970, Feria V in Cena Domini.
+
+why this edge:
+The decree names the constitution it executes, by title, by pope and by day: the
+texts belonging to the Roman Missal having been approved through the Apostolic
+Constitution Missale Romanum given by the Supreme Pontiff Paul VI on 3 April
+1969. An act that recites what it is executing has drawn its own edge.
+
+quoted for the edge:
+Celebrationis  eucharistice  Ordine  statuto,  atque  appro-
+batis  textibus  ad  Missale  Romanum  pertinentibus  per  Con-
+stitutionem  Apostolicam  Missale  Romanum  a  Summo  Pon-
+tice  Paulo  VI  die  3  aprilis  1969  datam,  hac  Sacra  Congre-
+gatio  pro  Cultu  Divino,  de  mandato  eiusdem  Summi  Pon-
+tihicis,  novam  hanc  editionem  Missalis  Romani  ad  normam
+decretorum  Concilii  Vaticani  II  confectam  promulgat  et  uti
+typicam  declarat.
+
+effect:
+Carries every departure this file records for the Ordinary of the Mass.
+
+on that effect:
+TWO WITNESSES OF ONE DECREE WERE COMPARED HERE, and the comparison is the
+opposite of the one the base slice made. Both the 1970 typical edition's text
+layer and the 2002 typical edition's print this decree, and both were read here:
+the 1970 scan renders `eucharistice`, `Pontice`, `Pontihicis`, `adibus` and
+`Sacre`, while the 2002 file renders `eucharisticae`, `Pontifice`, `Pontificis`,
+`aedibus` and `Sacrae`. The wording is the same; one delivery loses the ae
+ligature and one does not. A diff of the two would report eight changes to a
+decree that did not change -- and this time the cleaner reading is the LATER
+book, which is the reverse of the usual assumption that older scans are worse.
+
+effect established: yes

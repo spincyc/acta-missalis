@@ -1,0 +1,20 @@
+ordo.evangelium.munda-cor-meum
+
+The state of this unit after this act is NOT ESTABLISHED.
+It is not carried forward from the inherited state, because carrying it
+forward would assert that nothing changed.
+
+THE PRAYER IS IN BOTH BOOKS AND ITS STATE IS STILL NOT ESTABLISHED, which is
+what `unrecorded` is for.
+
+An accent-normalised search of 1970-missale-romanum-typica for `munda cor meum
+ac labia mea` returns the prayer at lines 21303 and 26387 [verified], so it
+survived. But the 1962 unit here was read from a CROSS-REFERENCE -- the Benziger
+book prints `Munda cor meum, ut supra` at this point and the prayer itself
+stands earlier -- so this file has never read the 1962 words. Two texts cannot be
+compared when one of them was not read, and carrying the unit forward unchanged
+would assert an identity nobody established.
+
+So the unit leaves the liturgy at this station and a marker takes its place. The
+fix is cheap and is not guesswork: read the Munda cor meum where the 1962 book
+actually prints it.

@@ -1,0 +1,20 @@
+Bishop Dudás issues Solemn Chrysostom Rubrical Instruction standardizing Hajdúdorog ceremonial
+
+station:    promulgated
+instrument: Ordinance 819 in Circular 1954/XIII
+authority:  Bishop Miklós Dudás of Hajdúdorog
+date:       1954 (year)
+kind:       eparchial-ordinance
+line:       byzantine-hungarian-hajdudorog
+citation:   Bishop Miklós Dudás, Szertartási utasítások (Nyíregyháza, 1954; Ord. 819 in Circular 1954/XIII).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Standardizes solemn Chrysostom liturgical rubrics across the Eparchy of Hajdúdorog.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

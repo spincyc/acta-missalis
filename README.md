@@ -1,4 +1,4 @@
-# Mozarabic Ordo missae core, 1500 (Dominica prima de adventu): complete constituent
+# Mozarabic Ordo missae core, 1755 (Dominica prima de adventu): complete constituent
 
 This is a complete snapshot within its explicitly reviewed native extent.
 See coverage.json for whole-book versus constituent coverage and exclusions.
@@ -10,5 +10,5 @@ Historical date bounds and their event role remain in reconstruction.json.
 ## Visual Git Diffing
 
 Text files use clause-per-line serialization (`act-history-ventilate/v1`) at semantic liturgical paths.
-- Aligned witness (`mozarabic-1755-ordo-missae`, 20 shared semantic path(s); comparison only, not parentage): `git diff --word-diff=color version/mozarabic-1755-ordo-missae version/mozarabic-1500-ordo-missae -- text/`
-- Aligned witness (`mozarabic-1804-ordo-missae`, 20 shared semantic path(s); comparison only, not parentage): `git diff --word-diff=color version/mozarabic-1804-ordo-missae version/mozarabic-1500-ordo-missae -- text/`
+- Verified parent (`mozarabic-1500-ordo-missae`, 20 shared semantic path(s)): `git diff --word-diff=color version/mozarabic-1500-ordo-missae version/mozarabic-1755-ordo-missae -- text/`
+- Aligned witness (`mozarabic-1804-ordo-missae`, 20 shared semantic path(s); comparison only, not parentage): `git diff --word-diff=color version/mozarabic-1804-ordo-missae version/mozarabic-1755-ordo-missae -- text/`

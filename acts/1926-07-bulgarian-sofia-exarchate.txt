@@ -1,0 +1,20 @@
+Pius XI reorganizes Bulgarian Byzantine Catholics into the Apostolic Exarchate of Sofia
+
+station:    promulgated
+instrument: Erection of the Apostolic Exarchate of Sofia (appointment of Bishop Kiril Kurtev, July 1926)
+authority:  Pope Pius XI
+date:       1926-07 (month)
+kind:       papal-reorganization
+line:       byzantine-bulgarian
+citation:   July 1926 Apostolic Exarchate of Sofia erection (Bishop Kiril Kurtev; AAS 18 [1926]).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Consolidates surviving post-Balkan-War Bulgarian Catholic vicariates into Sofia.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

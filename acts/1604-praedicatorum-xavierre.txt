@@ -1,0 +1,32 @@
+The Master General issues the revised Dominican missal
+
+station:    promulgated
+instrument: The revision and emendation of the Dominican missal under the Master General, approved and confirmed by apostolic authority
+authority:  Jeronimo Javierre of Saragossa, Master General of the Order of Preachers, with apostolic approval
+date:       1604 (year)
+kind:       revision
+line:       praedicatorum
+citation:   The instrument is printed on the book's own title page and is transcribed in the
+Internet Archive catalogue record for bub_gb_lefoIUlq2sgC: `Sub r.mo P.F.
+Hieronymo Xauierre Caesaraugustano, totius praefati Ordinis Generali magistro
+recognitum & emendatum, & auctoritate Apostolica approbatum & confirmatum`
+[verified].
+
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+locus:      Title and bounded selected source pages independently inspected; exact loci, hashes and normalization are retained by passage.order-of-preachers.missale.1604-rome-xavierre.suscepimus-collect. This is not complete-book collation.
+
+why this edge:
+Both stations are of the Dominican use and this is their order, and nothing in
+the 1604 book names the 1550 printing. `use-continuity` is not the right word
+here because one of the two is an act rather than a printing, so the weaker
+`line-order` is used: it says where the station sits, not what it inherited.
+
+effect:
+No text departure is installed in this recovered act tree. A bounded selected collect is now independently transcribed and compared in the separate book-stage and text-corpus projections.
+
+on that effect:
+The 1604 printed witness supports a bounded Suscepimus formulary comparison with 1550. Its reprinted authorization and the witness publication are distinct events; no complete act-level reconstruction or new inheritance permission is established here.
+
+effect established: not established

@@ -1,0 +1,18 @@
+Missale iuxta ritum sacri Ordinis Praedicatorum, Rome: Ciacconi, apud Carolum Vulliettum, 1604
+
+language:   la
+printed:    1604
+attests:    praedicatorum-xavierre-1604 (instrument-on-the-title-page)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+THE TITLE PAGE IS THE INSTRUMENT, and this is the cheapest promulgated station
+in the file. The catalogued title reads: `Sub r.mo P.F. Hieronymo Xauierre
+Caesaraugustano, totius praefati Ordinis Generali magistro recognitum &
+emendatum, & auctoritate Apostolica approbatum & confirmatum` -- revised and
+emended under the Master General of the whole Order, and approved and confirmed
+by apostolic authority [verified at the Internet Archive metadata record].
+
+rights basis:
+A 1604 printing; CC public-domain mark, National Central Library of Rome [verified].

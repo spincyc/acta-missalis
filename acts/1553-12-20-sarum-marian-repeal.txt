@@ -1,0 +1,20 @@
+Mary I's First Statute of Repeal restores pre-1549 Catholic liturgy including the Use of Sarum
+
+station:    promulgated
+instrument: First Statute of Repeal (1 Mary sess. 2 c. 2), effective 20 December 1553
+authority:  Crown in Parliament of England (Mary I)
+date:       1553-12-20 (day)
+kind:       promulgation
+line:       sarum
+citation:   Statute 1 Mary sess. 2 c. 2 (First Statute of Repeal, effective 20 December 1553), explicitly repealed in turn by 1 Eliz. 1 c. 2 (https://www.legislation.gov.uk/aep/Eliz1/1/2). Same statutory restoration applied across Sarum, York, and Hereford.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Directly repeals the Edwardian Acts of Uniformity (1549, 1552) and authorizes renewed Catholic Latin celebration across England.
+
+effect:
+Restored lawful public celebration of the Sarum Missal and triggered the 1554–1557 Marian printing surge.
+
+effect established: not established

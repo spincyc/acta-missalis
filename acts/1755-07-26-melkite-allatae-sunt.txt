@@ -1,0 +1,20 @@
+Benedict XIV forbids Latinization of Eastern Catholic rites in the Orient
+
+station:    promulgated
+instrument: Encyclical Allatae sunt
+authority:  Pope Benedict XIV
+date:       1755-07-26 (day)
+kind:       papal-encyclical
+line:       byzantine-melkite
+citation:   Pope Benedict XIV, Allatae sunt, 26 July 1755 (papalencyclicals.net/ben14/allatae.htm).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Protects Byzantine liturgical observance in the Levant following the 1724–1744 Melkite union consolidation.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

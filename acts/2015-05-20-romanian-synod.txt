@@ -1,0 +1,20 @@
+Romanian Synod declares the 2014 revised Blaj Liturghier the sole official liturgical text
+
+station:    promulgated
+instrument: Synodal Circular Letter (20 May 2015)
+authority:  Synod of Bishops of the Romanian Greek Catholic Church
+date:       2015-05-20 (day)
+kind:       synodal-circular
+line:       byzantine-romanian-blaj
+citation:   Romanian Greek Catholic Synod Circular, 20 May 2015 (egco.ro; romanian-blaj:2014-official-edition).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Promulgates the 2014 Greek-checked Romanian Liturghier incorporating the 2006 Major Archiepiscopal commemoration formulas.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

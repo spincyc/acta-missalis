@@ -1,0 +1,13 @@
+Missale Sacri Ordinis Cartusiensis, Montreuil-sur-Mer: Typis Cartusiae S. Mariae de Pratis, 1883
+
+language:   la
+printed:    1883
+attests:    cartusiense-montreuil-1883 (bibliographic-witness)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Attested in Carthusian bibliography and Archdale King (1955) under Prior General Dom Anselme-Marie; repository candidate western:carthusian-1883-montreuil.
+
+rights basis:
+A nineteenth-century printing (1883).

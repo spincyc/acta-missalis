@@ -1,0 +1,26 @@
+The Carthusian Order issues the 1883 Montreuil-sur-Mer Missale Cartusiense
+
+station:    promulgated
+instrument: Authorization of the 1883 Montreuil-sur-Mer folio edition (Missale Sacri Ordinis Cartusiensis, Typis Cartusiae S. Mariae de Pratis)
+authority:  Dom Anselme-Marie, Prior of the Grande Chartreuse and Minister General of the Carthusian Order
+date:       1883 (year)
+kind:       revision
+line:       cartusiense
+citation:   Archdale A. King, Liturgies of the Religious Orders (1955; https://archive.org/details/liturgiesofrelig00king) and Carthusian bibliography (western:carthusian-1883-montreuil).
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows Innocent Le Masson's 1677/1679 edition on the Carthusian line; intervening 18th-century editions (e.g., 1713 Correria) are not yet carried as separate stations.
+
+on the missing instrument:
+Official order promulgation decree/preface for cartusiense-montreuil-1883 is attested in secondary liturgical scholarship (King 1955) and catalogued editions, but the decree text itself has not been directly inspected here (narrowed per Cold Review NCR-20).
+
+what was searched, and where not-found stops:
+Searched Internet Archive, Google Books, Vatican/AAS indices, and tracked repository inventories on 2026-12-08; primary order decree text not directly inspected.
+
+effect:
+No unit departure installed in this slice.
+
+effect established: not established

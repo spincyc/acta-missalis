@@ -1,0 +1,20 @@
+First approved Malayalam Syro-Malankara Qurbana Thaksa
+
+station:    promulgated
+instrument: Approved Malayalam Qurbana Thaksa (1966)
+authority:  Syro-Malankara Catholic Hierarchy
+date:       1966 (year)
+kind:       episcopal-approval
+line:       west-syriac-malankara
+citation:   Malayalam Qurbana Thaksa 1966 scan (archive.malankaralibrary.com; eastern:malankara-1966-taksa).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Postconciliar Malayalam stage following the 1960-1965 Tiruvalla editions.
+
+effect:
+Introduces an approved Malayalam Qurbana Thaksa for postconciliar liturgical celebration.
+
+effect established: not established

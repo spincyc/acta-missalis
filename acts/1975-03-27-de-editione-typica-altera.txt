@@ -1,0 +1,52 @@
+The second typical edition is emitted and declared typical
+
+station:    promulgated
+instrument: De editione typica altera, Prot. N. 1970/74
+authority:  Sacred Congregation for Divine Worship, with the approval of Paul VI
+date:       1975-03-27 (day)
+kind:       promulgation
+line:       typica
+citation:   Sacred Congregation for Divine Worship, De editione typica altera, Prot. N. 1970/74, 27 March 1975, printed in the front matter of the 2002 typical edition; registered as work.holy-see.de-editione-typica-altera-missalis-romani-1975.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      2002-missale-romanum-typica-tertia lines 45-79
+
+dateline as printed:
+Ex aedibus Sacrae Congregationis pro Cultu Divino, die 27 martii Anni Sancti 1975, feria V in Cena Domini.
+
+why this edge:
+The act names what it follows: variations and additions have been introduced so
+that this new edition may answer to the documents published since ITS FIRST
+EDITION OF 1970. It names the 1970 edition rather than the 1971 reprint, and the
+edge is drawn to the reprint because that is the state the line had reached; the
+act reaches past it to the edition, and that is recorded here rather than
+smoothed away.
+
+quoted for the edge:
+Cum Missale Romanum denuo imprimendum sit, variationes et
+additamenta inducta sunt, ut hæc nova editio respondeat documentis
+post eiusdem primam editionem anno 1970 publici iuris factis.
+
+effect:
+No departure in this slice, and the act itself says why not.
+
+on that effect:
+THE ACT LISTS ITS OWN CHANGES AND NONE OF THEM IS IN THIS SLICE, which is a
+better reason for an empty station than any this history has had before. Read
+here: the description of the offices of acolyte and lector replaces those
+treating of the subdeacon at nn. 142-152 of the Institutio generalis; certain
+formularies of the ritual and votive Masses are completed with entrance and
+communion antiphons; the Masses of the dedication of a church and altar, for
+reconciliation, of the Blessed Virgin Mary Mother of the Church and of the Most
+Holy Name of Mary are added; and further minor variations are made in titles and
+rubrics. This slice carries the Ordinary and Holy Week, and the act touches
+neither.
+
+The acquisition audit calls this edition the postconciliar row with no whole
+witness located anywhere -- what exists is the Ordo Missae alone, three orders of
+magnitude too small. So the emptiness here is partly a real reading of the
+decree and partly a bound on the corpus, and both are stated rather than one
+being allowed to stand for the other.
+
+effect established: not established

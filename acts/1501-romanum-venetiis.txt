@@ -1,0 +1,35 @@
+A Roman missal is printed at Venice by Giunta
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1501-missale-romanum-venetiis
+date:       1501 (year)
+kind:       printing
+line:       romana-curia
+citation:   See the witness record 1501-missale-romanum-venetiis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the same use, and this is their order. The edge asserts that
+and nothing else: it does not claim the later printing was set from the earlier,
+and no colophon read here says so.
+
+what each book declares its use to be:
+Read from the two books' catalogued titles at the metadata records fetched here
+[verified]. Each names its use; neither names the other.
+
+why this is a distinct edition:
+Lucantonio Giunta's Venice printing of 1501, 577 images. A different press, city and year from every other station on this line.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Definitive restoration of the Second Anaphora (Mar Theodore) and ad experimentum restoration of the Third Anaphora (Mar Nestorius)
+
+station:    promulgated
+instrument: Decree 4 August 2018 (Nestorius) and Decree Prot. No. 2108/2018 of 15 December 2018 (Theodore)
+authority:  Major Archbishop of the Syro-Malabar Church (with Congregation recognitio 19 June 2018)
+date:       2018-12-15 (day)
+kind:       major-archiepiscopal-decree
+line:       east-syriac-malabar
+citation:   Official Malayalam Taksas of Mar Nestorius (4 Aug 2018, effective 8 Sept 2018) and Mar Theodore (Prot. No. 2108/2018 of 15 Dec 2018, effective 6 Jan 2019; following 2013 experimental print).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Complements the 1989 restored Qurbana Taksa (Addai and Mari) with the definitive restored Second and Third Anaphoras.
+
+effect:
+Definitive restoration of the Second Anaphora (Mar Theodore, Prot. No. 2108/2018, 15 December 2018) and restored experimental (ad experimentum) promulgation of the Third Anaphora (Mar Nestorius, 4 August 2018; joint Congregation for the Oriental Churches recognitio 19 June 2018). No encoded unit departures in this slice.
+
+effect established: not established

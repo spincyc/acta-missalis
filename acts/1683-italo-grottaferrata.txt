@@ -1,0 +1,32 @@
+Rome Bussotti prints Grottaferrata Leitourgikon arranged as a Roman plenary missal
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1683-rome-bussotti
+date:       1683 (year)
+kind:       printing
+line:       byzantine-italo-albanian
+citation:   Λειτουργικὸν σὺν Θεῷ ἁγίῳ (Rome: Bussotti, 1683), eastern:byzantine-greek-rome1683.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Reorganizes the Grottaferrata monastic Eucharistic use into a plenary-missal arrangement (Brightman 1896; Raes 1951).
+
+what each book declares its use to be:
+Italo-Greek Basilian use of Grottaferrata
+
+why this is a distinct edition:
+Rome: Giovanni Battista Bussotti, 1683 (eastern:byzantine-greek-rome1683): distinct plenary-missal restructuring.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

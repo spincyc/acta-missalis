@@ -1,0 +1,13 @@
+Λειτουργικὸν σὺν Θεῷ ἁγίῳ (Rome: Bussotti, 1683)
+
+language:   Greek (grc)
+printed:    1683
+attests:    italo-grottaferrata-1683 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `italo-grottaferrata-1683`.
+
+rights basis:
+Published 1683; pre-1929 United States public domain.

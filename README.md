@@ -1,4 +1,4 @@
-# roman-holy-week: Roman typical editions
+# roman-holy-week: Uses exempted by Quo primum
 
 Part of the unified derived repository `spincyc/acta-missalis` (https://github.com/spincyc/acta-missalis).
 It is a replaceable build artifact generated from Triptych's tracked inventories
@@ -139,4 +139,12 @@ from the working tree."
 That ruling stands unchanged and is narrowed by nothing written here. This
 paragraph restates it, in its own terms, for the repository you are holding.
 
-The line Quo primum established and every act that revised it.
+Quo primum did not abolish every other use. It excepted those whose institution
+was approved by the Apostolic See or whose custom had been kept above two hundred
+years, and said of them in terms that it took their manner of celebrating away by
+no means. Those uses -- among them the Ambrosian, the Lyonese, and the uses of
+the Dominicans, Carmelites and Carthusians -- kept their own Holy Week and never
+returned to this line. This tracer holds no witness for any of them, so the line
+has its birth act and nothing after it. An empty branch that is honestly empty
+is the point: the fork is in the record because an act put it there, and its
+emptiness measures what this corpus holds, not what happened.

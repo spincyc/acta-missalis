@@ -1,0 +1,20 @@
+Propaganda Fide orders restoration of common Byzantine Eucharistic observance at Grottaferrata
+
+station:    promulgated
+instrument: Instruction of 14 April 1881
+authority:  Sacred Congregation de Propaganda Fide (Oriental Rite Section)
+date:       1881-04-14 (day)
+kind:       dicastery-instruction
+line:       byzantine-italo-albanian
+citation:   Propaganda Fide Instruction, 14 April 1881 (eastern:byzantine-greek-crypt1881).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Reverses Latinizing Eucharistic practices at Grottaferrata while preserving local monastic office and hymns.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Tasfa Ṣeyon prints the Ethiopian Ordo communis and three anaphoras in Rome with the New Testament
+
+language:   Ge'ez / Latin (gez, la)
+printed:    Rome: Valerio & Luigi Dorico, 1548
+attests:    geez-rome-tasfa-seyon-1548 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Editio princeps of the Ge’ez Ordo communis and anaphoras of Apostles, Our Lord, and Mary (Rome: Valerius and Ludovicus Doricus, 1548; Google jXZRAAAAcAAJ ff. 158r–176v).
+
+rights basis:
+Published 1548; pre-1929 United States public domain (Google Books jXZRAAAAcAAJ inspected).

@@ -1,0 +1,28 @@
+Tasfa Ṣeyon prints the Ethiopian Ordo communis and three anaphoras in Rome with the New Testament
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1548-geez-rome-tasfa-seyon
+date:       1548 (year)
+kind:       printing
+line:       alexandrian-ethiopian-eritrean
+citation:   https://books.google.com/books?id=jXZRAAAAcAAJ, title PP7, ff. 158r–176v, afterword PT1 (1549).
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+Earliest printed Ge’ez liturgy (title/colophon 1548; afterword 1549), printed under papal patronage without approbation or proven Catholic community use; no edge connects it to the later 1890 Catholic printing.
+
+why this is a distinct edition:
+Editio princeps of the Ge’ez Ordo communis and anaphoras of Apostles, Our Lord, and Mary (Rome: Valerius and Ludovicus Doricus, 1548; Google jXZRAAAAcAAJ ff. 158r–176v).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

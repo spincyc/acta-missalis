@@ -1,0 +1,13 @@
+Acta Sanctae Sedis, vol. 35 (1902–1903), pp. 614–616 — SRC Decree Lugdunen. (1 May 1902)
+
+language:   la
+printed:    1903
+attests:    lugdunense-src-1902 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Official Vatican printing of the 1 May 1902 Sacred Congregation of Rites decree Lugdunen.
+
+rights basis:
+Pre-1929 Vatican official bulletin (ASS 35, 1902–1903), public domain.

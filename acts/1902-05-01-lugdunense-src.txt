@@ -1,0 +1,20 @@
+The Sacred Congregation of Rites approves additional Lyonese ceremonial blessings for the revised Missale Romano-Lugdunense
+
+station:    promulgated
+instrument: Decree Lugdunen. of 1 May 1902 (ASS 35, pp. 614–616)
+authority:  Sacred Congregation of Rites
+date:       1902-05-01 (day)
+kind:       rescript
+line:       lugdunense
+citation:   Acta Sanctae Sedis, vol. 35 (1902–1903), pp. 614–616 (https://www.vatican.va/archive/ass/documents/ASS-35-1902-3-ocr.pdf); staged as regional-variants:lyon1902.
+instrument: cited-externally
+read from:  ocr-only
+edge:       line-order
+
+why this edge:
+The 1 May 1902 SRC decree explicitly regulates the Lyonese proper/ceremonial provisions for the 1866 Missale Romano-Lugdunense framework (printed 1904).
+
+effect:
+Approved the St James new-fruits blessing and Transfiguration grape blessing prout in usu for the revised edition (1904).
+
+effect established: not established

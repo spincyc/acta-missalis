@@ -1,0 +1,20 @@
+Rome confirms the O.Carm. General Council decree adopting the postconciliar Roman Missal
+
+station:    promulgated
+instrument: Confirmation Prot. n. 863/72 (4 July 1972) of the O.Carm. General Council decree adopting the postconciliar Roman Missal
+authority:  Sacred Congregation for Divine Worship, confirming the decree of the O.Carm. General Council
+date:       1972-07-04 (day)
+kind:       rescript
+line:       carmelitarum
+citation:   Notitiae 8 (1972), no. 78, printed p. 362 (PDF p. 24), Prot. n. 863/72 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-078-1972.pdf), visually inspected in repository review.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Prot. n. 863/72 explicitly confirms adoption of the 1969 Missale Romanum in place of the former Carmelite Missal (reserving the former Carmelite Missal only to older friars with grave difficulty celebrating without a people).
+
+effect:
+No unit departure installed in this slice. Concludes compulsory celebration of the historic Jerusalem-derived Carmelite Rite while preserving the Order's right to proper celebrations.
+
+effect established: not established

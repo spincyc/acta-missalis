@@ -1,0 +1,20 @@
+Hajdúdorog adopts the Gregorian calendar for liturgical feasts
+
+station:    promulgated
+instrument: Circulars 1990/1916 and 3150/1916 (decided 4 May 1916; effective 24 June 1916)
+authority:  Bishop István Miklósy of Hajdúdorog
+date:       1916-05-04 (day)
+kind:       eparchial-circular
+line:       byzantine-hungarian-hajdudorog
+citation:   Bishop Miklósy Circulars 1990/1916 & 3150/1916 (Ivancsó, Athanasiana 26 [2007]).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+First major Hajdúdorog eparchial liturgical reform circular following the 1912 erection.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,29 @@
+Propaganda Fide issues Matija Karaman's 1741 Glagolitic Roman Missal
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1741-missale-romanum-slavonico-karaman
+date:       1741 (year)
+kind:       revision
+line:       slavonico
+citation:   NSK Zagreb RIIA-4-3 (https://urn.nsk.hr/urn:nbn:hr:238:090215); staged as slavonic-roman:1741 (with calendar collation against 1631 in slavonic-roman.json).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Succeeds the 1631 Levaković (and 1706 Paštrić) Propaganda Fide editions in the Roman Glagolitic sequence.
+
+why this is a distinct edition:
+Matija Karaman's 1741 Propaganda Fide Glagolitic Roman Missal introducing Russian-Church-Slavonicized morphology relative to Levaković 1631 (matches printed encoding of slavonico-1893 per Cold Review NCR-26).
+
+effect:
+Added calendar feasts documented in slavonic-roman.json; full text not transcribed in this slice.
+
+effect established: not established

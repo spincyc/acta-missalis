@@ -1,0 +1,13 @@
+Missale Romanum Slavonico idiomate, ed. Matija Karaman & Matej Sović, Rome: Propaganda Fide, 1741 (NSK RIIA-4-3)
+
+language:   cu
+printed:    1741
+attests:    slavonico-karaman-1741 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Digitized 1741 Propaganda Fide printing inspected in slavonic-roman.json.
+
+rights basis:
+1741 printing, public domain.

@@ -1,0 +1,13 @@
+Missale Romanum, Milan: Antonio Zarotto, 1474 (mediated via Robert Lippe critical edition, Henry Bradshaw Society vols. 17 & 33, 1899-1907)
+
+language:   la
+printed:    1474
+attests:    romanum-mediolani-1474 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+The station IS this editio princeps printing of the Roman-curial missal, accessed via Lippe's critical edition already inspected in roman.json (roman-stages-source-lippe).
+
+rights basis:
+1474 incunabulum and 1899/1907 Henry Bradshaw Society edition; both pre-1931 public domain.

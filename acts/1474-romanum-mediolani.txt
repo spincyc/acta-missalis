@@ -1,0 +1,29 @@
+First printed Missale Romanum of the curial use (Milan, Zarotto, 1474)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1474-missale-romanum-mediolani
+date:       1474 (year)
+kind:       printed-missal
+line:       romana-curia
+citation:   Missale Romanum Mediolani, 1474 (Milan: Antonio Zarotto, 6 December 1474), ed. Robert Lippe, Henry Bradshaw Society vols. 17 & 33 (London, 1899-1907); inspected in src/sources/inventories/eucharistic-stages/roman.json.
+instrument: none-claimed
+read from:  page-image
+locus:      Page-image reading of the Lippe Henry Bradshaw Society critical edition (vols. 17 & 33, 1899-1907), reproducing the 6 December 1474 Milan colophon and Ordo Missae.
+
+why this is a root:
+Earliest surviving printed Missale Romanum (editio princeps, Milan: Antonio Zarotto, 1474); no promulgating act is claimed and no pre-print manuscript exemplar edge is fabricated.
+
+why this is a distinct edition:
+Distinct editio princeps printed at Milan by Antonio Zarotto in 1474, twenty-two years before the 1496 Lyon Gibolet printing previously standing as root of romana-curia; explicitly opens 'Incipit ordo missalis secundum consuetudinem romane curie' (Lippe 1899 vol. I, p. 1).
+
+effect:
+No unit departure encoded in this slice; extends the romana-curia line back to 1474.
+
+effect established: not established

@@ -1,0 +1,19 @@
+First separate Syriac Catholic patriarchal hierarchy established
+
+station:    promulgated
+instrument: Enthronement of Patriarch Ignatius Andrew Akhijian (20 August 1662)
+authority:  Syriac Catholic Synod of Aleppo (under Pope Alexander VII)
+date:       1662-08-20 (day)
+kind:       patriarchal-installation
+line:       west-syriac-catholic
+citation:   e-GEDSH 'Syriac Catholic Church' and historical notices recording Akhijian's April 1662 election and 20 August 1662 enthronement.
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Originating institutional act of the Syriac Catholic hierarchy; ancestral West Syriac manuscripts precede it as shared tradition.
+
+effect:
+Establishes the first formal Syriac Catholic patriarchal hierarchy in full communion with Rome retaining manuscript West Syriac liturgy. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,20 @@
+Pope Francis elevates the Apostolic Exarchate of Sofia to the Eparchy of St. John XXIII of Sofia
+
+station:    promulgated
+instrument: Holy See Bollettino 191011c elevating Sofia Exarchate to Eparchy of St. John XXIII of Sofia
+authority:  Pope Francis
+date:       2019-10-11 (day)
+kind:       papal-elevation
+line:       byzantine-bulgarian
+citation:   Holy See Press Office Bollettino, 11 October 2019 (191011c).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Elevates the 1926 Sofia Exarchate to full eparchial status under Bishop Christo Proykov.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

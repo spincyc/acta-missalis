@@ -1,0 +1,32 @@
+The fourth York missal is printed at Rouen (Pierre Olivier / 'Holivier')
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1530-missale-eboracensis-rothomagi
+date:       1530 (year)
+kind:       printing
+line:       eboracensis
+citation:   STC 16223; Rouen: Pierre Olivier ('Holivier'), 1530; Henderson, Surtees Society 59 (1874, https://archive.org/details/missaleadusumin00churgoog).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Consecutive York quarto printings from Pierre Olivier's Rouen workshop (1517 to 1530).
+
+what each book declares its use to be:
+1517 print declares 'Missale ad usum celeberrime ecclesie Eboracensis'; 1530 Rouen Olivier ('Holivier') quarto declares 'Missale ad usum ecclesie Eboracensis' (STC 16223).
+
+why this is a distinct edition:
+Rouen 1530 quarto printed by Pierre Olivier ('Holivier', STC 16223 — correcting secondary misattribution to Paris/Regnault), distinct in year and setting from 1517 and 1533.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

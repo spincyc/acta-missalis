@@ -1,0 +1,13 @@
+Missale Ambrosianum, Milan: Leonhard Pachel, 27 August 1499
+
+language:   la
+printed:    1499
+attests:    ambrosianum-mediolani-1499 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing. The Internet Archive record gives the day as well as the year: `27 VIII 1499` [verified].
+
+rights basis:
+A 1499 printing; CC public-domain mark [verified].

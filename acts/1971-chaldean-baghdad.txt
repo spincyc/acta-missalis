@@ -1,0 +1,26 @@
+Patriarch Paul II Cheikho's shortened Baghdad Taksa
+
+station:    promulgated
+instrument: Synodal Taksa d-Raze (Baghdad, 1971; instrument not acquired)
+authority:  Chaldean Synod under Patriarch Paul II Cheikho
+date:       1971 (year)
+kind:       synodal-edition
+line:       east-syriac-chaldean
+citation:   Reported by Patriarch Sako (2025) and catalogued in Addai Congress Bibliography Part 2 (liturgia.it) and Najm al-Mashriq T/404/66; primary decree and book unseen.
+instrument: not-found
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Sako 2025 places the 1971 Cheikho synodal edition directly after the 1901/1936 Mosul editions.
+
+on the missing instrument:
+Patriarch Paul II Cheikho's 1971 Chaldean synodal promulgation decree is attested retrospectively in Patriarch Louis Raphaël Sako (2025) and the Addai Congress Bibliography without an acquired primary decree copy inspected here.
+
+what was searched, and where not-found stops:
+Searched Vatican/AAS archives, ULB Bonn digital collections, Internet Archive, and tracked repository Eastern inventories on 2026-12-08; primary decree unread.
+
+effect:
+Shortens selected prayers of the Mosul Taksa in a new calligraphic Baghdad edition by Fr. Toma Hanuna; exact omissions uncollated.
+
+effect established: not established

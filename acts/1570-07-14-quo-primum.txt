@@ -1,0 +1,28 @@
+Quo primum promulgates the Missale Romanum
+
+station:    promulgated
+instrument: Apostolic constitution Quo primum tempore
+authority:  Pius V
+date:       1570-07-14 (day)
+kind:       promulgation
+line:       typica
+citation:   Pius V, Quo primum tempore, 14 July 1570, printed in the front matter of the witnesses below.
+instrument: cited-in-corpus
+read from:  ocr-only
+locus:      pustet-1862 OCR lines 155-283; missale-romanum-later-composite-pre-1955-body OCR lines 80-230
+
+dateline as printed:
+Datum Romae apud S. Petrum, anno Incarnationis Dominicae millesimo quingentesimo, septuagesimo, pridie Idus Julii, Pontificatus nostri anno quinto.
+
+why this is a root:
+The earliest act this tracer represents. It is not the beginning of the Roman
+Mass and is not offered as one: what stands before it -- the pre-Tridentine
+curial missal, the 1474 Milan printing, the diocesan uses out of which the
+Tridentine commission worked -- is a live question this tracer takes no position
+on and draws no edge into. A root here means "this record starts here", not
+"nothing preceded it".
+
+effect:
+Establishes the state this tracer treats as its base.
+
+effect established: yes

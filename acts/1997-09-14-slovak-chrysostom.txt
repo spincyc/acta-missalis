@@ -1,0 +1,20 @@
+Holy See approves Slovak translation of the Divine Liturgy of St. John Chrysostom
+
+station:    promulgated
+instrument: Approval Prot. N. 45/78 (14 September 1997)
+authority:  Congregation for the Eastern Churches
+date:       1997-09-14 (day)
+kind:       dicastery-approval
+line:       byzantine-slovak
+citation:   SICO Anno 1997 (LII), p. 195, Prot. N. 45/78 (14 Sept 1997); eastern:slovak-translation-1997-09-14.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+First post-1989 Roman approval of the Slovak Byzantine Eucharistic liturgy.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

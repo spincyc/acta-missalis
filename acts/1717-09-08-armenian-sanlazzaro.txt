@@ -1,0 +1,19 @@
+Mekhitarist Congregation is established at San Lazzaro degli Armeni in Venice
+
+station:    promulgated
+instrument: Perpetual grant of the Island of San Lazzaro degli Armeni to Abbot Mekhitar of Sebaste (8 September 1717)
+authority:  Venetian Senate (following Pope Clement XI's 1712 papal approval of Mekhitar's congregation)
+date:       1717-09-08 (day)
+kind:       civil-and-ecclesiastical-charter
+line:       armenian-catholic
+citation:   Verified from Society for Armenian Studies, Mechitharist Congregation history, and Library of Congress Armenian Literary Tradition exhibition records.
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Institutional foundation of the Mekhitarist monastic publishing center; no text-descent edge links it to Rome 1677.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

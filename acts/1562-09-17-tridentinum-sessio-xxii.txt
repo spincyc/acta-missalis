@@ -1,0 +1,49 @@
+Trent orders the abuses in the celebration of Mass put down
+
+station:    promulgated
+instrument: Decretum de observandis et evitandis in celebratione missae, Session XXII
+authority:  The Council of Trent, under Pius IV
+date:       1562-09-17 (day)
+kind:       conciliar-decree
+line:       typica
+citation:   Council of Trent, Session XXII, 17 September 1562, Decretum de observandis et evitandis in celebratione missae, in Canones et decreta sacrosancti oecumenici Concilii Tridentini, Leipzig: Tauchnitz, 1887, printed p. 121.
+instrument: cited-externally
+read from:  ocr-only
+locus:      1887-canones-et-decreta-tridentini OCR lines 6287-6355; the session's own heading at 6024-6032
+
+dateline as printed:
+SESSIO XXII. QUAE EST SEXTA SUB PIO IV. PONT. MAX., CELEBRATA DIE XVII. SEPTEMBR^S MDLXII
+
+why this is a root:
+The earliest act this file carries, and it is not offered as the beginning of
+anything. What stands before it -- the mediaeval Roman curial missal, the
+sacramentaries behind that, the uses out of which all of them grew -- is not
+represented here and no edge is drawn into this station. A root means the record
+starts here.
+
+It is the earliest act rather than the Session XXV decree because it is the
+Council's own act about the CELEBRATION OF MASS, and because the reform Quo
+primum executed answers the abuses this decree names.
+
+quoted:
+DECRETUM  DE  OBSERVANDIS  ET  EVITANDIS  IN  CE-
+LEBR ATIONE  MISSAE.
+Quanta  cura  adhibenda  sit,  ut  sacrosanctum  missae  sa-
+crificium  omui  religionis  cultu  ac  veneratione  celebretur
+[...]
+decernit  sancta  synodus,  ut  ordinarii
+Iocorum  episcopi  ea  omnia  prohibere  atque  e  medio  tollere
+sedulo  curent  ac  teneantur,  quae  vel  avaritia,  idolorum  ser-
+vitus,  vel  irreverentia,  quae  ab  impietate  vix  seiuncta  esse
+potest,  vel  superstitio,  verae  pietatis  falsa  imitatrix,  induxit.
+
+effect:
+No departure in this slice. It is the act that makes the Tridentine reform of the missal an answer to something.
+
+on that effect:
+Not a claim that it changed nothing. The decree legislates against abuses --
+avarice, irreverence, superstition -- and commits their suppression to the local
+ordinaries; it does not itself revise a formulary, and no unit of this slice was
+read against it.
+
+effect established: not established

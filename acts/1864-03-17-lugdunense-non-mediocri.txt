@@ -1,0 +1,20 @@
+Pius IX's brief Non mediocri restores Roman conformity in Lyon while permitting ancient Lyonese ceremonies
+
+station:    promulgated
+instrument: Apostolic Brief Non mediocri (17 March 1864) to Cardinal Louis-Jacques-Maurice de Bonald
+authority:  Pope Pius IX (confirming Sacred Congregation of Rites decree of 5 March 1864)
+date:       1864-03-17 (day)
+kind:       promulgation
+line:       lugdunense
+citation:   Sacred Congregation of Rites decree of 5 March 1864 confirmed by Pope Pius IX, apostolic brief Non mediocri (17 March 1864); Catholic Encyclopedia, 'Lyons, Rite of' (https://www.newadvent.org/cathen/09472a.htm), and front matter of the 1866 Missale Romano-Lugdunense (Numelyo BML).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Terminates Montazet's 1771/1825 Neo-Gallican Missal and mandates adoption of the Roman Missal with approved ancient Lyonese ceremonial substitutions. Note: the 17 March 1864 brief is Non mediocri, NOT Inter multiplices (which was Pius IX's 21 March 1853 encyclical).
+
+effect:
+Mandated the Roman Missal text while granting retention of ancient Lyonese ceremonies, directly producing the 1866 Missale Romano-Lugdunense.
+
+effect established: not established

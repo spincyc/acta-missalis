@@ -1,0 +1,13 @@
+Missale Sanctae Lugdunensis Ecclesiae, Abp. Antoine de Malvin de Montazet, Lyon, 1771
+
+language:   la
+printed:    1771
+attests:    lugdunense-montazet-1771 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Registered in USUARIUM Origin 211 and western-eucharistic-books-timeline-v1.toml (western:lyon-1771-missal).
+
+rights basis:
+1771 printing, public domain.

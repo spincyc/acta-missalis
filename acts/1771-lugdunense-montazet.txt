@@ -1,0 +1,26 @@
+Archbishop Montazet promulgates a Neo-Gallican Lyon Missal
+
+station:    promulgated
+instrument: Archiepiscopal promulgation of the 1771 Neo-Gallican Missale Sanctae Lugdunensis Ecclesiae
+authority:  Archbishop Antoine de Malvin de Montazet of Lyon
+date:       1771 (year)
+kind:       revision
+line:       lugdunense
+citation:   USUARIUM Origin 211 (https://usuarium.elte.hu/origin/211/view); Catholic Encyclopedia, 'Lyons, Rite of' (https://www.newadvent.org/cathen/09472a.htm); tracked as western:lyon-1771-missal.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Supersedes Rochebonne's 1737 missal with a Neo-Gallican recension modeled on Parisian reforms (later revised in 1825).
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for lugdunense-montazet-1771 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+Introduced Neo-Gallican proper and rubrical reforms in Lyon until Rome intervened in 1864; units not collated in this slice.
+
+effect established: not established

@@ -1,0 +1,28 @@
+Missale Romanum, Ratisbon: Friedrich Pustet, 1862
+
+language:   la
+printed:    1862
+attests:    si-quid-est-1634 (title-page-statement)
+read from:  ocr-only
+rights:     public-domain
+artifact:   MissaleRomanum1862_djvu.txt, 108905 lines, 2503914 bytes
+
+why it attests that act:
+The title page states the descent itself: MISSALE ROMANUM EX DECRETO
+SACROSANCTI CONCILII TRIDENTINI RESTITUTUM, S. PII V. PONTIFICIS MAXIMI JUSSU
+EDITUM, CLEMENTIS VIII. ET URBANI VIII. AUCTORITATE RECOGNITUM. The latest
+authority it names is Urban VIII, so this is a printing of the state that act
+left, with the additamenta its own title page advertises.
+
+why it is not a station:
+This book is a PRINTING, not a promulgation. Its title page says CUM
+APPROBATIONE SACRORUM RITUUM CONGREGATIONIS -- approval to print, from the
+Congregation of Rites, not an act revising the rite -- and the two decrees it
+prints at the front, both of 1862, concern a proper Mass of the Japanese Martyrs
+and a Mass of Blessed John Leonardi for particular places, neither of which is
+in this slice. Chaining it into the history between 1634 and 1920 would assert
+that the Roman Holy Week descends through a Ratisbon commercial edition. It does
+not. This is the case the act rule exists to catch.
+
+rights basis:
+1862 printing; the Internet Archive item is a Google digitisation of a public-domain book. No bytes of the digitisation are retained here.

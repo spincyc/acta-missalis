@@ -1,0 +1,3 @@
+title: Sabbato Sancto
+day: Saturday of Holy Week
+hour: in the morning, after None

@@ -1,0 +1,20 @@
+UGCC Synod affirms the Rome 1953 reprint of the 1944 Ordo celebrationis as obligatory
+
+station:    promulgated
+instrument: Synod Decree 4 (22 September 2006; effective 14 October 2006)
+authority:  Synod of Bishops of the Ukrainian Greek Catholic Church
+date:       2006-09-22 (day)
+kind:       synodal-decree
+line:       byzantine-ruthenian-ukrainian
+citation:   UGCC Synod of Bishops, Decree 4, promulgated 22 September 2006, effective 14 October 2006 (docs.ugcc.ua/201/).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Decree 4 expressly affirms the binding obligation of the Rome 1953 Ordo throughout the UGCC.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

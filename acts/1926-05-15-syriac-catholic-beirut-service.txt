@@ -1,0 +1,20 @@
+Rahmani mandates exclusive use of the 1926 Beirut short server book
+
+station:    promulgated
+instrument: Patriarchal conformity declaration (Beirut, 15 May 1926) in Khidmat al-quddas al-suryani (Beirut, 1926)
+authority:  Patriarch Ignatius Ephrem II Rahmani
+date:       1926-05-15 (day)
+kind:       patriarchal-declaration
+line:       west-syriac-catholic
+citation:   Khidmat al-quddas al-suryani, Beirut: Syriac Press, 1926, 63 pp., ULB Bonn 4156832 IIIF canvases 65-66.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Subsequent auxiliary server book on the Syriac Catholic line complementing the 1922 Missale.
+
+effect:
+Certifies conformity of the 63-page Syriac-Arabic server book to the normative text and forbids use of other copies.
+
+effect established: not established

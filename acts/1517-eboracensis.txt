@@ -1,0 +1,28 @@
+The York missal is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1517-missale-eboracensis
+date:       1517 (year)
+kind:       printing
+line:       eboracensis
+citation:   See the witness record 1517-missale-eboracensis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The only early York printing located in this pull, and the record starts here.
+
+why this is a distinct edition:
+The 1517 printing, 415 images. The Surtees Society edition of 1874 attached beside it is a CRITICAL EDITION and hangs as a witness, not as a second station.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

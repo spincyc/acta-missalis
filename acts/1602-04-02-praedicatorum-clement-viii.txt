@@ -1,0 +1,20 @@
+Pope Clement VIII approves the revised Dominican missal while preserving the Order's rite
+
+station:    promulgated
+instrument: Apostolic Brief of 2 April 1602 approving the revised Dominican liturgical books under Master General Jerónimo Xavierre
+authority:  Pope Clement VIII
+date:       1602-04-02 (day)
+kind:       promulgation
+line:       praedicatorum
+citation:   Reprinted brief dated 2 April 1602 in Missale iuxta ritum sacri ordinis Praedicatorum (Rome: Ciacconi apud Vulliettum, 1603, BSB bsb10164238 canvases 9–11; and Rome, 1604, Archive.org bub_gb_lefoIUlq2sgC PDF pp. 5–6), visually verified in latin-uses.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1551/1553 Salamanca reform on the Dominican line (after the intervening 1595/1596 Castrucci edition and 1601 Rome General Chapter); no textual inheritance is inferred from this line-order edge.
+
+effect:
+No unit departure installed in this slice. Authorizes the 1601 Rome General Chapter's adoption of the Pian seasonal Epistles and Gospels while safeguarding the distinct Dominican Rite.
+
+effect established: not established

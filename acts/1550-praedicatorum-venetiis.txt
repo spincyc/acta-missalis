@@ -1,0 +1,36 @@
+The Dominican missal is printed at Venice by the heirs of Giunta
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1550-missale-praedicatorum-giunta
+date:       1550 (year)
+kind:       printing
+line:       praedicatorum
+citation:   See the witness record 1550-missale-praedicatorum-giunta for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  page-image
+edge:       use-continuity
+locus:      Title and bounded selected source pages independently inspected; exact loci, hashes and normalization are retained by passage.order-of-preachers.missale.1550-venice.suscepimus-collect. This is not complete-book collation.
+
+why this edge:
+Both books declare the same use, and this is their order. The edge asserts that
+and nothing else: it does not claim the later printing was set from the earlier,
+and no colophon read here says so.
+
+what each book declares its use to be:
+Read from the two books' catalogued titles at the metadata records fetched here
+[verified]. Each names its use; neither names the other.
+
+why this is a distinct edition:
+The 1550 Venice printing, 608 images. A second Internet Archive item of the SAME EDITION exists at Seville and is recorded on the witness row as a mirror: two copies of one edition are one station.
+
+effect:
+No text departure is installed in this recovered act tree. A bounded selected collect is now independently transcribed and compared in the separate book-stage and text-corpus projections.
+
+effect established: not established

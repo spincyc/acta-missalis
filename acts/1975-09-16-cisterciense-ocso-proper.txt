@@ -1,0 +1,20 @@
+Rome confirms the postconciliar OCSO Latin Mass proper
+
+station:    promulgated
+instrument: Confirmation Prot. CD 83/75 (16 September 1975) of OCSO Latin Mass proper prayers and reading indications (following the 31 August 1972 calendar confirmation Prot. 855/72)
+authority:  Sacred Congregation for Divine Worship (for the Cistercians of the Strict Observance, OCSO)
+date:       1975-09-16 (day)
+kind:       promulgation
+line:       cisterciense
+citation:   Notitiae 11 (1975), nos. 111–112, printed p. 343 (PDF p. 61), Prot. CD 83/75 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-11-%281975%29/Notitiae-111-112-1975.pdf), inspected in ocso-next.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Strict Observance (OCSO) proper confirmation descending on the Cistercian line from the joint 8 June 1971 O.Cist./OCSO Ordo particularities confirmation.
+
+effect:
+No unit departure installed in this slice. Confirms OCSO Latin proper Mass prayers and lectionary indications.
+
+effect established: not established

@@ -1,0 +1,20 @@
+The First Provincial Council of Aquileia suppresses the Aquileian Rite in favor of the Roman Missal
+
+station:    promulgated
+instrument: Concilium provinciale Aquileiense primum (canon De divinis officiis, 19–27 October 1596; printed Udine, 1598)
+authority:  Francesco Barbaro, Patriarch of Aquileia (First Provincial Council of Aquileia at Udine, confirmed under Pope Clement VIII)
+date:       1596-10 (month)
+kind:       suppression
+line:       aquileiense
+citation:   Concilium provinciale Aquileiense primum. Celebratum anno Domini 1596 (Udine: Io. Baptista Natolinus, 1598), cap. De divinis officiis, digitized from Biblioteca Statale Isontina di Gorizia at https://archive.org/details/1016575.
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Terminates the printed Aquileian liturgical line represented by the 1494–1519 editions, imposing the post-Tridentine Roman Missal and Breviary across the Patriarchate (followed by Pope Clement VIII's 1597–1598 direct enforcement in suffragan Como, with only San Marco in Venice retaining its related patriarchal variant until 1807).
+
+effect:
+Suppresses the Patriarchal/Aquileian rite across the Patriarchate in favor of the Roman Missal; terminus of the aquileiense line.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Concilium provinciale Aquileiense primum. Celebratum anno Domini 1596, Udine: Giovanni Battista Natolini, 1598
+
+language:   la
+printed:    1598
+attests:    aquileiense-concilium-utini-1596 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Prints the official decrees of the October 1596 First Provincial Council of Aquileia held at Udine, including cap. De divinis officiis.
+
+rights basis:
+A 1598 printing digitized from Biblioteca Statale Isontina di Gorizia.

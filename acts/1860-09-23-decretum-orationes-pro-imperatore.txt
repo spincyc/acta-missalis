@@ -1,0 +1,24 @@
+Pius IX discontinues recitation of the imperial prayers while retaining them in print
+
+station:    promulgated
+instrument: SRC Decree of 23 September 1860 ad III and printing instruction of 14 March 1861
+authority:  Pius IX, through the Sacred Congregation of Rites (printing mandate 14 March 1861)
+date:       1860-09-23 (day)
+kind:       rubrical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, Decree of 23 September 1860 ad III / 14 March 1861 (signed C. Card. Patrizi & Capalti), printed in the front matter of the 1889 Tournai Desclee Missal and inspected as page image PDF p. 14 in roman.json.
+instrument: cited-in-corpus
+read from:  page-image
+edge:       line-order
+locus:      1889-missale-romanum-desclee PDF p. 14 (tracked page.png) and OCR lines 615-645
+
+dateline as printed:
+Die 23. Septembris 1860. ad III. Die 14. Martii 1861.
+
+why this edge:
+Stands on the typica line modifying Holy Week Good Friday and Holy Saturday Exsultet recitation rubrics.
+
+effect:
+Discontinues recitation of the Good Friday and Exsultet imperial prayers while ordering them retained in print.
+
+effect established: yes

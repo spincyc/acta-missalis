@@ -1,0 +1,35 @@
+A Roman missal is printed at Venice in a new order
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1533-missale-romanum-venetiis
+date:       1533 (year)
+kind:       printing
+line:       romana-curia
+citation:   See the witness record 1533-missale-romanum-venetiis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the same use, and this is their order. The edge asserts that
+and nothing else: it does not claim the later printing was set from the earlier,
+and no colophon read here says so.
+
+what each book declares its use to be:
+Read from the two books' catalogued titles at the metadata records fetched here
+[verified]. Each names its use; neither names the other.
+
+why this is a distinct edition:
+The 1533 Venice printing, 579 images. Its title advertises a NEW ORDER of the book -- `nouissime ordine quodam nouo impressum` -- so it is a distinct edition on its own account.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Romanum nouissime ordine quodam nouo impressum, Venice, 1533
+
+language:   la
+printed:    1533
+attests:    romanum-venetiis-1533 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing.
+
+rights basis:
+A 1533 printing; CC public-domain mark, National Central Library of Rome [verified].

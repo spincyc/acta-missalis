@@ -1,0 +1,27 @@
+The Code of Rubrics is promulgated
+
+station:    promulgated
+instrument: Decretum generale quo novus rubricarum Breviarii ac Missalis Romani codex promulgatur
+authority:  Sacred Congregation of Rites
+date:       1960-07-26 (day)
+kind:       rubrical-code
+line:       typica
+citation:   Sacred Congregation of Rites, Decretum generale, 26 July 1960, printed in the front matter of the 1962 witness.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      benziger-iuxta-typicam-1962 1235-1272, with the Code itself beginning at 1276
+
+dateline as printed:
+Ex aedibus S. Rituum Congregationis, die 26 iulii anni 1960.
+
+why this edge:
+The decree recites the act it executes: the new code of rubrics which John XXIII
+approved by the apostolic letter Rubricarum instructum, given motu proprio on 25
+July of this year, and which he ordered this Congregation to promulgate, the
+Congregation now both promulgates and declares promulgated.
+
+effect:
+Renames the Introit in every mass of this slice for which a unit was read.
+
+effect established: yes

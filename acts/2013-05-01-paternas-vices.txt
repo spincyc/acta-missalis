@@ -1,0 +1,21 @@
+St. Joseph's name is inserted into Eucharistic Prayers II, III, and IV
+
+station:    promulgated
+instrument: Decree Paternas vices (1 May 2013; published 19 June 2013)
+authority:  Congregation for Divine Worship and the Discipline of the Sacraments, approved by Francis
+date:       2013-05-01 (day)
+kind:       liturgical-decree
+line:       typica
+citation:   Congregation for Divine Worship and the Discipline of the Sacraments, Decree Paternas vices, 1 May 2013 (published 19 June 2013), Holy See Press Office Bulletin 0399/00921 (inspected in roman.json roman-stages-source-2013).
+instrument: cited-externally
+read from:  ocr-only
+edge:       line-order
+locus:      https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2013/06/19/0399/00921.html (inspected in roman.json).
+
+why this edge:
+Declares the amended Latin formulas of Eucharistic Prayers II, III, and IV typical for the third typical edition of the Roman Missal.
+
+effect:
+Inserts St. Joseph after the Blessed Virgin Mary in Eucharistic Prayers II, III, and IV.
+
+effect established: yes

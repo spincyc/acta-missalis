@@ -1,0 +1,20 @@
+UGCC promulgates revised official Ukrainian Sluzhebnik (Chrysostom and Basil)
+
+station:    promulgated
+instrument: Decree BA 24/027 (25 January 2024; effective 25 March 2024)
+authority:  Major Archbishop Sviatoslav Shevchuk & UGCC Synod of Bishops
+date:       2024-01-25 (day)
+kind:       major-archiepiscopal-decree
+line:       byzantine-ruthenian-ukrainian
+citation:   UGCC Decree BA 24/027, 25 January 2024, effective 25 March 2024 (docs.ugcc.ua/1718/; eastern:ugcc-ba24-027).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Latest official liturgical promulgation of the Ukrainian Greek Catholic Church (notified to the Apostolic See under CCEO c. 657 §2).
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

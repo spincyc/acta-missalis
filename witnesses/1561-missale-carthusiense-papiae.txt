@@ -1,0 +1,13 @@
+Missale Carthusiense, Pavia Charterhouse, 28 September 1561 (BSB bsb10197405)
+
+language:   la
+printed:    1561
+attests:    cartusiense-papiae-1561 (title-patent-and-bounded-ordinary)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+BSB bsb10197405 title canvas 7, Prior General Frater Petrus's patent dated 28 August 1560 at canvas 8, Ordinary canvases 254–256, and colophon 28 September 1561 inspected in repository review.
+
+rights basis:
+A sixteenth-century printing.

@@ -1,0 +1,20 @@
+The Prior of the Grande Chartreuse licenses the 1561 Pavia Carthusian missal
+
+station:    promulgated
+instrument: Patent licence dated at the Grande Chartreuse, 28 August 1560, authorizing the Pavia Charterhouse to print the Missale Carthusiense (colophon 28 September 1561)
+authority:  Frater Petrus, Prior of the Grande Chartreuse and Minister General, under General Chapter authority
+date:       1560-08-28 (day)
+kind:       printing-order
+line:       cartusiense
+citation:   Missale Carthusiense (Pavia Charterhouse, 28 September 1561), BSB bsb10197405 (https://www.digitale-sammlungen.de/en/view/bsb10197405): title canvas 7, Prior General's Patentes of 28 August 1560 at canvas 8, Ordinary canvases 254–256, inspected in latin-uses.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Stands on the Carthusian line after 1517; the 1560 patent explicitly invokes earlier Paris (Kerver) and Lyon printings as models to be reproduced.
+
+effect:
+No unit departure installed in this act tree. The licence asserts reproduction of an existing form rather than revision; bounded Ordinary loci read in latin-uses.json.
+
+effect established: not established

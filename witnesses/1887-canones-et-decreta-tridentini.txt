@@ -1,0 +1,18 @@
+Canones et decreta sacrosancti oecumenici Concilii Tridentini, Leipzig: Tauchnitz, 1887
+
+language:   la
+printed:    1887
+attests:    tridentinum-sessio-xxii-1562 (conciliar-acts-in-a-critical-printing)
+read from:  ocr-only
+rights:     public-domain
+artifact:   canonesetdecreta00coun_0_djvu.txt, 1,098,267 bytes
+
+why it attests that act:
+A stereotype reprint of the Roman edition of 1834, printing the Roman edition's
+page numbers in the margin, already registered in this repository as
+edition.council-of-trent.canones-et-decreta.latin-tauchnitz-1887. It carries the
+canons and decrees of the whole council, so it attests both Tridentine stations
+here; the second is attached by `attested_in` on the act.
+
+rights basis:
+An 1887 printing. The registered artifact records the same position and adds that uncorrected recognition of a mechanical scan adds no original authorship.

@@ -1,0 +1,20 @@
+Synod of Mount Lebanon codifies Maronite sacramental and liturgical law
+
+station:    promulgated
+instrument: Synodus provincialis anno 1736 in Monte Libano celebrata (Louaizeh, 30 Sept-2 Oct 1736)
+authority:  Patriarch Youssef Boutros Dergham El Khazen and Papal Legate Joseph Simon Assemani
+date:       1736-10-02 (day)
+kind:       patriarchal-synod
+line:       west-syriac-maronite
+citation:   Collectio Lacensis, Tomus II (Freiburg, 1876), Synodus provincialis anno 1736 in Monte Libano celebrata (archive.org bub_gb_xilqS9mJXmMC).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Consecutive Maronite authority act following the 1716 printing on the same liturgical line.
+
+effect:
+Codifies Part II Eucharistic discipline (deferring regular infant communion to age of reason) and mandates a commission to regularize liturgical books.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Pope Paul V issues the unified post-Tridentine Missale Monasticum
+
+station:    promulgated
+instrument: Papal recognition of Missale Monasticum Pauli V. Pontificis Max. auctoritate recognitum (Rome: Ex Typographia Vaticana, 1615; following the 1 October 1612 brief Ex iniuncto nobis for the monastic Breviary)
+authority:  Pope Paul V
+date:       1615 (year)
+kind:       promulgation
+line:       monasticum
+citation:   Missale Monasticum Pauli V. Pontificis Max. auctoritate recognitum (Rome: Ex Typographia Vaticana, 1615; Balleoni stream at https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR092358); corroborated by inspected Rome 1896 Monte Corona title (https://archive.org/download/jbc.bj.uj.edu.pl.NDIGDRUK092357/NDIGDRUK092357.pdf, PDF p. 5).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1580 Cassinese printing on the monastic line as the unified Vatican post-Tridentine standard pro omnibus sub Regula SS. Patris Benedicti militantibus (later revised under Urban VIII and Leo XIII as attested by the 1896 Rome Monte Corona title).
+
+effect:
+No unit departure installed in this slice. Establishes the unified post-Tridentine Romano-Monastic missal baseline for Benedictine congregations.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale iuxta ritum almae Aquileiensis ecclesiae, 1517
+
+language:   la
+printed:    1517
+attests:    aquileiense-1517 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing; its title declares the rite of the church of Aquileia.
+
+rights basis:
+A 1517 printing; no licence field, so the basis is the date alone.

@@ -1,0 +1,19 @@
+The General Chapter of London promulgates Sibert of Beka's Carmelite Ordinal
+
+station:    promulgated
+instrument: Ordinale of Sibert of Beka promulgated at the 1312 General Chapter of London (witnessed by Lambeth Palace MS 193)
+authority:  General Chapter of London (1312) of the Carmelite Order, adopting Sibert of Beka's Ordinale
+date:       1312 (year)
+kind:       promulgation
+line:       carmelitarum
+citation:   USUARIUM 835 (https://usuarium.elte.hu/book/835/view, Lambeth MS 193; 1910 Zimmerman critical edition) and James Boyce, Studia Musicologica 45 (2004), pp. 17–34 (https://real.mtak.hu/65294/1/smus.45.2004.1-2.2.pdf).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Foundational codified legislative station on the Carmelite line, regularizing the Order's Jerusalem / Holy Sepulchre liturgical usage across Europe.
+
+effect:
+No unit departure in this slice. Standardizes the Carmelite rite derived from the Canons of the Holy Sepulchre.
+
+effect established: not established

@@ -1,0 +1,29 @@
+Ljubljana 1933 Church Slavonic–Slovenian Chrysostom booklet issued for Zagreb Greek Catholic choir
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1933-ljubljana-slovenian
+date:       1933 (year)
+kind:       printing
+line:       byzantine-croatia-serbia
+citation:   Liturgija sv. Janeza Zlatousta (Ljubljana, 1933), Bogataj 2022 p. 257.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Earliest documented bilingual liturgical publication from the Križevci Eparchy sphere (Bogataj 2022, p. 257).
+
+why this is a distinct edition:
+Ljubljana: Apostolstvo sv. Cirila in Metoda, 1933 (eastern:byzantine-regional-slovenian1933): distinct Slavonic–Slovenian choir booklet.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

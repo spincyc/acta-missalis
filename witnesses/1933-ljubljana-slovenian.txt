@@ -1,0 +1,13 @@
+Liturgija sv. Janeza Zlatousta (Ljubljana: Apostolstvo sv. Cirila in Metoda, 1933)
+
+language:   Slovenian (sl)
+printed:    1933
+attests:    krizevci-ljubljana-1933 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `krizevci-ljubljana-1933`.
+
+rights basis:
+Published 1933; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

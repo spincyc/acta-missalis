@@ -1,0 +1,20 @@
+Rome gives interim confirmation to the reformed Missale Hispano-Mozarabicum (Temporal and Ordo)
+
+station:    promulgated
+instrument: Interim confirmation of the Praenotanda, Ordo Missae, and Proprium de tempore of the Missale Hispano-Mozarabicum (Prot. 203/86)
+authority:  John Paul II, through the Congregation for Divine Worship
+date:       1988-07-17 (day)
+kind:       confirmation
+line:       mozarabicum
+citation:   Congregation for Divine Worship, interim confirmation decree of 17 July 1988, Prot. 203/86 (editorial header p. 670 prints 203/88; decree summary p. 729 and 1995/1996 notices confirm 203/86), in Notitiae 24 (1988), pp. 670–672, 729 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-24-%281988%29/Notitiae-267-1988.pdf).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+The 1988 Praenotanda published with the decree (Notitiae 24 [1988], pp. 670, 679 § 19) explicitly identify Lorenzana's 1804 edition as the altar book then in daily use in Toledo's Mozarabic chapel that the critical reform revises using both Traditions A and B.
+
+effect:
+Confirms Praenotanda, reconstructed Ordo Missae, and Proprium de tempore; no unit departures encoded in this slice.
+
+effect established: not established

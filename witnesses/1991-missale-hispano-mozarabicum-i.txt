@@ -1,0 +1,13 @@
+Missale Hispano-Mozarabicum, Tomus I (Proprium de tempore), CEE / Archdiocese of Toledo, 1991
+
+language:   la
+printed:    1991
+attests:    mozarabicum-confirmatio-1988 (official-journal-notice)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+First printed altar volume (Tomus I, Toledo 1991) embodying the Hispano-Mozarabic Missal text confirmed by CDW decree Prot. 203/86 of 29 June 1988 (mozarabicum-confirmatio-1988); retained as a witness rather than a separate printed station per Cold Review NCR-11.
+
+rights basis:
+Modern 1991 copyrighted liturgical edition; bibliographic and official-journal metadata only.

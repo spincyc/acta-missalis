@@ -1,0 +1,31 @@
+Divino afflatu orders the new arrangement of the Psalter
+
+station:    promulgated
+instrument: Apostolic constitution Divino afflatu
+authority:  Pius X
+date:       1911-11-01 (day)
+kind:       reform
+line:       typica
+citation:   Pius X, Divino afflatu, 1 November 1911, cited by name in the 1920 decree of approbation.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       line-order
+locus:      missale-romanum-later-composite-pre-1955-body OCR lines 18-19 (citation only; the constitution's own text is not in this corpus)
+
+why this edge:
+Follows the 1900 editio altera typica on the typica line in chronological order; Divino afflatu reforms the calendar and psalter governing the Missal then in force without naming the 1900 typical edition by decree.
+
+why this row was amended:
+Re-linked on 2026-12-08 to close the 1634–1911 gap once the 1714–1900 Roman decrees and typical editions are carried on the typica line. Per Cold Review NCR-06, parent_kind remains 'line-order' because neither the 1884/1900 typical decrees nor Divino afflatu explicitly cites editio-altera-typica-1900 as its direct legal parent.
+
+effect:
+No departure in this slice.
+
+on that effect:
+This station exists precisely to write no row. The act is citable, dated and
+named by the edition it governs; its reach is the Office and the calendar, and
+Holy Week's formularies are not among the things it moved. A history keyed on
+diffs would have dropped it. A history keyed on acts keeps it, and the empty
+commit is the record saying that an authority acted and this slice did not move.
+
+effect established: yes

@@ -1,0 +1,20 @@
+Pius XII establishes the Ethiopic-rite Apostolic Exarchates of Addis Ababa and Asmara
+
+station:    promulgated
+instrument: Apostolic Constitution Paterna semper benevolentia (AAS 44 [1952], pp. 253–255)
+authority:  Pope Pius XII
+date:       1951-10-31 (day)
+kind:       apostolic-constitution
+line:       alexandrian-ethiopian-eritrean
+citation:   AAS 44 (1952), pp. 253–255 (indexed at https://www.vatican.va/archive/aas/index.htm).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-eritrea-ordinariate-1930` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

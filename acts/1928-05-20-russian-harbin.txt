@@ -1,0 +1,20 @@
+Holy See erects the Harbin Ordinariate/Exarchate for Russian Byzantine Catholics in China
+
+station:    promulgated
+instrument: Decree Fidelium Russorum (20 May 1928)
+authority:  Pontifical Commission for Russia
+date:       1928-05-20 (day)
+kind:       dicastery-decree
+line:       byzantine-russian
+citation:   Pontifical Commission for Russia, Fidelium Russorum, 20 May 1928, AAS 20 (1928), pp. 366–367.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Establishes second Russian Byzantine Catholic jurisdiction for émigré communities.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

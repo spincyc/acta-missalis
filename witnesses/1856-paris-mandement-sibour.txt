@@ -1,0 +1,13 @@
+Mandement of Archbishop Marie-Dominique-Auguste Sibour (May 1856) adopting the Roman liturgy in principle
+
+language:   fr
+printed:    1856
+attests:    parisiense-sibour-1856 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Documented in Annuaire EPHE / ASR historical account of Paris's two-step Roman return.
+
+rights basis:
+1856 ecclesiastical mandement, public domain.

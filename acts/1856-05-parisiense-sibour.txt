@@ -1,0 +1,26 @@
+Archbishop Sibour decrees the adoption of the Roman liturgy in principle for Paris
+
+station:    promulgated
+instrument: Archiepiscopal mandement of May 1856 adopting the Roman liturgy in principle
+authority:  Archbishop Marie-Dominique-Auguste Sibour of Paris
+date:       1856-05 (month)
+kind:       promulgation
+line:       parisiense
+citation:   Annuaire EPHE / ASR Parisian liturgy study (https://journals.openedition.org/asr/pdf/5711).
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Initiates the replacement of Vintimille's 1738 Neo-Gallican liturgy in Paris, though execution stalled after Sibour's assassination in January 1857.
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for parisiense-sibour-1856 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+Committed the Archdiocese of Paris in principle to returning to the Roman Missal; practical enforcement deferred until Cardinal Guibert's 1873 mandement.
+
+effect established: not established

@@ -1,0 +1,21 @@
+Doubts on Traditionis custodes are answered
+
+station:    promulgated
+instrument: Responsa ad dubia on certain provisions of Traditionis custodes
+authority:  Congregation for Divine Worship and the Discipline of the Sacraments
+date:       2021-12-04 (day)
+kind:       responsum
+line:       usus-antiquior
+citation:   Congregation for Divine Worship and the Discipline of the Sacraments, Responsa ad dubia, 4 December 2021; registered as work.holy-see.responsa-ad-dubia-traditionis-custodes-2021.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      Not read here. src/sources/works/holy-see/responsa-ad-dubia-traditionis-custodes-2021 [recorded].
+
+why this edge:
+The responses are given to doubts on the provisions of the motu proprio Traditionis custodes, which they name in their own title.
+
+effect:
+No departure.
+
+effect established: yes

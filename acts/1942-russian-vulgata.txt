@@ -1,0 +1,32 @@
+Rome assembles complete Russian-use Vulgata Sluzhebnik (691+49 pp.)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1942-rome-vulgata-sluzhebnik
+date:       1942 (year)
+kind:       printing
+line:       byzantine-russian
+citation:   Служебник (Rome, 1942), Raes 1947 pp. 85–88; byzantine-stages:vulgata1942.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Expands the 1940 Chrysostom printing into the full Roman Russian-use Sluzhebnik.
+
+what each book declares its use to be:
+Roman Slavonic Vulgata (Russian-use Byzantine Liturgy)
+
+why this is a distinct edition:
+Rome 1942 Vulgata Sluzhebnik (691+49 pp.; eastern:byz-vulgata-1942): distinct complete Sluzhebnik separate from the 678-page Ruthenian Liturgikon.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

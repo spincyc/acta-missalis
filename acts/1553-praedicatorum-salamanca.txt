@@ -1,0 +1,20 @@
+The Salamanca General Chapter reform of the Dominican missal is printed at Venice
+
+station:    promulgated
+instrument: Decrees of the General Chapter of Salamanca (1551), attested on the title of the 1553 Venice Giunta Missale Praedicatorum
+authority:  General Chapter of Salamanca (1551), executed by Fr. Angelo Bettini under Master General Francesco Romeo, with apostolic approval
+date:       1553 (year)
+kind:       revision
+line:       praedicatorum
+citation:   Title page of Missale secundum ordinem fratrum Praedicatorum iuxta decreta Capituli Generalis anno 1551 Salmanticae celebrati reformatum (Venice: Giunta, 1553), BSB bsb10869682 canvas 5 (https://www.digitale-sammlungen.de/en/view/bsb10869682), inspected in repository review; Bonniwell (https://archive.org/details/historyofdominic00bonn) identifies Angelo Bettini as reviser.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Stands directly after the 1550 Venice Giunta printing on the Dominican line; the 1553 title invokes the 1551 Salamanca chapter decrees without naming the 1550 printing.
+
+effect:
+No departure installed in this act tree. Bounded collation in latin-uses.json establishes Sunday-heading renumbering (Dominica octava -> Dominica septima post octavam Trinitatis) relative to 1550.
+
+effect established: not established

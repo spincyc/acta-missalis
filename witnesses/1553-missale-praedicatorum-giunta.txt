@@ -1,0 +1,13 @@
+Missale secundum ordinem fratrum Praedicatorum iuxta decreta Capituli Generalis anno 1551 Salmanticae celebrati reformatum, Venice: Giunta, 1553
+
+language:   la
+printed:    1553
+attests:    praedicatorum-salamanca-1553 (title-and-bounded-formularies)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+BSB bsb10869682 title canvas 5 explicitly names the 1551 Salamanca General Chapter decrees and apostolic approval; Sundays after Trinity canvases 269 and 276–277 inspected.
+
+rights basis:
+A sixteenth-century printing.

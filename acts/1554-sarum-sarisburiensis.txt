@@ -1,0 +1,35 @@
+A Sarum missal is printed under Mary
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1554-missale-sarisburiensis
+date:       1554 (year)
+kind:       printing
+line:       sarum
+citation:   See the witness record 1554-missale-sarisburiensis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the same use, and this is their order. The edge asserts that
+and nothing else: it does not claim the later printing was set from the earlier,
+and no colophon read here says so.
+
+what each book declares its use to be:
+Read from the two books' catalogued titles at the metadata records fetched here
+[verified]. Each names its use; neither names the other.
+
+why this is a distinct edition:
+A 1554 printing, distinct in year and setting from the 1497 Rouen edition. It is carried because it dates the use's survival into the Marian restoration; what ended the use afterwards is an act of the English crown and is not asserted here.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale ad usum ecclesie Sarisburiensis, 1554
+
+language:   la
+printed:    1554
+attests:    sarum-sarisburiensis-1554 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, and it is here because it dates the use's survival into the Marian restoration.
+
+rights basis:
+A 1554 printing.

@@ -1,0 +1,24 @@
+Benedict XV inserts proper Prefaces of the Dead and of St. Joseph into the Roman Missal
+
+station:    promulgated
+instrument: SRC Decrees Praefationes in Missali Romano inserendae (9 April 1919)
+authority:  Benedict XV, through the Sacred Congregation of Rites
+date:       1919-04-09 (day)
+kind:       liturgical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, Praefationes in Missali Romano inserendae, 9 April 1919 (signed A. Card. Vico & Alexander Verde), in Acta Apostolicae Sedis 11 (1919), pp. 190-191 (tracked repository edition 1919-acta-aas-011).
+instrument: cited-externally
+read from:  ocr-only
+edge:       line-order
+locus:      AAS 11 (1919), printed pp. 190-191 (read directly in tracked historical.txt).
+
+dateline as printed:
+Die 9 aprilis 1919. A. CARD. VICO, Ep. Portuen. et S. Rufinae, S. R. C. Praefectus; Alexander Verde, Secretarius.
+
+why this edge:
+Stands on the typica line between Abhinc duos annos (1913) and the 25 July 1920 typical edition, ordering both new Prefaces inserted into all future editions of the Roman Missal.
+
+effect:
+Adds proper Prefaces for Masses of the Dead and feasts/votive Masses of St. Joseph to the Roman Missal.
+
+effect established: yes

@@ -1,0 +1,28 @@
+Raphael Tuki prints the Coptic-Arabic Missale copto arabicum in Rome
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1736-coptic-tuki-rome
+date:       1736-06-13 (day)
+kind:       printing
+line:       alexandrian-coptic
+citation:   ULB Bonn 253288 (https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/253288), colophon artifact 672 = 13 June 1736; Creed II p. 86; Cyril intercessions II pp. 272–290.
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+Earliest Catholic printed Coptic-Arabic Euchologion; its unidentified medieval Vatican exemplar is not established, so the printed line starts here as an honest root.
+
+why this is a distinct edition:
+Editio princeps of the Catholic Coptic-Arabic three-anaphora Euchologion (Rome: Propaganda Fide, colophon 3 Baunah / 13 June 1736, ULB Bonn 253288, 676 offered images inspected). No formal papal promulgation bull is printed on the inspected leaves.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

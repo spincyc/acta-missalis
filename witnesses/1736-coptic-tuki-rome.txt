@@ -1,0 +1,13 @@
+Raphael Tuki prints the Coptic-Arabic Missale copto arabicum in Rome
+
+language:   Coptic / Arabic (cop, ar)
+printed:    Rome: Propaganda Fide, 1736-06-13
+attests:    coptic-tuki-1736 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Editio princeps of the Catholic Coptic-Arabic three-anaphora Euchologion (Rome: Propaganda Fide, colophon 3 Baunah / 13 June 1736, ULB Bonn 253288, 676 offered images inspected). No formal papal promulgation bull is printed on the inspected leaves.
+
+rights basis:
+Published 1736; pre-1929 United States public domain (ULB Bonn 253288, 676 offered images inspected).

@@ -1,0 +1,20 @@
+Master General Gillet issues the 1939 corrected Dominican missal
+
+station:    promulgated
+instrument: Prefatory letter of 2 February 1939 issuing the corrected and augmented 1939 Rome Missale S. Ordinis Praedicatorum
+authority:  Martin Stanislaus Gillet, Master General of the Order of Preachers (following the 1938 General Chapter)
+date:       1939-02-02 (day)
+kind:       revision
+line:       praedicatorum
+citation:   Missale S. Ordinis Praedicatorum (Rome, 1939), title and Gillet's letter of 2 February 1939 (PDF pp. 2–5) inspected in repository review (https://www.musicasacra.com/dominican/M39.pdf).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows Gillet's 1933 Rome edition on the Dominican line after the 1938 General Chapter.
+
+effect:
+No unit departure installed in this slice. Smaller corrected and augmented edition after the 1938 General Chapter.
+
+effect established: not established

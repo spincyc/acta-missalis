@@ -1,0 +1,13 @@
+Missale iuxta ritum Sacri Ordinis Praedicatorum, Rome, 1939 (Master General Martin Stanislaus Gillet)
+
+language:   la
+printed:    1939
+attests:    praedicatorum-gillet-1939 (title-and-promulgation-letter)
+read from:  page-image
+rights:     unresolved
+
+why it attests that act:
+Original title and Gillet's letter dated 2 February 1939 (PDF pp. 2–5, following the 1938 General Chapter) inspected in repository review.
+
+rights basis:
+1939 Roman ecclesiastical printing; metadata only.

@@ -1,0 +1,13 @@
+Missale secundum vsum ecclesie Sarum Anglicane, Rouen: Martin Morin for Jean Richard, 1497
+
+language:   la
+printed:    1497
+attests:    sarum-rothomagi-1497 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing. Its catalogued title declares its use in terms: `secundum vsum ecclesie Sarum Anglicane`.
+
+rights basis:
+A 1497 printing; CC public-domain mark, Boston Public Library copy with a full provenance chain in the item record [verified].

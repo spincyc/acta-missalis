@@ -1,0 +1,29 @@
+The Council orders the rite of the Mass revised
+
+station:    promulgated
+instrument: Constitution on the Sacred Liturgy Sacrosanctum Concilium
+authority:  The Second Vatican Council, promulgated by Paul VI
+date:       1963-12-04 (day)
+kind:       conciliar-constitution
+line:       typica
+citation:   Second Vatican Council, Sacrosanctum Concilium, 4 December 1963, in Acta Apostolicae Sedis 56 (1964); registered in this repository as work.second-vatican-council.sacrosanctum-concilium with a Latin AAS edition and two dated Vatican web deliveries.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+locus:      Not read here. src/sources/works/second-vatican-council/sacrosanctum-concilium, edition latin-aas-56-1964 [recorded].
+
+why this edge:
+Stands on the typica line after the 13 November 1962 insertion of St. Joseph into the Roman Canon (Communicantes), the last promulgated alteration to the 1962 Roman Missal before Vatican II.
+
+effect:
+No departure in this slice.
+
+on that effect:
+A station that writes no row on purpose, and the third such in this history. The
+constitution orders the rite of the Mass to be revised; it revises nothing
+itself, and every unit that moved moved at the books the later acts promulgated.
+It is carried because the constitution of 1969 states in its own title that the
+Missal was restored BY DECREE OF THIS COUNCIL, so leaving it out would make the
+act of 1969 look like a papal initiative standing on nothing.
+
+effect established: yes

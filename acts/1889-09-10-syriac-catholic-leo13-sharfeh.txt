@@ -1,0 +1,20 @@
+Pope Leo XIII confirms the acts and decrees of the Synod of Sharfeh
+
+station:    promulgated
+instrument: Papal confirmation of the 1888 Synod of Sharfeh (10 September 1889; published Rome 1896)
+authority:  Pope Leo XIII
+date:       1889-09-10 (day)
+kind:       papal-confirmation
+line:       west-syriac-catholic
+citation:   Confirmation of 10 September 1889 cited in editions of Synodus Sciarfensis Syrorum (Rome: Propaganda Fide, 1896).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Directly confirms the 1888 Synod of Sharfeh acts submitted to Rome in October-November 1888.
+
+effect:
+Gives papal confirmation to the 1888 Synod of Sharfeh's canonical, disciplinary, and Eucharistic legislation prior to its 1896 Roman printing.
+
+effect established: not established

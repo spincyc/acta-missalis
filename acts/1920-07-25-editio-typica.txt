@@ -1,0 +1,41 @@
+The Vatican typical edition of 1920 is approved
+
+station:    promulgated
+instrument: Decretum approbationis editionis typicae Vaticanae
+authority:  Benedict XV, through the Sacred Congregation of Rites
+date:       1920-07-25 (day)
+kind:       promulgation
+line:       typica
+citation:   Sacred Congregation of Rites, Decretum approbationis editionis typicae Vaticanae, printed at the head of the 1920 Missale Romanum; the corpus records the promulgation as 25 July 1920.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       line-order
+locus:      missale-romanum-later-composite-pre-1955-body OCR lines 7-60
+
+dateline as printed:
+Die 25 Julii 1920
+
+why this edge:
+Promulgates the 1920 typical edition incorporating Divino afflatu (1911), Abhinc duos annos (1913), and the subsequent SRC decrees including the 9 April 1919 Prefaces of St. Joseph and the Dead (AAS 11:190-191), drawing its base text from the 1900 editio altera typica.
+
+why this row was amended:
+Re-linked on 2026-12-08 through praefationes-defunctorum-ioseph-1919 (the 9 April 1919 SRC decree adding the Prefaces of St. Joseph and the Dead, AAS 11:190-191, incorporated into the 1920 typical edition) and clears via_unrepresented=['typical edition of 1900'] now that editio-altera-typica-1900 stands on the typica line.
+
+quoted for the edge:
+ad  normam  Bullae  Divino
+afflatu  et  Motu  Proprio  Abhinc  duos  an-
+nos  et  subsequentium  hujus  Sacrae  Con-
+gregationis  Decretorum,  concinnandam
+curavit
+
+effect:
+No departure in this slice has been established for it.
+
+on that effect:
+The decree's own account -- that the only innovation was what followed from
+recent prescriptions and from the Breviary's additions -- makes a Holy Week
+departure unlikely, but unlikely is not established, and nothing here was read
+unit by unit against the 1862 state to prove it. This act therefore stands with
+its Holy Week effect open rather than asserted empty.
+
+effect established: not established

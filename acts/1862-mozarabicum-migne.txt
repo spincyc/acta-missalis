@@ -1,0 +1,36 @@
+Migne reprints the Mozarabic missal in the Patrologia
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1862-liturgia-mozarabica-migne
+date:       1862 (year)
+kind:       printing
+line:       mozarabicum
+citation:   See the witness record 1862-liturgia-mozarabica-migne for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+The later printing's title identifies the Missale mixtum with Alexander
+Lesley's preface, notes and appendices, as recorded in this printing's witness
+attests_basis. That stated reprint relationship is the basis of this edge;
+it is not a word-for-word collation or permission to inherit unexamined text.
+
+what each book declares its use to be:
+Both titles identify the Mozarabic use. The later title also identifies
+Lesley's contribution, as the existing witness attests_basis records.
+
+why this is a distinct edition:
+Migne's Paris printing of 1862, 685 images. It is a distinct edition and it names what it reprints: the first volume contains the Missale mixtum adorned with the preface, notes and appendices of Alexander Lesley. That naming is the edge.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

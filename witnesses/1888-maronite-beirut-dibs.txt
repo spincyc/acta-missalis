@@ -1,0 +1,13 @@
+Dibs Beirut revision reordering anaphoras with Roman Church first
+
+language:   Syriac / Arabic (syr, ar)
+printed:    Beirut: Maronite Press (Abp. Joseph Dibs), 1888 (reprinted 1908)
+attests:    maronite-dibs-1888 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+1888 Beirut revision (first printing) introducing Arabic rubrics and moving the Roman Church anaphora to first position.
+
+rights basis:
+Published 1888 (second printing 1908 inspected); pre-1929 United States public domain.

@@ -1,0 +1,32 @@
+Dibs Beirut revision reordering anaphoras with Roman Church first
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1888-maronite-beirut-dibs
+date:       1888 (year)
+kind:       printed-edition
+line:       west-syriac-maronite
+citation:   Beirut 1888 revision attested via inspected second printing Beirut 1908 (ULB Bonn 3088113) and Gemayel 1970/1992.
+instrument: none-claimed
+read from:  page-image
+edge:       use-continuity
+
+why this edge:
+Reorders the eight-anaphora repertoire inherited from 1762-1763/Qozhaya; 1908 Beirut is a second printing witness rather than a new station.
+
+what each book declares its use to be:
+Both the 1816 Qozhaya Monastery printing and Archbishop Joseph Dibs's 1888 Beirut printing (attested via its inspected 1908 second printing) declare the Maronite Antiochene Missal / Qurbono; chronological print succession without claiming mechanical typesetting.
+
+why this is a distinct edition:
+1888 Beirut revision (first printing) introducing Arabic rubrics and moving the Roman Church anaphora to first position.
+
+effect:
+Places the Roman Church anaphora first ahead of St. Peter, adds Arabic rubrics drawn partly from Latin books, and includes an 1889-2000 calendar.
+
+effect established: not established

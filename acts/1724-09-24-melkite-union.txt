@@ -1,0 +1,20 @@
+Election of Patriarch Cyril VI Tanas establishes the Catholic Melkite Patriarchate of Antioch
+
+station:    promulgated
+instrument: Election and Catholic communion proclamation of Patriarch Cyril VI Tanas
+authority:  Damascus Synod electing Patriarch Cyril VI Tanas (recognized by Benedict XIII 1729; pallium 1744)
+date:       1724-09-24 (day)
+kind:       patriarchal-election-union
+line:       byzantine-melkite
+citation:   24 September 1724 Damascus election of Cyril VI Tanas; 1729 recognition; 1744 pallium (melkitepat.org).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Inherits the pre-1724 Antiochian Arabic Byzantine liturgical heritage into full Roman communion.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

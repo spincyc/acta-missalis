@@ -1,0 +1,24 @@
+Leo XIII expands the universal calendar and abolishes indefinite translation of lesser feasts
+
+station:    promulgated
+instrument: Apostolic Brief Nullo unquam tempore (28 July 1882)
+authority:  Leo XIII
+date:       1882-07-28 (day)
+kind:       apostolic-brief
+line:       typica
+citation:   Leo XIII, Apostolic Brief Nullo unquam tempore, 28 July 1882 (signed Th. Card. Mertel), in Acta Sanctae Sedis 15 (1882-1883), pp. 54-56 & Appendix VII pp. 495ff. (tracked repository edition 1898-acta-ass-015).
+instrument: cited-externally
+read from:  ocr-only
+edge:       line-order
+locus:      ASS 15 (1882-1883), printed pp. 54-56 and Appendix VII p. 495ff. (read directly in tracked historical.txt).
+
+dateline as printed:
+Datum Romae apud Sanctum Petrum sub Annulo Piscatoris die XXVIII Iulii MDCCCLXXXII. Pontificatus Nostri Anno quinto. TH. CARD. MERTEL.
+
+why this edge:
+Stands on the typica line initiating Leo XIII's calendar and translation-rubric reform ahead of the 1884 typical Missal.
+
+effect:
+Inserts five saints into the Universal Calendar with proper Masses and reforms Rubrica Generalis tit. X de Translatione Festorum.
+
+effect established: yes

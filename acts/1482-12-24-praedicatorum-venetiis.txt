@@ -1,0 +1,28 @@
+Octavianus Scotus prints the earliest dated Dominican missal at Venice
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1482-missale-praedicatorum-scotus
+date:       1482-12-24 (day)
+kind:       printing
+line:       praedicatorum
+citation:   ISTC im00636000 (https://data.cerl.org/istc/im00636000) and GW M24176 (https://www.gesamtkatalogderwiegendrucke.de/docs/M24176.htm).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest dated printed Dominican missal (ISTC im00636000; GW M24176). Left as a root because no surviving colophon or prefatory instrument linking it directly to the 1267 bull or to the 1484 Nicolaus de Frankfordia printing has been inspected.
+
+why this is a distinct edition:
+Venice printing by Octavianus Scotus dated 24 December 1482 (ISTC im00636000, GW M24176), distinct in printer, year, and setting from Nicolaus de Frankfordia's 1484 Venice printing.
+
+effect:
+No departure in this slice. Catalogue-verified incunable printing; no unit read.
+
+effect established: not established

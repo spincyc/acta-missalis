@@ -1,0 +1,13 @@
+Missale secundum ordinem Fratrum Praedicatorum, Venice: Octavianus Scotus, 24 December 1482
+
+language:   la
+printed:    1482
+attests:    praedicatorum-venetiis-1482 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Earliest dated printed Dominican missal, recorded by ISTC im00636000 and GW M24176.
+
+rights basis:
+A fifteenth-century printing.

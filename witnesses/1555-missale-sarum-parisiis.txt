@@ -1,0 +1,13 @@
+Missale ad usum ecclesie Sarisburiensis, Paris: Joannes Amazeur for Guillaume Merlin, 1555 (STC 16217)
+
+language:   la
+printed:    1555
+attests:    sarum-parisiis-1555 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Digitized 1555 Paris Marian folio surrogate tracked in british-irish-2026-10-20.json.
+
+rights basis:
+1555 printing, public domain.

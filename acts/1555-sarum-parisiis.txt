@@ -1,0 +1,32 @@
+A Marian Sarum missal is printed at Paris (Amazeur for Merlin)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1555-missale-sarum-parisiis
+date:       1555 (year)
+kind:       printing
+line:       sarum
+citation:   STC 16217; Paris: Joannes Amazeur for Guillaume Merlin, 1555 (https://archive.org/download/bim_early-english-books-1475-1640_missale-ad-usum-ecclesie_liturgies-latin-rite-mis_1555/bim_early-english-books-1475-1640_missale-ad-usum-ecclesie_liturgies-latin-rite-mis_1555.pdf).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both Marian printings declare the Use of Sarum in consecutive years (1554, 1555).
+
+what each book declares its use to be:
+1554 edition declares 'Missale ad usum insignis ecclesie Sarisburiensis'; 1555 Paris folio declares 'Missale ad usum ecclesie Sarisburiensis' (Joannes Amazeur for Guillaume Merlin, STC 16217).
+
+why this is a distinct edition:
+Paris 1555 Marian folio printed by Joannes Amazeur for Guillaume Merlin (STC 16217; EEBO/BIM digitized surrogate), distinct in year, printer, and setting from 1554 and 1557.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

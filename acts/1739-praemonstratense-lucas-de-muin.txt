@@ -1,0 +1,26 @@
+Abbot General Lucas de Muin issues the 1739 Premonstratensian liturgical revision
+
+station:    promulgated
+instrument: 1739 Premonstratensian Missal and Ordinarius revision aligning the embolism paten kiss with the Urban VIII Roman rubric
+authority:  Abbot General Claude-Honoré Lucas de Muin and the Premonstratensian General Chapter
+date:       1739 (year)
+kind:       revision
+line:       praemonstratense
+citation:   Archdale A. King, Liturgies of the Religious Orders (1955), p. 217 (https://archive.org/details/liturgiesofrelig00king), cited in canonical-orders.json.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1663 revision on the Premonstratensian line; paten-kiss revision relative to 1622 is documented in canonical-orders.json.
+
+on the missing instrument:
+General Chapter / Abbot General Claude Honoré Lucas de Muin's 1739 revision of the Missale Praemonstratense is reported in Archdale King (1955), p. 217, without an acquired primary decree text or directly read 1739 print witness.
+
+what was searched, and where not-found stops:
+Searched Internet Archive, Google Books, MDZ/BSB, BnF Gallica, and tracked repository inventories on 2026-12-08; primary decree and 1739 print remain unacquired.
+
+effect:
+No unit departure installed in this act tree. Aligns the embolism paten-kiss rubric at pacem with the Urban VIII Roman Missal (canonical-orders.json).
+
+effect established: not established

@@ -1,0 +1,27 @@
+The third edition is reprinted with emendations
+
+station:    promulgated
+instrument: The emended reprint of 2008, with its official list of variations, Prot. N. 652/08/L
+authority:  Congregation for Divine Worship and the Discipline of the Sacraments
+date:       2008 (year)
+kind:       emended-reprint
+line:       typica
+citation:   Variationes et additiones in reimpressione emendata Missalis Romani, editionis typicae tertiae, in Notitiae 44 (2008) nos. 503-504, pp. 368-387, with the status notice at p. 367; registered as work.holy-see.variationes-et-additiones-missalis-romani-2008 and work.holy-see.reimpressio-emendata-missalis-romani-notice-2008.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      Not read here. Registered at src/sources/works/holy-see/variationes-et-additiones-missalis-romani-2008 [recorded]; a reuse proof stands at src/sources/inventories/missale-romanum-2002-notitiae-2008-reuse-proof-2026-07-23.md [recorded].
+
+why this edge:
+It is a reprint of the third typical edition, so declared in the official notice and the variation list that accompany it, both registered in this repository.
+
+effect:
+No departure in this slice.
+
+on that effect:
+The altar book itself is not located; what this repository holds is the official
+change list. Under a departures model that is very nearly as good as the book --
+the acquisition audit's own judgement -- and it is why this station can stand
+honestly on a list rather than on a printing.
+
+effect established: not established

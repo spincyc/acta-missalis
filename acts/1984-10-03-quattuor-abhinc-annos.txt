@@ -1,0 +1,41 @@
+An indult permits the 1962 Missal under conditions
+
+station:    promulgated
+instrument: Letter Quattuor abhinc annos
+authority:  Sacred Congregation for Divine Worship (Archbishop Paul Augustin Mayer, Pro-Prefect; Archbishop Virgilio Noè, Secretary), by mandate of John Paul II
+date:       1984-10-03 (day)
+kind:       indult
+line:       usus-antiquior
+citation:   Sacred Congregation for Divine Worship, Circular Letter Quattuor abhinc annos, 3 October 1984 (signed Abp. Paul Augustin Mayer & Abp. Virgilio Noè; no protocol number attested), in Acta Apostolicae Sedis 76 (1984), pp. 1088-1089 (registered repository edition edition.holy-see.acta-apostolicae-sedis.volume-76-1984, https://www.vatican.va/archive/aas/documents/AAS-76-1984-ocr.pdf), with episcopal consultation background in Notitiae 17 (1981), no. 185; named in Summorum Pontificum and Ecclesia Dei.
+instrument: not-found
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+A FORK, not a merge: one parent, on another line, which is how a line is born.
+The edge is drawn because Summorum Pontificum, read here at the bytes, names
+this letter and Ecclesia Dei as `the previous documents` laying down `the
+conditions for the use of THIS MISSAL` -- the Missal `promulgated by Blessed
+John XXIII in 1962`. The act's subject is the 1962 typical edition, so the edge
+runs from that station.
+
+on the missing instrument:
+THE INSTRUMENT WAS NOT READ HERE AND IS BELIEVED TO EXIST. Its title and date
+come from two documents that were read at the bytes: Summorum Pontificum names
+it `Quattuor Abhinc Annos` beside Ecclesia Dei, and this repository's passage
+record for Ecclesia Dei states that the motu proprio's footnote `identifies the
+letter Quattuor abhinc annos of 3 October 1984` [recorded:
+src/sources/works/john-paul-ii/ecclesia-dei/editions/english-vatican-web-2026-07-25/passages/complete-text.toml].
+
+So the act is named, dated and twice attested by later instruments, and its own
+text has not been read. `not-found` is exactly that state, and it is not
+`none-claimed`: an instrument is claimed here and is missing, which is a
+different thing from a printing for which no instrument is claimed at all.
+
+what was searched, and where not-found stops:
+Confirmed 2026-12-08: Acta Apostolicae Sedis 76 (1984), pp. 1088-1089 is registered in the source library as edition.holy-see.acta-apostolicae-sedis.volume-76-1984 (restricted artifact) with verified signatories Abp. Paul Augustin Mayer (Pro-Prefect) and Abp. Virgilio Noè (Secretary), background consultation in Notitiae 17 (1981) no. 185, and no attested protocol number. Per guidance/act-histories.md section 7.2, naming a document and reading its text are different acts: act_citation remains 'not-found' and read_from remains 'not-read' until the Latin letter text is read directly.
+
+effect:
+No departure. It governs use, not text.
+
+effect established: yes

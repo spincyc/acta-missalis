@@ -1,0 +1,13 @@
+Missale mixtum secundum regulam Beati Isidori dictum Mozarabes, ed. Alexander Lesley, Rome: Monaldini, 1755
+
+language:   la
+printed:    1755
+attests:    mozarabicum-lesley-1755 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+This witness identifies the 1755 printing; the NYPL copy named here is partial. A complete Florence copy is registered under the same canonical edition. Complete acquisition does not mean complete transcription.
+
+rights basis:
+A 1755 printing; the Internet Archive item is marked NOT_IN_COPYRIGHT, New York Public Library copy [verified].

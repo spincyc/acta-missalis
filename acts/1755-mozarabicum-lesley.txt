@@ -1,0 +1,29 @@
+The Mozarabic missal is printed at Rome in Lesley's edition
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1755-missale-mixtum-lesley
+date:       1755 (year)
+kind:       printing
+line:       mozarabicum
+citation:   See the witness record 1755-missale-mixtum-lesley for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+Lesley's Preface III–IV §§ 15–19 (directly image-read in mozarabic.json, PDF 26–27) explicitly states that he edited his 1755 text from two parchment copies of Cisneros's 1500 Toledo print and reprints its 9 January 1500 colophon.
+
+why this is a distinct edition:
+Alexander Lesley's Rome edition of 1755, identified by its original title and the complete 761-page Florence/Google PDF (Internet Archive bub_gb_hAJaQabODUYC; canonical artifact ending ia-pdf-225d6721, 13,372,022 bytes). The NYPL 408-image copy is partial. The 1862 station reprints this edition and says so.
+
+effect:
+No departure in this act history. A separate native book binding certifies only the complete Benedictio panis, nine units and 137 whitespace-delimited tokens; it does not certify the whole Ordinary or missal. This act history applies no inherited text.
+
+effect established: not established

@@ -1,0 +1,28 @@
+Johann Sensenschmidt prints the editio princeps of the Benedictine missal at Bamberg
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1481-missale-benedictinum-bambergae
+date:       1481-07-31 (day)
+kind:       printing
+line:       monasticum
+citation:   USUARIUM 469 (https://usuarium.elte.hu/book/469/view) and GW M24117.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Benedictine monastic missal (Bamberg: Johann Sensenschmidt, 31 July 1481; GW M24117; USUARIUM 469). Left as a root because no surviving promulgation act is claimed.
+
+why this is a distinct edition:
+Bamberg printing by Johann Sensenschmidt dated 31 July 1481 (GW M24117, Hain 11267, Weale-Bohatta 1680, USUARIUM 469), distinct in city, press, century, and congregation from the 1498 Speyer Bursfelde and 1506/1580 Venice Cassinese printings.
+
+effect:
+No departure in this slice.
+
+effect established: not established

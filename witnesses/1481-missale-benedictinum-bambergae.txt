@@ -1,0 +1,13 @@
+Missale Benedictinum, Bamberg: Johann Sensenschmidt, 31 July 1481 (GW M24117; USUARIUM 469)
+
+language:   la
+printed:    1481
+attests:    monasticum-bamberg-1481 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Earliest printed Benedictine missal (GW M24117, Hain 11267, Goff M-631, Weale-Bohatta 1680, USUARIUM 469), printed 31 July 1481 for Bursfelde-linked Benedictine houses.
+
+rights basis:
+A fifteenth-century printing.

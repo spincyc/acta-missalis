@@ -1,0 +1,20 @@
+Hajdúdorog issues revised and expanded Hungarian Liturgikon checked against Greek
+
+station:    promulgated
+instrument: Printing permission 1235/1920 (22 August 1920; enforced 1921 via circulars 1021 & 1195)
+authority:  Bishop István Miklósy of Hajdúdorog
+date:       1920-08-22 (day)
+kind:       eparchial-permission
+line:       byzantine-hungarian-hajdudorog
+citation:   Nyíregyháza 1920 Liturgikon (permission 1235/1920 of 22 Aug 1920; Szent Atanáz OPAC bibNY56K501).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Integrates the 1916 calendar and 1918–1919 text changes into the expanded Nyíregyháza Liturgikon.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

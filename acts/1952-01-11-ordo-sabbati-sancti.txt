@@ -1,0 +1,21 @@
+SRC extends the experimental Easter Vigil for three years with revised rubrics
+
+station:    promulgated
+instrument: SRC Decree, Ordinationes, and revised Ordo Sabbati Sancti rubrics (11 January 1952)
+authority:  Pius XII, through the Sacred Congregation of Rites
+date:       1952-01-11 (day)
+kind:       reform
+line:       typica
+citation:   Sacred Congregation of Rites, Decree of 11 January 1952, Ordinationes, and revised Easter Vigil rubrics, in Acta Apostolicae Sedis 44 (1952), pp. 48-63 (inspected in roman.json roman-stages-source-aas-1952).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+locus:      AAS 44 (1952), pp. 48-63 (inspected in roman.json).
+
+why this edge:
+Explicitly extends the 9 February 1951 experimental Easter Vigil for three years and introduces six documented rubric variations (omitting Compline, silent Pater noster, Lauds within Vigil Mass, earlier start option, simple form, unveiling of images at Gloria).
+
+effect:
+Extends and revises the restored Easter Vigil experiment prior to the general 1955 Holy Week reform.
+
+effect established: yes

@@ -1,0 +1,19 @@
+Pius XII erects the Apostolic Administration of Southern Albania encompassing Byzantine-rite faithful
+
+station:    promulgated
+instrument: Apostolic Constitution Inter regiones
+authority:  Pope Pius XII
+date:       1939-11-11 (day)
+kind:       apostolic-constitution
+line:       byzantine-albanian
+citation:   Pope Pius XII, Inter regiones, 11 November 1939, AAS 32 (1940), pp. 139–140 (verified in eastern inventory albania-inter-regiones-1939).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Honest single-station canonical root: no authenticated printed Albanian Catholic Byzantine altar Liturgikon has been located (OPAC SBN BVE0501507 [1979?] remains an uninspected provisional lead and Orthodox Fan Noli / Italo-Albanian Lungro books are not substituted).
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

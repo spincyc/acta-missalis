@@ -1,0 +1,13 @@
+Missale Ordinis Fratrum B.M.V. de Monte Carmelo, Rome, 1935 (Prior General Hilarius M. Doswald)
+
+language:   la
+printed:    1935
+attests:    carmelitarum-doswald-1935 (catalogue-and-scholarly-witness)
+read from:  not-read
+rights:     unresolved
+
+why it attests that act:
+Catalogued at OpenLibrary OL20996845M and described by Archdale King (1955) as the final preconciliar Carmelite missal issued under Prior General Hilarius M. Doswald.
+
+rights basis:
+1935 Roman ecclesiastical printing; metadata only.

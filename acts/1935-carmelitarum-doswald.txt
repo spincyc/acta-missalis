@@ -1,0 +1,26 @@
+Prior General Doswald issues the final preconciliar Carmelite missal of 1935
+
+station:    promulgated
+instrument: Promulgation of the 1935 Rome Missale Ordinis Fratrum B.M.V. de Monte Carmelo conforming the Carmelite calendar and rubrics to Divino afflatu
+authority:  Hilarius M. Doswald, O.Carm., Prior General, with apostolic approval
+date:       1935 (year)
+kind:       revision
+line:       carmelitarum
+citation:   OpenLibrary OL20996845M (western:mendicant-oc-1935) and Archdale A. King, Liturgies of the Religious Orders (1955; https://archive.org/details/liturgiesofrelig00king).
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1866 Rome Savini edition as the last complete traditional Missale Carmelitarum.
+
+on the missing instrument:
+Official order promulgation decree/preface for carmelitarum-doswald-1935 is attested in secondary liturgical scholarship (King 1955) and catalogued editions, but the decree text itself has not been directly inspected here (narrowed per Cold Review NCR-20).
+
+what was searched, and where not-found stops:
+Searched Internet Archive, Google Books, Vatican/AAS indices, and tracked repository inventories on 2026-12-08; primary order decree text not directly inspected.
+
+effect:
+No unit departure installed in this slice. Aligns the Carmelite calendar and rubrics with Pius X's 1911 Divino afflatu reform.
+
+effect established: not established

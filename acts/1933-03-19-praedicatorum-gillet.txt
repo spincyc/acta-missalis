@@ -1,0 +1,20 @@
+Master General Gillet issues the 1933 revised Dominican missal
+
+station:    promulgated
+instrument: Promulgation letter of 19 March 1933 issuing the revised Missale S. Ordinis Praedicatorum (Rome, 1933)
+authority:  Martin Stanislaus Gillet, Master General of the Order of Preachers
+date:       1933-03-19 (day)
+kind:       revision
+line:       praedicatorum
+citation:   Missale S. Ordinis Praedicatorum (Rome, 1933), title and Gillet's letter of 19 March 1933 inspected in repository review (https://media.churchmusicassociation.org/dominican/M33.pdf).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Stands on the Dominican line after the 1604 Xavierre station; intervening seventeenth- to early-twentieth-century editions are not yet carried as act stations.
+
+effect:
+No unit departure installed in this slice. Title and letter specify corrected rubrics and sanctoral; full delta uncollated.
+
+effect established: not established

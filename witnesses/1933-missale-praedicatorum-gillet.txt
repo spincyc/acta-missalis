@@ -1,0 +1,13 @@
+Missale iuxta ritum Sacri Ordinis Praedicatorum, Rome, 1933 (Master General Martin Stanislaus Gillet)
+
+language:   la
+printed:    1933
+attests:    praedicatorum-gillet-1933 (title-and-promulgation-letter)
+read from:  page-image
+rights:     unresolved
+
+why it attests that act:
+Original title and Master General Martin Gillet's letter dated 19 March 1933 inspected in repository review.
+
+rights basis:
+1933 Roman ecclesiastical printing; metadata and letter date cited only, no text reproduced.

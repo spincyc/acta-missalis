@@ -1,0 +1,13 @@
+Mandement of Cardinal Archbishop Joseph-Hippolyte Guibert (1 November 1873) enforcing immediate adoption of the Roman Missal in Paris
+
+language:   fr
+printed:    1873
+attests:    parisiense-guibert-1873 (decree-printed-in-book)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Documented in Annuaire EPHE / ASR historical account of Paris's definitive 1873 enforcement.
+
+rights basis:
+1873 ecclesiastical mandement, public domain.

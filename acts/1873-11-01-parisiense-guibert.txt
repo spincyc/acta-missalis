@@ -1,0 +1,26 @@
+Cardinal Guibert definitively enforces adoption of the Roman Missal across Paris
+
+station:    promulgated
+instrument: Definitive archiepiscopal mandement of 1 November 1873 enforcing immediate adoption of the Roman Missal
+authority:  Cardinal Archbishop Joseph-Hippolyte Guibert of Paris
+date:       1873-11-01 (day)
+kind:       promulgation
+line:       parisiense
+citation:   Annuaire EPHE / ASR Parisian liturgy study (https://journals.openedition.org/asr/pdf/5711).
+instrument: not-found
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Completes and enforces the return to the Roman Missal initiated in principle by Sibour's May 1856 mandement.
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for parisiense-guibert-1873 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+Definitively terminated Neo-Gallican celebration in Paris and brought the French capital into conformity with the Roman Missal (with Parisian proper supplement).
+
+effect established: not established

@@ -1,0 +1,29 @@
+Jacques Goar publishes Euchologion sive Rituale Graecorum in Paris
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1647-goar-paris
+date:       1647 (year)
+kind:       printing
+line:       byzantine-roman-greek
+citation:   Jacques Goar, Euchologion sive Rituale Graecorum (Paris: Simeon Piget, 1647), BSB 2 Liturg. 119 / MDZ bsb10496331.
+instrument: none-claimed
+read from:  page-image
+edge:       attributed
+
+why this edge:
+Scholarly Byzantine edition building upon the printed Greek corpus inaugurated by Doucas 1526 while adding Latin translation and manuscript collations.
+
+why this is a distinct edition:
+BSB/MDZ bsb10496331 (Paris: Simeon Piget, 1647): distinct bilingual Greek-Latin scholarly folio edition.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

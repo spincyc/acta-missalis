@@ -1,0 +1,13 @@
+Jacques Goar, Euchologion sive Rituale Graecorum (Paris: Simeon Piget, 1647)
+
+language:   Greek (grc)
+printed:    1647
+attests:    greek-goar-1647 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `greek-goar-1647`.
+
+rights basis:
+Published 1647; pre-1929 United States public domain.

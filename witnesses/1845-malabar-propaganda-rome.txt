@@ -1,0 +1,13 @@
+1844-1845 Propaganda exemplar underlying Indian local editions
+
+language:   East Syriac (syr)
+printed:    Rome: Propaganda Fide, 1845 (1775/1845 exemplar)
+attests:    malabar-propaganda-1845 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+1844-1845 Roman Propaganda reissue explicitly named as exemplar in the 1904/1906 Puttenpalli front matter.
+
+rights basis:
+Published 1845; pre-1929 United States public domain.

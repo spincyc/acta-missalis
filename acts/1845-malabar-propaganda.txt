@@ -1,0 +1,29 @@
+1844-1845 Propaganda exemplar underlying Indian local editions
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1845-malabar-propaganda-rome
+date:       1845 (year)
+kind:       printed-edition
+line:       east-syriac-malabar
+citation:   Named as the 1775/1845 Propaganda exemplar in Bishop Aloysius Pareparambil's 10 June 1904 permission (Puttenpalli 1906 PDF 508, ULB Bonn 3724391).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+1904 permission explicitly groups the 1775 and 1845 Propaganda exemplars together; exact 1844/1845 relationship remains an acquisition gap.
+
+why this is a distinct edition:
+1844-1845 Roman Propaganda reissue explicitly named as exemplar in the 1904/1906 Puttenpalli front matter.
+
+effect:
+Serves as the cited Roman exemplar for subsequent late-19th and early-20th-century Kerala printings.
+
+effect established: not established

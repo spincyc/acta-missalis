@@ -1,0 +1,28 @@
+Archbishop Charles II de Bourbon issues the editio princeps of the Lyon Missal
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1487-missale-lugdunense
+date:       1487-04-16 (day)
+kind:       promulgation
+line:       lugdunense
+citation:   CERL ISTC im00670000 (https://data.cerl.org/istc/im00670000), GW M24503; Robert Amiet, Les manuscrits liturgiques du diocèse de Lyon (1998; https://www.persee.fr/doc/dirht_0073-8212_1998_edc_43_2).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Missale Lugdunense (ISTC im00670000 / GW M24503), completed 16 April 1487 at Lyon by Johannes Neumeister under Archbishop Charles II de Bourbon; pre-print medieval Lyon manuscripts are outside the printed act line.
+
+why this is a distinct edition:
+Editio princeps of the Missale Lugdunense (Lyon: Johannes Neumeister, 16 April 1487, ed. Pierre Jacquet under Abp. Charles II de Bourbon; ISTC im00670000 / GW M24503; converted to printed station per Cold Review NCR-25).
+
+effect:
+No departure read in this slice; establishes the printed root of the Lyon line.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Lugdunense, Lyon: Johannes Neumeister, 16 April 1487 (ISTC im00670000 / GW M24503)
+
+language:   la
+printed:    1487
+attests:    lugdunense-1487 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+CERL ISTC im00670000 and Amiet 1998 verify imprint, date (16 April 1487), commissioner (Abp. Charles II de Bourbon), and editor (Pierre Jacquet).
+
+rights basis:
+1487 incunable, public domain.

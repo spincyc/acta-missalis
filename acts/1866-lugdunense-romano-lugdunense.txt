@@ -1,0 +1,20 @@
+The Missale Romano-Lugdunense is published in execution of the 1864 Roman settlement
+
+station:    promulgated
+instrument: Promulgation of the Missale Romano-Lugdunense (1866)
+authority:  Cardinal Archbishop Louis-Jacques-Maurice de Bonald of Lyon (in execution of Pius IX's brief Non mediocri)
+date:       1866 (year)
+kind:       promulgation
+line:       lugdunense
+citation:   Missale Romano-Lugdunense (Lyon, 1866), Numelyo Bibliothèque municipale de Lyon 802-page scan (https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001100082762); staged as regional-variants:lyon1866.
+instrument: cited-externally
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+The 1866 Missale Romano-Lugdunense front matter explicitly invokes the 1864 papal settlement as its mandate for combining the Roman Missal with ancient Lyonese ceremonies in the Order of Mass, final Triduum, and Pentecost Vigil.
+
+effect:
+Established the hybrid Roman-Lyonese missal text in print; front matter inspected in regional-variants.json, body units not yet transcribed into this slice.
+
+effect established: not established

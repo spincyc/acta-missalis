@@ -1,0 +1,13 @@
+Missale Romano-Lugdunense, Cardinal de Bonald, Lyon, 1866 (Numelyo BML 802 pp.)
+
+language:   la
+printed:    1866
+attests:    lugdunense-romano-lugdunense-1866 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Digitized 802-page 1866 Lyon print at Bibliothèque municipale de Lyon (Numelyo), front matter inspected in regional-variants.json.
+
+rights basis:
+1866 printing, public domain.

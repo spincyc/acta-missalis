@@ -1,0 +1,20 @@
+Pius IX elevates Făgăraș and Alba Iulia (Blaj) to a Metropolitan Province
+
+station:    promulgated
+instrument: Papal Bull Ecclesiam Christi
+authority:  Pope Pius IX
+date:       1853-11-26 (day)
+kind:       papal-bull
+line:       byzantine-romanian-blaj
+citation:   Pope Pius IX, Ecclesiam Christi, 26 November 1853.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Elevates the Blaj see immediately prior to the Latin-script linguistic revisions of 1870–1931.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

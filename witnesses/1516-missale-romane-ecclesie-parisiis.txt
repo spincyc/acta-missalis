@@ -1,0 +1,17 @@
+Missale ad sacrosancte Romane ecclesie usum, Paris: Jean Kerbriand and Jean Adam, 1516
+
+language:   la
+printed:    1516
+attests:    romanae-ecclesiae-parisiis-1516 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, and this is the row that makes the `romana-curia`
+line legible as a line rather than a heap: the book's own catalogued title says
+what use it is, `ad sacrosancte Romane ecclesie usum` -- to the use of the holy
+Roman church. That declaration, and not a date, is what the edges on this line
+rest on.
+
+rights basis:
+A 1516 printing; CC public-domain mark, contributed by the Biblioteca de la Universidad de Sevilla [verified].

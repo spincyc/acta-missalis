@@ -1,0 +1,21 @@
+Optional celebration rules for post-1960 saints are issued for the 1962 Missal
+
+station:    promulgated
+instrument: Decree Cum sanctissima (22 February 2020)
+authority:  Congregation for the Doctrine of the Faith, approved by Francis
+date:       2020-02-22 (day)
+kind:       liturgical-decree
+line:       usus-antiquior
+citation:   Congregation for the Doctrine of the Faith, Decree Cum sanctissima, 22 February 2020 (effective 19 March 2020), vatican.va Latin HTML (inspected in roman.json roman-stages-source-2020-saints).
+instrument: cited-externally
+read from:  ocr-only
+edge:       act-states-it
+locus:      https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200222_decreto-cum-sanctissima_la.html (inspected in roman.json).
+
+why this edge:
+Parallel 22 February 2020 CDF decree regulating optional celebrations of saints canonized after 26 July 1960 within the 1962 Missal regime.
+
+effect:
+Extends optional celebration rules for post-1960 saints to eligible third-class days under bounded text-selection norms.
+
+effect established: yes

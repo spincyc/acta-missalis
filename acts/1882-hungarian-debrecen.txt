@@ -1,0 +1,28 @@
+First printed Hungarian Chrysostom Liturgy published at Debrecen (1882; Basil/Presanctified 1890)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1882-debrecen-hungarian
+date:       1882 (year)
+kind:       printing
+line:       byzantine-hungarian-hajdudorog
+citation:   Debrecen 1882 Chrysostom & 1890 Basil/Presanctified volumes (Ivancsó, Athanasiana 27 [2008]).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Hungarian Byzantine liturgical station; earlier Slavonic copies held in Hungarian parishes (Lviv 1646, Lviv 1780, Przemyśl 1840) do not establish a Hungarian recension.
+
+why this is a distinct edition:
+Debrecen 1882 Hungarian Chrysostom (eastern-expansion-2026-11:hungarian-debrecen-1882-1890): distinct earliest printed Hungarian Byzantine liturgy.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

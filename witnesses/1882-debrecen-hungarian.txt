@@ -1,0 +1,13 @@
+First printed Hungarian Chrysostom Liturgy (Debrecen, 1882)
+
+language:   Hungarian (hu)
+printed:    1882
+attests:    hungarian-debrecen-1882 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `hungarian-debrecen-1882`.
+
+rights basis:
+Published 1882; pre-1929 United States public domain.

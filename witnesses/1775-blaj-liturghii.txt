@@ -1,0 +1,13 @@
+Dumnezeeştile Liturghii (Blaj, 1775; BRV 391)
+
+language:   Romanian (ro)
+printed:    1775
+attests:    romanian-blaj-1775 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `romanian-blaj-1775`.
+
+rights basis:
+Published 1775; pre-1929 United States public domain.

@@ -1,0 +1,29 @@
+Second Blaj Romanian Cyrillic Dumnezeeştile Liturghii printing
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1775-blaj-liturghii
+date:       1775 (year)
+kind:       printing
+line:       byzantine-romanian-blaj
+citation:   Dumnezeeştile Liturghii (Blaj, 1775), BCU Cluj BRV 391.
+instrument: none-claimed
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+The 1775 title expressly states it is printed a second time following the Blaj 1756 edition.
+
+why this is a distinct edition:
+BCU Cluj BRV 391 (Blaj, 1775): distinct second Cyrillic Blaj printing.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,19 @@
+Archbishop Mikołaj Torosowicz publicly professes Catholic union in Lviv
+
+station:    promulgated
+instrument: Public profession of Catholic faith in Lviv (24 October 1630)
+authority:  Archbishop Mikołaj Torosowicz of Lviv
+date:       1630-10-24 (day)
+kind:       episcopal-profession
+line:       armenian-lviv
+citation:   Historical scholarship on the Lviv Armenian Union (24 October 1630 profession in Lviv); primary diocesan act uninspected.
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Foundational act of the Armenian Catholic regional union of Lviv (Poland-Lithuania); kept on a parallel line separate from Rome 1642 and the Cilician Patriarchate of 1742.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

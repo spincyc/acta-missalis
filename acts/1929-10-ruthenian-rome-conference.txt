@@ -1,0 +1,20 @@
+Rome 1929 Ruthenian Bishops' Conference settles the order and rules of the Divine Liturgy
+
+station:    promulgated
+instrument: Rome October 1929 Ruthenian Bishops' Conference liturgical settlement (cited in 1930 Lviv Mikron Leitourgikon)
+authority:  Eleven Ruthenian-tradition bishops assembled in Rome (including Metropolitan Andrey Sheptytsky)
+date:       1929-10 (month)
+kind:       episcopal-conference
+line:       byzantine-ruthenian-ukrainian
+citation:   Prefatory blessing of eleven bishops in Lviv 1930 Mikron Leitourgikon (eastern:byzantine-slavic-rome1929-bishops-conference).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Directly precedes the 1930 Lviv Mikron Leitourgikon and the 1940–1942 Roman Recensio Ruthena.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

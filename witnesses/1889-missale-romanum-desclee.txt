@@ -1,0 +1,13 @@
+Missale Romanum ... Clementis VIII, Urbani VIII et Leonis XIII auctoritate recognitum, Tournai: Desclee, 1889
+
+language:   la
+printed:    1889
+attests:    editio-typica-1884 (title-page-statement)
+read from:  ocr-only
+rights:     public-domain
+
+why it attests that act:
+Tracked repository edition edition.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum; title page and 19 April 1889 Tournai approbation attest 'Leonis XIII. auctoritate recognitum', while its front matter prints the 1714, 1860/1861, and 1862 SRC decrees.
+
+rights basis:
+1889 pre-1931 printing; OCR text artifact tracked in repository.

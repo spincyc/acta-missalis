@@ -1,0 +1,26 @@
+Leo XIII issues the 1884 typical edition of the Roman Missal
+
+station:    promulgated
+instrument: Missale Romanum editio typica of 1884 (standalone approbation decree unlocated)
+authority:  Leo XIII, through the Sacred Congregation of Rites
+date:       1884 (year)
+kind:       promulgation
+line:       typica
+citation:   Attested in 1889 Tournai Desclee Missal ('Leonis XIII. auctoritate recognitum') and 1894 Ratisbon Pustet Missal ('cum editione typica ab eadem S. Congregatione publicata').
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows Leo XIII's 1882 calendar/rubric brief and 1883 Missal-chant decree; title pages of conforming editions (1889 Desclee, 1894 Pustet) declare 'Leonis XIII auctoritate recognitum'.
+
+on the missing instrument:
+No standalone dated 1884 papal bull or numbered 1884 SRC approbation decree has been located; the edition's typical standing and Leonine authority are attested by conforming printings (1889 Desclee, 1894 Pustet) and guidance/time-machine.md §4's nine-node typical skeleton. Date kept year-only ('1884') with no fabricated day.
+
+what was searched, and where not-found stops:
+Searched on 2026-12-08: tracked 1889 Tournai Desclee Missal OCR (116,637 lines, prints no 1884 bull), tracked ASS 15 (1882-1883), tracked ASS 17 (1884-1885), tracked ASS 22 (1889-1890), missal-acquisition-audit-v1.toml, and live web queries across Decreta authentica Vol. III, vatican.va, and archive.org. NOT searched directly in page images: ASS 16 (1883-1884, absent from local cache) and an original 1884 Ratisbon Pustet folio.
+
+effect:
+No unit departure encoded in this slice; fills the 1884 node of the typical-edition skeleton.
+
+effect established: not established

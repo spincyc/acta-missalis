@@ -1,0 +1,30 @@
+Maxima redemptionis restores the order of Holy Week
+
+station:    promulgated
+instrument: Decree Maxima redemptionis nostrae mysteria
+authority:  Pius XII, through the Sacred Congregation of Rites
+date:       1955-11-16 (day)
+kind:       reform
+line:       typica
+citation:   Sacred Congregation of Rites, Maxima redemptionis nostrae mysteria, 16 November 1955, in Acta Apostolicae Sedis 47 (1955), with the accompanying Instruction.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       line-order
+locus:      aas-47-1955 OCR lines 51723-51945 (decree) and 51946-52847 (instruction)
+
+why this edge:
+Builds on the 1951–1952 experimental Easter Vigil restoration (which itself descends from editio-typica-1920) to extend Holy Week reform across Palm Sunday, Holy Thursday, Good Friday, and the Easter Vigil.
+
+why this row was amended:
+Re-linked on 2026-12-08 through the 1951–1952 experimental Easter Vigil restoration (dominicae-resurrectionis-1951 -> ordo-sabbati-sancti-1952) that immediately preceded the general 1955 Holy Week reform. Per Cold Review NCR-07, parent_kind stays 'line-order' until the verbatim preamble recital of 1951–1952 in AAS 47:838-839 is quoted directly.
+
+effect:
+The largest set of departures in this slice: see the departures keyed to this act.
+
+on that effect:
+The individual departures below are separately marked. That the decree restored
+the Holy Week order is not in question; which units it touched, in what way, is
+read here from witnesses on either side of it and not from the decree's own text,
+except where a departure quotes the decree.
+
+effect established: yes

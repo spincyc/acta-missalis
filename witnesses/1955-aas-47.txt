@@ -1,0 +1,14 @@
+Acta Apostolicae Sedis, vol. 47 (1955)
+
+language:   la
+printed:    1955
+attests:    maxima-redemptionis-1955 (official-gazette)
+read from:  ocr-only
+rights:     public-domain
+artifact:   AAS-47-1955_djvu.txt, 65401 lines, 2200324 bytes
+
+why it attests that act:
+The official gazette in which the decree was promulgated, and the strongest witness in this file: an act published in the Acta is that act's own publication and not a later printing of it.
+
+rights basis:
+Recorded in the corpus this came from as a public-domain Internet Archive item. Rights in the Acta are not further examined here.

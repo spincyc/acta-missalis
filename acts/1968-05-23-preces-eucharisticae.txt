@@ -1,0 +1,21 @@
+Three new Eucharistic Prayers (II, III, IV) and eight Prefaces are introduced
+
+station:    promulgated
+instrument: Decree Prece eucharistica and Preces eucharisticae et praefationes (23 May 1968)
+authority:  Consilium for the Implementation of the Constitution on the Sacred Liturgy
+date:       1968-05-23 (day)
+kind:       promulgation
+line:       typica
+citation:   Consilium, Prece eucharistica and Preces eucharisticae et praefationes, 23 May 1968, in Notitiae 4, no. 40 (1968), pp. 156-168 (inspected in roman.json roman-stages-source-1968-preces).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+locus:      Notitiae 4, no. 40 (1968), pp. 156-168 (inspected in roman.json).
+
+why this edge:
+Adds Eucharistic Prayers II-IV and eight new Prefaces alongside the Roman Canon within the 1965/1967 transitional Order of Mass.
+
+effect:
+Introduces Eucharistic Prayers II, III, and IV and eight new Prefaces alongside the Roman Canon.
+
+effect established: yes

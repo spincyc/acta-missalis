@@ -1,0 +1,20 @@
+Pius XI erects the Eparchy of Piana dei Greci (Piana degli Albanesi) in Sicily
+
+station:    promulgated
+instrument: Apostolic Constitution Apostolica Sedes
+authority:  Pope Pius XI
+date:       1937-10-26 (day)
+kind:       apostolic-constitution
+line:       byzantine-italo-albanian
+citation:   Pope Pius XI, Apostolica Sedes, 26 October 1937, AAS 30 (1938), pp. 213–216.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Completes the three-circumscription structure of the Italo-Albanian Catholic Church.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

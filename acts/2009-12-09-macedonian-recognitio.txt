@@ -1,0 +1,20 @@
+Holy See grants recognitio/approval to Macedonian translations of Chrysostom and Basil Liturgies
+
+station:    promulgated
+instrument: Recognitio / Approval of Macedonian Chrysostom and Basil Liturgies (9 December 2009)
+authority:  Congregation for the Eastern Churches
+date:       2009-12-09 (day)
+kind:       dicastery-recognitio
+line:       byzantine-macedonian
+citation:   SICO Anno 2009 (LXIV), p. 291 & Oriental Congregation register, 9 December 2009; eastern:macedonian-translation-2009-12-09.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+First documented Roman approval of Macedonian vernacular Eucharistic texts for the 2001 Exarchate.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

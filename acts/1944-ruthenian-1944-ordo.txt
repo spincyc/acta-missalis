@@ -1,0 +1,20 @@
+Holy See issues authoritative 1944 Ordo celebrationis rubrical companion to the Recensio Ruthena
+
+station:    promulgated
+instrument: Ordo celebrationis iuxta recensionem Ruthenorum (Rome, 1944)
+authority:  Sacred Congregation for the Eastern Church
+date:       1944 (year)
+kind:       rubrical-code
+line:       byzantine-ruthenian-ukrainian
+citation:   Ordo celebrationis vesperarum, matutini et divinae liturgiae iuxta recensionem Ruthenorum (Rome, 1944, 133 pp.), Bollandists 123110.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Circular I of 1941 announced the Ordo in preparation as the authoritative rubrical companion to the 1942 Liturgikon.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

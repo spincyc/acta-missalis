@@ -1,0 +1,13 @@
+Ordo celebrationis iuxta recensionem Ruthenorum (Rome, 1944)
+
+language:   Latin / Church Slavonic (la, cu)
+printed:    1944
+attests:    ruthenian-1944-ordo (unstated)
+read from:  not-read
+rights:     holy-see-post-1929
+
+why it attests that act:
+Official published altar book attesting promulgated station `ruthenian-1944-ordo`.
+
+rights basis:
+1944 Rome Ordo Celebrationis published by the Congregation for the Oriental Church; post-1929 Holy See publication rights retained.

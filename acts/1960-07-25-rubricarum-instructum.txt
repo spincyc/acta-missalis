@@ -1,0 +1,40 @@
+Rubricarum instructum approves the new body of rubrics
+
+station:    promulgated
+instrument: Apostolic letter motu proprio Rubricarum instructum
+authority:  John XXIII
+date:       1960-07-25 (day)
+kind:       rubrical-code
+line:       typica
+citation:   John XXIII, Rubricarum instructum, 25 July 1960, printed in the front matter of the 1962 witness.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      benziger-iuxta-typicam-1962 1116-1231
+
+dateline as printed:
+Datum Romae, apud S. Petrum, die 25 mensis Iulii, anno 1960, Pontificatus Nostri secundo.
+
+why this edge:
+The motu proprio names its predecessor and disposes of it: it declares that the
+general Decree of the Sacred Congregation of Rites of 23 March 1955 De rubricis
+ad simpliciorem formam redigendis ceases to be in force, having been taken up
+into this new redaction of the rubrics. An act that says what it supersedes has
+drawn its own edge.
+
+quoted for the edge:
+Pariter vigere cessat Decretum
+generale S. R. C. diei 23 Martii anni 1955 l)e rubricU atl $impliciorem formam re-
+difxeutlis, in hac nova rubricarum redactione assumptum.
+
+effect:
+No departure in this slice; it approves the code, which the next act promulgates.
+
+on that effect:
+This act and the one after it are two halves of one thing and are kept apart
+because they are two instruments with two dates and two authorities. The motu
+proprio approves the code and orders the Congregation to promulgate it; the
+Congregation's decree of the following day promulgates it. Collapsing them would
+lose a day, an authority and a document.
+
+effect established: yes

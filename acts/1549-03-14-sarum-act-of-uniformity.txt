@@ -1,0 +1,20 @@
+Parliament civilly suppresses public Sarum celebration in favour of the 1549 Book of Common Prayer
+
+station:    promulgated
+instrument: First Act of Uniformity (2 & 3 Edw. 6 c. 1), passed 21 January 1549, Royal Assent 14 March 1549, effective Whitsunday 9 June 1549
+authority:  Crown in Parliament of England (Edward VI)
+date:       1549-03-14 (day)
+kind:       promulgation
+line:       sarum
+citation:   Statute 2 & 3 Edw. 6 c. 1 (First Act of Uniformity, Royal Assent 14 March 1549, effective 9 June 1549), cited and recited in 1 Eliz. 1 c. 2 (https://www.legislation.gov.uk/aep/Eliz1/1/2). Note: same civil statute applied across Sarum, York, and Hereford.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Civil statutory interruption applied to the pre-Reformation Sarum tradition across England and Wales.
+
+effect:
+Civilly prohibited public celebration of the Sarum Latin Mass from 9 June 1549 until Marian repeal; not an ecclesiastical reform of the Catholic missal.
+
+effect established: not established

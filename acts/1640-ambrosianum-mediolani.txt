@@ -1,0 +1,35 @@
+The Ambrosian missal is printed at Milan by the archiepiscopal printers
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1640-missale-ambrosianum-sirtori
+date:       1640 (year)
+kind:       printing
+line:       ambrosianum
+citation:   See the witness record 1640-missale-ambrosianum-sirtori for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the same use, and this is their order. The edge asserts that
+and nothing else: it does not claim the later printing was set from the earlier,
+and no colophon read here says so.
+
+what each book declares its use to be:
+Read from the two books' catalogued titles at the metadata records fetched here
+[verified]. Each names its use; neither names the other.
+
+why this is a distinct edition:
+The 1640 Milan printing, 772 images, a century and a half after the other. Distinct edition; its `impress. archiep.` imprint is a licence to print and not an act.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

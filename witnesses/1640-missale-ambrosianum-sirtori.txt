@@ -1,0 +1,16 @@
+Missale Ambrosianum, Milan: Io. Ambrosius Sirturus and the heirs of Ponzio and Piccaglia, archiepiscopal printers, 1640
+
+language:   la
+printed:    1640
+attests:    ambrosianum-mediolani-1640 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing. Its imprint says `impress. archiep.` -- printers
+to the archbishop -- which is a licence to print and NOT an act revising the
+rite, exactly as the 1862 Pustet's `cum approbatione` was. That is why this
+station is `printed` and not `promulgated`.
+
+rights basis:
+A 1640 printing; CC public-domain mark, National Central Library of Rome [verified].

@@ -1,0 +1,20 @@
+Pope Pius XII approves the restored East Syriac Syro-Malabar Qurbana
+
+station:    promulgated
+instrument: Secretariat of State letter of 26 June 1957 communicating Pope Pius XII's approval of the restored Qurbana
+authority:  Pope Pius XII (communicated via Secretariat of State / Congregation for the Oriental Church)
+date:       1957-06-26 (day)
+kind:       papal-approval
+line:       east-syriac-malabar
+citation:   Paul Pallath, Restoration and Reform of Syro-Malabar Missal (2019), Doc. 26, p. 193 (archive.org RestorationOfSyro-MalabarMissal; page image inspected in malabar.json).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Marks the decisive Roman restoration superseding the pre-1957 Latinized Malabar editions.
+
+effect:
+Approves the restored Syro-Malabar Qurbana eliminating post-Diamper Latinizations and authorizes the 1959 Ordo celebrationis, 1960 Taksa, and 1960 Supplementum Mysteriorum.
+
+effect established: not established

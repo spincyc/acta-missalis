@@ -1,0 +1,28 @@
+The Ambrosian missal is printed at Milan by Pachel
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1499-missale-ambrosianum-pachel
+date:       1499 (year)
+kind:       printing
+line:       ambrosianum
+citation:   See the witness record 1499-missale-ambrosianum-pachel for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The earliest Ambrosian printing carried here. The editio princeps of 1475 is at the Vatican Library and was not reached in this run, so no edge runs behind this station.
+
+why this is a distinct edition:
+Leonhard Pachel's Milan printing, dated in the record to the day, 27 August 1499. Distinct from every other Ambrosian item in this file.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

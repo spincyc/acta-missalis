@@ -1,0 +1,24 @@
+Abhinc duos annos orders the calendar's revision
+
+station:    promulgated
+instrument: Motu proprio Abhinc duos annos
+authority:  Pius X
+date:       1913-10-23 (day)
+kind:       reform
+line:       typica
+citation:   Pius X, Abhinc duos annos, 23 October 1913, cited by name in the 1920 decree of approbation.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      missale-romanum-later-composite-pre-1955-body OCR lines 19-20 (citation only)
+
+why this edge:
+Named beside Divino afflatu in the same clause of the 1920 decree of approbation, and dated after it.
+
+effect:
+No departure in this slice.
+
+on that effect:
+Second of the two stations that write no row; see divino-afflatu-1911.
+
+effect established: yes

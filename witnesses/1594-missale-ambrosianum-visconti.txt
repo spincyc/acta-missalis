@@ -1,0 +1,13 @@
+Missale Ambrosianum Gasparis S. Mediolanensis ecclesiae archiepiscopi iussu recognitum et editum, Milan: Pacifico da Ponte / Vincenzo Sabbio, 1594
+
+language:   la
+printed:    1594
+attests:    ambrosianum-visconti-1594 (title-page-declaration)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Title page declares Archbishop Gaspare Visconti's mandate ('iussu recognitum et editum'), corroborated by Federico Borromeo's 1609 letter.
+
+rights basis:
+A 1594 printing; no digital scan acquired in this pass.

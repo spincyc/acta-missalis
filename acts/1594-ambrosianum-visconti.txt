@@ -1,0 +1,20 @@
+Archbishop Gaspare Visconti promulgates the post-Tridentine Ambrosian Missal
+
+station:    promulgated
+instrument: Archiepiscopal recognition and promulgation of the Missale Ambrosianum (1594)
+authority:  Gaspare Visconti, Archbishop of Milan
+date:       1594 (year)
+kind:       promulgation
+line:       ambrosianum
+citation:   Title declaration 'Missale Ambrosianum Gasparis S. Mediolanensis ecclesiae archiepiscopi iussu recognitum et editum' (Milan: apud Pacificum Pontium, impressum per Vincentium Sabbium, 1594; USUARIUM 6041, https://usuarium.elte.hu/book/6041/view; BL Legg 137 in Lang 2017 p. 169 n. 13), corroborated by Federico Borromeo's 1609 prefatory letter (Prague NK 33 B 22, IMG 11).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Federico Borromeo's 1609 prefatory letter states that Archbishop Gaspar (Visconti) emended, printed, and promulgated the Missal whose revision Charles Borromeo had planned (whereas Charles Borromeo's 1582 and 1588 editions were Breviaries); the 1981 Institutio n. 7 compares Visconti's 1594 Missal with the earlier printed tradition from 1475 onward.
+
+effect:
+No unit departure encoded in this slice; Lang 2017 documents removal of the February 4 Veronica Mass relative to 1475.
+
+effect established: not established

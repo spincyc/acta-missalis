@@ -1,0 +1,20 @@
+Archbishop Baltasar Limpo issues the revised 1558 Lyon Missale Bracarense
+
+station:    promulgated
+instrument: Archiepiscopal prefatory letter ordering the corrected Missale Bracarense (1558)
+authority:  Baltasar Limpo, Archbishop of Braga and Primate of the Spains
+date:       1558 (year)
+kind:       promulgation
+line:       bracarense
+citation:   Prefatory letter of Archbishop Baltasar Limpo ('BALTHASAR LIMPVS ARCHIEPISCOPVS ET BRACARAE Dominus, Hispaniarum Primas...'), BnF Réserve B-1478 canvas f5, printed in Missale juxta usum et ordinem Almae Bracarensis Ecclesiae (Lyon: Petrus Fradin / sumptibus Io. à Burgundia, 1558), recorded in latin-missal-acts-v1.toml root_basis and latin-uses.json.
+instrument: cited-externally
+read from:  page-image
+edge:       attributed
+
+why this edge:
+Joaquim O. Bragança / Carvalho (cited in latin-uses.json, pp. 163–165) document Limpo's concrete Ordo and Palm Sunday revisions relative to the 1538 Galharde edition; Limpo's own prefatory letter (BnF Réserve B-1478 canvas f5) orders the corrected edition after finding the older missal corrupted by age.
+
+effect:
+Revises Ordo Missae and Palm Sunday blessing (documented in latin-uses.json); no unit departures encoded in this slice.
+
+effect established: not established

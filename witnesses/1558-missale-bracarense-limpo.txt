@@ -1,0 +1,13 @@
+Missale juxta usum et ordinem Almae Bracarensis Ecclesiae (Archbishop Baltasar Limpo), Lyon: Petrus Fradin / Jean de Bourgogne, 1558
+
+language:   la
+printed:    1558
+attests:    bracarense-limpo-1558 (decree-printed-in-book)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Prints Archbishop Baltasar Limpo's prefatory letter ordering the corrected missal (BnF Réserve B-1478 canvas f5, read on 2026-08-02 and recorded in latin-missal-acts-v1.toml).
+
+rights basis:
+A 1558 printing; Gallica image files are not redistributed.

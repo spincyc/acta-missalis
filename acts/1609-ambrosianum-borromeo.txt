@@ -1,0 +1,20 @@
+Cardinal Federico Borromeo revises and issues the 1609 Ambrosian Missal
+
+station:    promulgated
+instrument: Archiepiscopal prefatory letter and recognition ordering the 1609 Missale Ambrosianum
+authority:  Federico Cardinal Borromeo, Archbishop of Milan
+date:       1609 (year)
+kind:       promulgation
+line:       ambrosianum
+citation:   Prefatory letter of Federico Cardinal Borromeo to the Milanese clergy (undated), printed in Missale Ambrosianum Federici Card. Borromaei iussu recognitum et editum (Venice: Ioannes Zanettus / Io. Iacobus Comus, 1609), Prague NK 33 B 22 IMG 9, 11, 444 (http://www.manuscriptorium.com/apps/index.php?direct=record&pid=NKCR__-NKCR__33_B_000022_2Y1YFN1-cs).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Federico Borromeo's prefatory letter (directly image-inspected in Prague NK 33 B 22, IMG 11) explicitly names Archbishop Gaspar's emended, printed, and promulgated edition, states that he retained the changes of that commonly received edition, and lists his own restorations of prefaces, moved readings, and corrected rubrics.
+
+effect:
+No unit departure encoded in this slice; prefatory letter reports restored/amplified prefaces, moved Gospels/Epistles, and corrected rubrics.
+
+effect established: not established

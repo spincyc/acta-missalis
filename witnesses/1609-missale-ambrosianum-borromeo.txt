@@ -1,0 +1,13 @@
+Missale Ambrosianum Federici Card. Borromaei iussu recognitum et editum, Venice: Ioannes Zanettus / Io. Iacobus Comus, 1609
+
+language:   la
+printed:    1609
+attests:    ambrosianum-borromeo-1609 (decree-printed-in-book)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Prints Federico Cardinal Borromeo's prefatory letter to the Milanese clergy (Prague NK 33 B 22 IMG 11, directly viewed in ambrosian.json).
+
+rights basis:
+A 1609 printing; Manuscriptorium images carry NoC-NC conditions and are not redistributed.

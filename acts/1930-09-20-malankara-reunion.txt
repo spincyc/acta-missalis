@@ -1,0 +1,19 @@
+Syro-Malankara Catholic Church established retaining West Syriac Qurbana
+
+station:    promulgated
+instrument: Act of Reunion at Quilon (20 September 1930) retaining the West Syriac liturgical rite
+authority:  Holy See (through Bishop Aloysius Maria Benziger) and Archbishop Mar Ivanios
+date:       1930-09-20 (day)
+kind:       reunion-reception
+line:       west-syriac-malankara
+citation:   Paul Pallath, Syro-Malankara Catholic Church: Important Documents (1925-2019) (2023), Docs. 1, 12, 13, 22 (archive.org syro-malankara-catholic-church).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Founding Catholic act of the Syro-Malankara Catholic Church; pre-1930 non-Catholic West Syriac reception in Malabar (1665 Jaleel; 1886 Pampakuda Taksa) stands in west-syriac-ancestral rather than as a Catholic station.
+
+effect:
+Confirms retention of the West Syriac liturgical rite (introduced in Kerala from 1665 and printed at Pampakuda in 1886) alongside Propaganda/Syriac Catholic missals. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

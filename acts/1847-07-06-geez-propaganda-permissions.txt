@@ -1,0 +1,19 @@
+Holy See authorizes St. Justin de Jacobis's Catholic clergy to celebrate in the Ethiopian Ge’ez rite
+
+station:    promulgated
+instrument: Erection of Vicariate Apostolic of Abyssinia and Ge’ez-rite liturgical permissions for St. Justin de Jacobis (6 July 1847; confirmed 21 April 1850)
+authority:  Holy See / S.C. de Propaganda Fide
+date:       1847-07-06 (day)
+kind:       curial-rescript
+line:       alexandrian-ethiopian-eritrean
+citation:   K. O'Mahoney, NCE 'Ethiopian (Ge'ez) Catholic Church' (https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ethiopian-geez-catholic-church); original Propaganda rescript uninspected.
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Institutional start of the continuous modern Catholic Ge’ez liturgical line; no edge drawn from Rome 1548 or the terminated 1603–1632 Jesuit episode.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

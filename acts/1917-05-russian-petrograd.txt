@@ -1,0 +1,19 @@
+Petrograd Sobor erects Russian Catholic Exarchate preserving Russian Synodal Byzantine liturgy
+
+station:    promulgated
+instrument: Petrograd Synod erection of Russian Catholic Exarchate under Bl. Leonid Feodorov
+authority:  Metropolitan Andrey Sheptytsky (confirmed by Pope Benedict XV)
+date:       1917-05 (month)
+kind:       synodal-erection
+line:       byzantine-russian
+citation:   Petrograd Synod of May 1917 (confirmed by Benedict XV; russiancatholic.org).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Foundational canonical act of the Russian Greek Catholic Exarchate; earlier Russian Synodal Orthodox books used intact prior to 1940 Vulgata.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,32 @@
+The Braga missal is printed at Salamanca by Juan de Porras under Archbishop Diogo de Sousa
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1512-missale-bracarense-porras
+date:       1512 (year)
+kind:       printing
+line:       bracarense
+citation:   USUARIUM 6973 (Amiet 196 B; BL C.62.d.8), https://usuarium.elte.hu/book/6973/view.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both printings declare the rite and custom of the Church of Braga, and 1512 follows 1498 in chronological order without asserting direct copy-text setting.
+
+what each book declares its use to be:
+1498 declares 'Missale secundum ritum consuetudinem alme bracharensis ecclesie' (USUARIUM 6972); 1512 declares 'Missale secundum ritum consuetudinem alme Bracharensis ecclesie' (USUARIUM 6973).
+
+why this is a distinct edition:
+1512 Salamanca edition printed by Juan de Porras (BL London C.62.d.8; Amiet 196 B / USUARIUM 6973) under Archbishop Diogo de Sousa, fourteen years after Lisbon 1498 and twenty-six years before Lisbon 1538.
+
+effect:
+No unit departure encoded in this slice.
+
+effect established: not established

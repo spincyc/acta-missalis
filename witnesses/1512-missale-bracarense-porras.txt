@@ -1,0 +1,13 @@
+Missale Bracarense, Salamanca: Juan de Porras, 1512 (BL London C.62.d.8)
+
+language:   la
+printed:    1512
+attests:    bracarense-salmanticae-1512 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this 1512 Salamanca edition commissioned by Archbishop Diogo de Sousa.
+
+rights basis:
+A 1512 printing; BL digital delivery unreachable.

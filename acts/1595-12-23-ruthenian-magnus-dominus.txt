@@ -1,0 +1,19 @@
+Clement VIII receives the Kyivan Metropolitanate into communion while protecting its Byzantine-Slavonic rites
+
+station:    promulgated
+instrument: Apostolic Constitution Magnus Dominus et laudabilis nimis
+authority:  Pope Clement VIII
+date:       1595-12-23 (day)
+kind:       apostolic-constitution
+line:       byzantine-ruthenian-ukrainian
+citation:   Pope Clement VIII, Magnus Dominus et laudabilis nimis, 23 December 1595 (Huculak 1990).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Constitutive papal act establishing the Kyivan Catholic liturgical line; pre-Union Kyivan manuscripts and 1604 Striatyn are distinct.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

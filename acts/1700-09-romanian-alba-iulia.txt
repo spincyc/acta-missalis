@@ -1,0 +1,19 @@
+General Synod of Alba Iulia ratifies Romanian Union with Rome preserving the Byzantine rite
+
+station:    promulgated
+instrument: Act of Union of the Synod of Alba Iulia
+authority:  Metropolitan Atanasie Anghel and the General Synod of Alba Iulia
+date:       1700-09 (month)
+kind:       synodal-union
+line:       byzantine-romanian-blaj
+citation:   General Synod of Alba Iulia, September 1700 (vatican.va Romanian Church historical record).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Foundational union act initiating the Romanian Greek Catholic liturgical line; earlier Orthodox Cyrillic books (e.g., Râmnic 1733) are external received prints.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

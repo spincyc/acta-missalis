@@ -1,0 +1,13 @@
+Liturghier standardized edition (Blaj, 1931)
+
+language:   Romanian (ro)
+printed:    1931
+attests:    romanian-blaj-1931 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `romanian-blaj-1931`.
+
+rights basis:
+Published 1931; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

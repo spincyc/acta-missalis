@@ -1,0 +1,29 @@
+Blaj 1931 Liturghier standardizes interdiocesan rubrics under Metropolitan Vasile Suciu
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1931-blaj-liturghier
+date:       1931 (year)
+kind:       printing
+line:       byzantine-romanian-blaj
+citation:   Blaj 1931 Liturghier, romanian-blaj:1931-standardization.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Completes interdiocesan rubrical standardization across the Romanian Greek Catholic province (Macaveiu 1932).
+
+why this is a distinct edition:
+Blaj 1931 Liturghier (romanian-blaj:1931-standardization): distinct interwar standardized edition.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

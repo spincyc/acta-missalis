@@ -1,0 +1,29 @@
+Nyíregyháza Chrysostom replacement extract issued in two binding variants
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1949-nyiregyhaza-extract
+date:       1949 (year)
+kind:       printing
+line:       byzantine-hungarian-hajdudorog
+citation:   Aranyszájú Szent János ... liturgiája (Nyíregyháza, 1949), hungarian-reception:1949-chrysostom-extract.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Replacement Chrysostom extract designed to bind into worn 1920 Liturgikon copies.
+
+why this is a distinct edition:
+Nyíregyháza: Orosz Károly, 1949 (Szent Atanáz OPAC bibNY56K11755): distinct Chrysostom-only extract.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

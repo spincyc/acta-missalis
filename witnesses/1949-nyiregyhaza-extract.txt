@@ -1,0 +1,13 @@
+Aranyszájú Szent János ... liturgiája (Nyíregyháza: Orosz Károly, 1949)
+
+language:   Hungarian (hu)
+printed:    1949
+attests:    hungarian-extract-1949 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `hungarian-extract-1949`.
+
+rights basis:
+Published 1949; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

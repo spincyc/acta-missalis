@@ -1,0 +1,13 @@
+Служебник with read-Liturgy appendix (Univ, 1733)
+
+language:   Church Slavonic (cu)
+printed:    1733
+attests:    ruthenian-univ-1733 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `ruthenian-univ-1733`.
+
+rights basis:
+Published 1733; pre-1929 United States public domain.

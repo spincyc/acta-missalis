@@ -1,0 +1,29 @@
+Univ 1733 Sluzhebnik appends a six-page order for the read (private) Divine Liturgy
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1733-univ-sluzhebnik
+date:       1733 (year)
+kind:       printing
+line:       byzantine-ruthenian-ukrainian
+citation:   Univ Sluzhebnik (1733), eastern:byz-univ1733-read-liturgy; S. Congr. Circular I (1941) §3.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Implements post-Zamość Uniate rubrical developments, expanding the 1692 rubrics with a distinct read-Liturgy appendix (attested by 1941 Circular I §3).
+
+why this is a distinct edition:
+Univ 1733 NBUV copy (eastern:byz-univ1733-read-liturgy): distinct edition adding 3 unnumbered read-Liturgy leaves after f. 86v.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

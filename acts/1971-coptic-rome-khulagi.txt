@@ -1,0 +1,29 @@
+Rome prints the Coptic Catholic Khulagi of the Church of Alexandria under Patriarch Stephanos I
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1971-coptic-rome-khulagi
+date:       1971 (year)
+kind:       printing
+line:       alexandrian-coptic
+citation:   coptcatholic.net/11243/ entry 44; coptcatholic.net/30600/ item 2; coptcatholic.net/1385/ section 6 item 3.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Chronological and historical succession within line `alexandrian-coptic` following `coptic-synod-1957-directions` (attributed; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+why this is a distinct edition:
+Distinct Rome 1971 three-anaphora Khulagi incorporating the 1957 synodal common ritual directions (cup-narrative loci Basil p. 305, Gregory p. 498, Cyril p. 627). Kept as a printed station because the authorizing decree and original volume remain uninspected.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Rome prints the Coptic Catholic Khulagi of the Church of Alexandria under Patriarch Stephanos I
+
+language:   Coptic / Arabic (cop, ar)
+printed:    Rome / Cairo: Catholic Coptic Patriarchate, 1971
+attests:    coptic-rome-khulagi-1971 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Distinct Rome 1971 three-anaphora Khulagi incorporating the 1957 synodal common ritual directions (cup-narrative loci Basil p. 305, Gregory p. 498, Cyril p. 627). Kept as a printed station because the authorizing decree and original volume remain uninspected.
+
+rights basis:
+Published 1971; modern ecclesiastical liturgical edition rights retained.

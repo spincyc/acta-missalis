@@ -1,0 +1,13 @@
+Missale Bracarense, Lisbon: Nicolaus de Saxonia, 20 June 1498 (GW M24284 / ISTC im00652000)
+
+language:   la
+printed:    1498
+attests:    bracarense-olissipone-1498 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this 20 June 1498 Lisbon editio princeps (228 leaves; BNP Lisbon copy).
+
+rights basis:
+A 1498 incunable printing; no digital facsimile acquired.

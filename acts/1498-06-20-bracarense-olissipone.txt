@@ -1,0 +1,28 @@
+The Braga missal is printed at Lisbon by Nicolaus de Saxonia (editio princeps)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1498-missale-bracarense-saxonia
+date:       1498-06-20 (day)
+kind:       printing
+line:       bracarense
+citation:   USUARIUM 6972 (Amiet 196; USTC 767298; ISTC im00652000; GW M24284), https://usuarium.elte.hu/book/6972/view.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The earliest printed Missale Bracarense (Lisbon: Nicolaus de Saxonia, 20 June 1498; GW M24284 / ISTC im00652000 / USUARIUM 6972), commissioned under Archbishop Jorge da Costa. Medieval manuscript witnesses (c. 1090–1120 bifolium, c. 1125 Missal of Mateus) lie prior to the printed-act slice.
+
+why this is a distinct edition:
+Lisbon editio princeps dated 20 June 1498 (12 Kalendas Julii 1498), folio, 228 leaves (GW M24284 / ISTC im00652000 / USUARIUM 6972), distinct from Monterrey's 1494 Missale Auriense and from later 1512/1538/1558 Braga printings.
+
+effect:
+No unit departure encoded in this slice.
+
+effect established: not established

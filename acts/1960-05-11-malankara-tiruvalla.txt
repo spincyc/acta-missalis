@@ -1,0 +1,20 @@
+Tiruvalla 1960 Syro-Malankara Qurbana book re-imprimatur
+
+station:    promulgated
+instrument: Re-imprimatur of 11 May 1960 in Tiruvalla Qurbana book (1960)
+authority:  Eparchy of Tiruvalla
+date:       1960-05-11 (day)
+kind:       episcopal-imprimatur
+line:       west-syriac-malankara
+citation:   Tiruvalla 1960 Qurbana book scan (archive.malankaralibrary.com; eastern:syriac-malankara-mal-tiruvalla-1960).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Next dated approved Syro-Malankara Qurbana witness in the repository after Pampakuda 1934.
+
+effect:
+Authorizes the 1960 Tiruvalla Syro-Malankara Qurbana edition.
+
+effect established: not established

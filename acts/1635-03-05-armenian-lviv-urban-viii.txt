@@ -1,0 +1,20 @@
+Pope Urban VIII confirms the Armenian Catholic Archeparchy of Lviv and orders theological review of its liturgy
+
+station:    promulgated
+instrument: Roman profession of faith (5 March 1635), papal commission on the Armenian liturgy (January 1635), and confirmation of Archbishop-Metropolitan Mikołaj Torosowicz (May–June 1635)
+authority:  Pope Urban VIII and S.C. de Propaganda Fide
+date:       1635-03-05 (day)
+kind:       papal-confirmation
+line:       armenian-lviv
+citation:   Akademicka / Lviv union archival historiography confirming January 1635 liturgical commission, 5 March 1635 professio fidei, and May–June 1635 confirmation.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `armenian-lviv` following `armenian-lviv-torosowicz-1630` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

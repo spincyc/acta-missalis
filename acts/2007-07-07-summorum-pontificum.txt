@@ -1,0 +1,37 @@
+The 1962 Missal is declared never abrogated and an extraordinary form
+
+station:    promulgated
+instrument: Apostolic letter motu proprio Summorum Pontificum
+authority:  Benedict XVI
+date:       2007-07-07 (day)
+kind:       motu-proprio
+line:       usus-antiquior
+citation:   Benedict XVI, Summorum Pontificum, 7 July 2007, English text on vatican.va.
+instrument: cited-externally
+read from:  ocr-only
+edge:       act-states-it
+locus:      Fetched here from
+https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html
+and its SHA-256 recomputed: 7442edfd1a6e63235fd997929c1cd029304e27e255cd02155bfa01c13b1e198a,
+which matches
+artifact.benedict-xvi.summorum-pontificum.english-vatican-web-2026-07-25.vatican-html-7442edfd
+exactly [verified]. So the bytes read here are the bytes a record dated
+2026-07-25 already attests, and the two were established independently.
+
+
+why this edge:
+The letter says what it supersedes, in one sentence naming both predecessors:
+the conditions for the use of this Missal laid down by the previous documents
+Quattuor Abhinc Annos and Ecclesia Dei are now replaced as follows. An act that
+names what it replaces has drawn its own edge.
+
+quoted for the edge:
+the typical edition of the Roman Missal, which was promulgated by Blessed John
+XXIII in 1962 and never abrogated, as an extraordinary form of the Church's
+Liturgy. The conditions for the use of this Missal laid down by the previous
+documents Quattuor Abhinc Annos and Ecclesia Dei are now replaced as follows
+
+effect:
+No departure. It regulates which book may be used and by whom.
+
+effect established: yes

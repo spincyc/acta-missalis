@@ -1,0 +1,13 @@
+Missale Parisiense, Abp. François de Harlay de Champvallon, Paris, 1685
+
+language:   la
+printed:    1685
+attests:    parisiense-harlay-1685 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Attested in peer-reviewed French liturgical scholarship (Annuaire EPHE / ASR).
+
+rights basis:
+1685 printing, public domain.

@@ -1,0 +1,26 @@
+Archbishop Harlay promulgates the 1685 Neo-Gallican Paris Missal
+
+station:    promulgated
+instrument: Archiepiscopal promulgation of the 1685 Neo-Gallican Missale Parisiense
+authority:  Archbishop François de Harlay de Champvallon of Paris
+date:       1685 (year)
+kind:       revision
+line:       parisiense
+citation:   Annuaire EPHE / ASR Parisian liturgy study (https://journals.openedition.org/asr/pdf/5711).
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Supersedes Péréfixe's 1666 edition with the decisive Neo-Gallican proper overhaul.
+
+on the missing instrument:
+Archiepiscopal mandement / promulgation act for parisiense-harlay-1685 is attested in BnF Gallica catalogues and liturgical scholarship, but the primary mandement text has not been directly read in print here (narrowed per Cold Review NCR-27).
+
+what was searched, and where not-found stops:
+Searched BnF Gallica, Internet Archive, Google Books, and tracked repository dossiers (french-local-uses / regional-variants) on 2026-12-08; primary mandement text unread.
+
+effect:
+Initiated the Neo-Gallican restructuring of Parisian Mass propers later codified by Vintimille in 1738.
+
+effect established: not established

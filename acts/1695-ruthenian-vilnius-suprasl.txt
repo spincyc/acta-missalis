@@ -1,0 +1,32 @@
+Vilnius–Supraśl Sluzhebnik (1692 title; 1695 Supraśl colophon) before read-Liturgy appendix
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1695-vilnius-suprasl
+date:       1695 (year)
+kind:       printing
+line:       byzantine-ruthenian-ukrainian
+citation:   Служебник (Vilnius 1692 – Supraśl 1695), eastern:byz-vilnius-suprasl1692-95.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Continues the Kyivan Uniate Church Slavonic Sluzhebnik printing tradition under Metropolitan Kyprian Zochowski.
+
+what each book declares its use to be:
+Kyivan Uniate Byzantine-Slavonic Sluzhebnik
+
+why this is a distinct edition:
+NBUV Кир. 5232 (660 pp., title Vilnius 1692, colophon Supraśl 1695): distinct Zochowski-era edition.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

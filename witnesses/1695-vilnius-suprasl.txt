@@ -1,0 +1,13 @@
+Служебник = Леітургікон (Vilnius 1692 – Supraśl 1695)
+
+language:   Church Slavonic (cu)
+printed:    1695
+attests:    ruthenian-vilnius-suprasl-1695 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `ruthenian-vilnius-suprasl-1695`.
+
+rights basis:
+Published 1695; pre-1929 United States public domain.

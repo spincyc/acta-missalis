@@ -1,0 +1,29 @@
+Vatican Polyglot Press prints the seventeen-anaphora Missale Aethiopicum
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1945-geez-vatican-missal
+date:       1945 (year)
+kind:       printing
+line:       alexandrian-ethiopian-eritrean
+citation:   P. Card. Tzadua, Marienlexikon p. 348; E. Fritsch (2011), pp. 1–2; Keren study (2009), pp. 5, 8; 2024 Editorial Note para. 2.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-asmara-approbation-1913` (attributed; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+why this is a distinct edition:
+Distinct Vatican 1945 edition (Typis Polyglottis Vaticanis, 234 pp.) expanding the Catholic Ge’ez repertoire from 14 to 17 anaphoras and revising the Apostles invocation and Lord/James of Sarug institution narratives. Kept as a printed station because no formal approval decree text has been inspected.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

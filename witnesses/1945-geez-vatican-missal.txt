@@ -1,0 +1,13 @@
+Vatican Polyglot Press prints the seventeen-anaphora Missale Aethiopicum
+
+language:   Ge'ez (gez)
+printed:    Vatican City: Typis Polyglottis Vaticanis, 1945
+attests:    geez-vatican-missal-1945 (unstated)
+read from:  not-read
+rights:     holy-see-post-1929
+
+why it attests that act:
+Distinct Vatican 1945 edition (Typis Polyglottis Vaticanis, 234 pp.) expanding the Catholic Ge’ez repertoire from 14 to 17 anaphoras and revising the Apostles invocation and Lord/James of Sarug institution narratives. Kept as a printed station because no formal approval decree text has been inspected.
+
+rights basis:
+Published 1945 by the Vatican Polyglot Press; post-1929 Holy See publication rights retained.

@@ -1,0 +1,20 @@
+Benedict XIV legislates Italo-Greek liturgy, communion under both species, and chrismation rules
+
+station:    promulgated
+instrument: Apostolic Constitution Etsi pastoralis
+authority:  Pope Benedict XIV
+date:       1742-05-26 (day)
+kind:       apostolic-constitution
+line:       byzantine-italo-albanian
+citation:   Pope Benedict XIV, Etsi pastoralis, 26 May 1742 (vatican.va).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Establishes papal canonical governance over all Italo-Greek and Italo-Albanian Byzantine communities in Italy and Sicily.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

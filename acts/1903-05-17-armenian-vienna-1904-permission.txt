@@ -1,0 +1,20 @@
+Patriarch Paul Peter XI authorizes the unaltered second printing of the 1879 Vienna Khorhrdatetr
+
+station:    promulgated
+instrument: Patriarchal Permission no. 1093 (Pera, 17 May 1903) authorizing the 1904 Vienna second printing without textual alteration
+authority:  Catholicos-Patriarch Paul Peter XI Emmanuelian
+date:       1903-05-17 (day)
+kind:       patriarchal-permission
+line:       armenian-catholic
+citation:   https://books.google.com/books?id=jJIwAQAAMAAJ, title PP11, reprinted 1879 declaration PP13–PP15, permission no. 1093 PP17 (17 May 1903).
+instrument: cited-in-corpus
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Chronological and historical succession within line `armenian-catholic` following `armenian-vienna-hassun-1879` (act-states-it; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

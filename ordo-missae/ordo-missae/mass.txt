@@ -1,0 +1,3 @@
+title: Ordo Missae
+day: the invariable order of every Mass
+hour: not applicable

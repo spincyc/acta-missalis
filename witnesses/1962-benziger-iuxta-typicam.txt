@@ -1,0 +1,28 @@
+Missale Romanum, editio iuxta typicam, New York: Benziger Brothers, 1962
+
+language:   la
+printed:    1962
+attests:    editio-typica-1962 (printing-conformed-to-a-typical-edition)
+read from:  ocr-only
+rights:     public-domain
+artifact:   MissaleRomanum1962_djvu.txt, 136068 lines, 2788999 bytes
+
+why it attests that act:
+Its own title page says EDITIO IUXTA TYPICAM and names Benziger Brothers of New
+York as printers, and its front matter carries not a Roman decree but a
+diocesan approbation: Francis Cardinal Spellman, Archbishop of New York, under
+canon 1390, approving this first edition iuxta typicam and citing the Sacred
+Congregation of Rites' declaration of 21 October 1961 that the Benziger Missal
+agrees with the typical edition. So it attests the state the typical edition
+held, at one remove, through a conformity declaration.
+
+why it is not a station:
+This is the 1862 Pustet case a century later, and the tracer walked into it. The
+corpus that supplied this scan records it simply as `Missale Romanum 1962`, and
+this file recorded it that way until its front matter was read. It is not the
+Vatican typical edition; it is a New York printing declared to conform to one,
+carrying an ordinary's imprimatur and not a promulgation. Nothing about the
+Roman rite descends through it.
+
+rights basis:
+The Internet Archive item is marked with the Public Domain Mark. The corpus this came from records the OCR quality as imperfect.

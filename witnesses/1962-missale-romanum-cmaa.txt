@@ -1,0 +1,86 @@
+Missale Romanum, editio typica, Vatican City: Typis Polyglottis Vaticanis, 1962, in the Church Music Association of America facsimile
+
+language:   la
+printed:    1962
+attests:    editio-typica-1962 (decree-printed-in-book)
+read from:  page-image
+rights:     holy-see-post-1929
+
+why it attests that act:
+The book prints the act at its own page 2: the decree Novo rubricarum corpore of
+23 June 1962, whose operative clause is `hinc est quod praesens Vaticana Missalis
+romani editio uti << typica >> declaratur`, subscribed by Larraona and Dante and
+dated `Romae, ex aedibus Sacrae Rituum Congregationis, die 23 iunii 1962`. That
+is the same ground `missale-romanum-1920` stands on and it is the ground the
+Benziger CANNOT stand on: the Benziger is a New York printing declared to conform
+to this edition, carrying a diocesan approbation in place of the Roman decree,
+which is why its kind is `printing-conformed-to-a-typical-edition` and this one's
+is not. THIS BOOK IS THE TYPICAL EDITION, in facsimile, and the distinction is
+the whole reason this row had to exist.
+
+The decree was read at that page on 2026-08-01 and is quoted entire in the base
+slice, in `act_citation_note` on `editio-typica-1962` [recorded].
+
+The acquisition audit declares the same edge for the same book -- `attests_kind =
+"decree-printed-in-book"` on `missale-romanum-1962-typica` -- so this is a
+checked restatement and not a second opinion. ONE DISAGREEMENT IS FLAGGED AND NOT
+FIXED HERE: that row names the act `novo-rubricarum-corpore-1962`, by the
+decree's incipit, and this history keys the same act `editio-typica-1962`, by the
+book it declared typical. Two ids for one act is the restatement defect in its
+usual form, and the audit is not this lane's file [recorded,
+src/sources/inventories/missal-acquisition-audit-v1.toml].
+
+rights basis:
+A 1962 typical edition of the Holy See, the class the 1970 and 2002 rows carry,
+and SETTLED IN FULL on 2026-08-01 at
+src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml. That
+record holds three things this row must not soften:
+
+  1.  THE SCAN'S CC BY-NC-ND CONFERS NOTHING. It was applied by a private
+      re-uploader who is neither rights holder nor scanner, and the identical
+      bytes sit on the Internet Archive a second time under no licence at all. It
+      is adopted in neither direction -- not as a grant, not as a restriction.
+  2.  THE UNDERLYING EDITION IS PROBABLY PROTECTED IN THE UNITED STATES TO THE
+      END OF 2057, by restoration under 17 U.S.C. 104A. `rights_status =
+      "unresolved"` stands on the artifact and nothing here moves it;
+      `TRACKABLE_RIGHTS` excludes `unresolved`, so no payload may be installed.
+  3.  WHAT PUBLICATION RESTS ON IS 17 U.S.C. 103(b) PLUS A PUBLIC-DOMAIN
+      WITNESS, never this edition's age and never this scan. The 1962 edition's
+      own new matter -- the 1955 Holy Week, the 1960 Code of Rubrics, the
+      sanctoral added after 1920, and its front matter -- is what must not be
+      published from it, and `may_publish_text = "no"` stands on this book in the
+      acquisition audit [recorded].
+
+THIS ROW IS NOT A PUBLICATION DECISION AND MAKES NONE. A witness row says what a
+book attests and how it has been read. Whether a word read out of it may be
+published is answered per text, by the rights record and by the public-domain
+typical editions this repository tracks as second witnesses.
+
+what was read:
+NO UNIT OF THIS HISTORY WAS READ FROM THIS BOOK, and the zero is not a
+contradiction of `page-image` above. The fifteen Ordo Missae units entering at
+`editio-typica-1962` were read from the Benziger text layer and say so on every
+row; the base slice's thirty-eight Holy Week units were read from the 1862, 1920
+and Benziger text layers. What this book supplies instead is the Latin of
+`src/sources/calendars/roman-1962/propers.yaml`, whose count is derived by
+`mass-propers census` and is deliberately not restated here.
+
+related record:
+THIS IS THE BOOK EVERY LATIN WORD IN THIS REPOSITORY IS READ FROM, and until this
+row it was the one book the act history did not carry -- the same finding
+`5420ea2e7` recorded for the English 1861 and `0032bd735` closed the next day.
+The mass `notes` in `src/sources/calendars/roman-1962/propers.yaml` name it
+throughout, its `verification` header names it first, and 41 passage records
+under `src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962`
+cite it by locus and carry no transcription [recorded].
+
+The artifact is
+`artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf`,
+registered against `edition.catholic-church.missale-romanum.vatican-typica-1962`,
+`storage = "remote"`, with no payload installed.
+
+`benziger-iuxta-typicam-1962` is a DIFFERENT PRINTING attesting the SAME act, and
+the two must not be conflated: that row's `not_a_station` says why the Benziger
+is not the typical edition, and this row is the typical edition. Holding both is
+what lets a reading be checked in two independently produced witnesses, which is
+what the 28 masses corroborated against the Benziger scan on 2026-08-01 rest on.

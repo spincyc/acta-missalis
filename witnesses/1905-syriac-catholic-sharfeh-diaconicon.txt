@@ -1,0 +1,13 @@
+Sharfeh Patriarchal Press comprehensive Diaconicon
+
+language:   Syriac / Arabic (syr, ar)
+printed:    Sharfeh: Patriarchal Press, 1905
+attests:    syriac-catholic-sharfeh-diaconicon-1905 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+392-page Sharfeh Patriarchal Press Diaconicon (1905), distinct from the 1881 Mosul printing and the 63-page 1926 Beirut booklet.
+
+rights basis:
+Published 1905; pre-1929 United States public domain (Sharfeh 1905 diaconicon collated in repository).

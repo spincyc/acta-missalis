@@ -1,0 +1,29 @@
+Sharfeh Patriarchal Press comprehensive Diaconicon
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1905-syriac-catholic-sharfeh-diaconicon
+date:       1905 (year)
+kind:       printed-edition
+line:       west-syriac-catholic
+citation:   Kitab khidmat al-quddas hasab taqs al-kanisa al-suryaniyya al-antakiyya, Sharfeh, 1905 (ULB Bonn 3724368).
+instrument: none-claimed
+read from:  page-image
+edge:       attributed
+
+why this edge:
+Auxiliary Syriac Catholic minister's book following the 1881 Mosul service book.
+
+why this is a distinct edition:
+392-page Sharfeh Patriarchal Press Diaconicon (1905), distinct from the 1881 Mosul printing and the 63-page 1926 Beirut booklet.
+
+effect:
+Provides the comprehensive 392-page Sharfeh minister's book for deacon and server responses and chants.
+
+effect established: not established

@@ -1,0 +1,35 @@
+An emended reprint stands between the first and second editions
+
+station:    promulgated
+instrument: Emendationes in primam reimpressionem Missalis Romani inductae (Notitiae 9 [1973], no. 79, pp. 41-42; official retrospective record of the 1971 emended reprint, for which no standalone 1971 decree exists)
+authority:  Sacred Congregation for Divine Worship
+date:       1971 (year)
+kind:       emended-reprint
+line:       typica
+citation:   Emendationes in primam reimpressionem Missalis Romani inductae, in Notitiae 9, no. 79 (1973), pp. 41-42, and bibliographic catalogue entry '1971' in Notitiae 21, nos. 228-229 (1985), p. 398 (both inspected in src/sources/inventories/eucharistic-stages/roman.json); Missale Romanum, editio typica tertia, 2002, printing-history leaf: `Reimpressio emendata, 1971`.
+instrument: cited-externally
+read from:  ocr-only
+edge:       book-states-it
+locus:      2002-missale-romanum-typica-tertia lines 11-14
+
+why this edge:
+The 2002 typical edition's own printing-history leaf lists the states of the
+book in order, and this reprint is the second of them. The edge rests on the
+book's list, not on an instrument, which is what `book-states-it` means.
+
+on the missing instrument:
+Upgraded from not-found on the basis of directly inspected Notitiae 9 (1973) pp. 41-42 and Notitiae 21 (1985) p. 398 confirming that no standalone 1971 promulgating decree or protocol number was issued for the first emended reprint; its official authoritative record is the 1973 Notitiae emendation list. Date remains year-only ('1971').
+
+quoted for the edge:
+Editio typica, 1970
+Reimpressio emendata, 1971
+Editio typica secunda, 1975
+Editio typica tertia, 2002
+
+effect:
+No departure established.
+
+on that effect:
+Nothing was read of what the reprint emended. The station records that a state exists between 1970 and 1975 and claims nothing about it.
+
+effect established: not established

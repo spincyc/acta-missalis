@@ -1,0 +1,13 @@
+Liturgjia Hyjnore e Atit tonë ndër Shejtrat Joan Hrysostomit (Grottaferrata: S. Nilo, 15 December 1967)
+
+language:   Arbëresh / Greek / Italian (aae, grc, it)
+printed:    1967-12-15
+attests:    italo-arberesh-1967 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `italo-arberesh-1967`.
+
+rights basis:
+Published 1967-12-15; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

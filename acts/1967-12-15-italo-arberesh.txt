@@ -1,0 +1,29 @@
+Grottaferrata S. Nilo completes bilingual Greek–Albanian Liturgjia Hyjnore (adopted in Lungro 1968)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1967-grottaferrata-arberesh
+date:       1967-12-15 (day)
+kind:       printing
+line:       byzantine-italo-albanian
+citation:   Liturgjia Hyjnore (Roma 1967 / Grottaferrata S. Nilo 15 Dec 1967), lungro-original-book-decree-batch3-2026-10-20.json.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Carries a general Holy See approval leaf without dated decree/protocol; retrospectively reported adopted in Lungro on 6 August / 13 October 1968.
+
+why this is a distinct edition:
+Directly inspected S. Nilo Grottaferrata printing completed 15 December 1967 (181 pp.; dimarcomezzojuso.it/pubs/389/libro.pdf): distinct bilingual Greek–Albanian setting.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

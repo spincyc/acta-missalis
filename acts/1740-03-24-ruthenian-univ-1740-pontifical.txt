@@ -1,0 +1,20 @@
+Univ 1740 bishop's service book issued under a Zamość-conformity mandate
+
+station:    promulgated
+instrument: Printing mandate (24 March 1740) for Univ Pontifical Sluzhebnik
+authority:  Metropolitan Atanasii Sheptytsky
+date:       1740-03-24 (day)
+kind:       metropolitan-mandate
+line:       byzantine-ruthenian-ukrainian
+citation:   Служебник святительский (Univ, mandate 24 March 1740, title 29 March 1740), byzantine-stages:univ1740-pontifical.
+instrument: cited-externally
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+Metropolitan mandate of 24 March 1740 orders conformity with the confirmed decrees of Zamość.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

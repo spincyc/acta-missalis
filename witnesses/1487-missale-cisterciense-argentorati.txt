@@ -1,0 +1,13 @@
+Missale Cisterciense, Strasbourg: Johann Grüninger, 4 September 1487 (BSB bsb00044164)
+
+language:   la
+printed:    1487
+attests:    cisterciense-citeaux-1487 (mandate-colophon-and-bounded-ordinary)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+BSB bsb00044164 opening mandate of Abbot Johannes of Cîteaux (canvas 6), colophon of 4 September 1487 (canvas 423), and Ordinary/Canon leaves (canvases 221–225, 233–234) inspected in repository review.
+
+rights basis:
+A fifteenth-century printing.

@@ -1,0 +1,19 @@
+The Abbot of Cîteaux mandates uniform corrected Cistercian missals (Strasbourg, 1487)
+
+station:    promulgated
+instrument: Opening mandate ordering corrected Cistercian missals, breviaries, and psalters, printed in the 4 September 1487 Strasbourg Missale Cisterciense (Johann Grüninger)
+authority:  Abbot Johannes [de Cirey] of Cîteaux, under General Chapter authority
+date:       1487-09-04 (day)
+kind:       printing-order
+line:       cisterciense
+citation:   Missale Cisterciense (Strasbourg: Johann Grüninger, 4 September 1487), BSB bsb00044164 (https://www.digitale-sammlungen.de/en/view/bsb00044164), opening mandate canvas 6 and colophon canvas 423 inspected in cistercian.json.
+instrument: cited-externally
+read from:  page-image
+
+why this is a root:
+Earliest printed legislative station on the new Cistercian line; behind it stands the late-twelfth-century Cîteaux exemplar invariabile (Dijon BM MS 114, c. 1183–1188), which is carried in the book-stage projection rather than as an act commit.
+
+effect:
+No unit departure installed in this act tree. Bounded Ordinary and Canon readings from 1487 are collated against 1606 in cistercian.json.
+
+effect established: not established

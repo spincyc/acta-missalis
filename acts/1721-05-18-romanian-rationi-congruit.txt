@@ -1,0 +1,20 @@
+Innocent XIII canonically erects the Romanian Greek Catholic Eparchy of Făgăraș
+
+station:    promulgated
+instrument: Papal Bull Rationi congruit
+authority:  Pope Innocent XIII
+date:       1721-05-18 (day)
+kind:       papal-bull
+line:       byzantine-romanian-blaj
+citation:   Pope Innocent XIII, Rationi congruit, 18 May 1721.
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Gives canonical eparchial permanence to the Romanian Church united at Alba Iulia in 1700.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

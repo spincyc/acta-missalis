@@ -1,0 +1,13 @@
+Missale ad usum sacri et canonici Ordinis Praemonstratensis, Paris: Sébastien Cramoisy, 1622 (BSB bsb10869683)
+
+language:   la
+printed:    1622
+attests:    praemonstratense-gosset-1622 (title-privilege-and-canon-embolism)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+BSB bsb10869683 engraved title (canvas 7, naming Abbot General Pierre Gosset and the General Chapter), abbot's privilege (canvas 9), and Canon p. 269 (canvas 321) inspected in canonical-orders.json.
+
+rights basis:
+A seventeenth-century printing.

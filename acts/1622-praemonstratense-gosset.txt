@@ -1,0 +1,20 @@
+Abbot General Pierre Gosset and the General Chapter issue the revised 1622 Premonstratensian missal
+
+station:    promulgated
+instrument: General Chapter authorization and Abbot General's privilege printed in Missale ad usum sacri et canonici Ordinis Praemonstratensis (Paris: Sébastien Cramoisy, 1622)
+authority:  Abbot General Pierre Gosset and the General Chapter of the Premonstratensian Order
+date:       1622 (year)
+kind:       revision
+line:       praemonstratense
+citation:   Missale ad usum sacri et canonici Ordinis Praemonstratensis (Paris: Sébastien Cramoisy, 1622), BSB bsb10869683 (https://www.digitale-sammlungen.de/en/view/bsb10869683), engraved title canvas 7, abbot's privilege canvas 9, and Canon p. 269 canvas 321 inspected in canonical-orders.json.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1578 Paris printing on the Premonstratensian line; bounded paten-embolism collation between 1578 and 1622 is text-collated in canonical-orders.json.
+
+effect:
+No unit departure installed in this act tree. Adopts the Pian Ordinary, removes weekday Requiem lesson cycles (King 1955 pp. 176–177), and revises the embolism paten rubric (collated in canonical-orders.json).
+
+effect established: not established

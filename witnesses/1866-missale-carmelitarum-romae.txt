@@ -1,0 +1,13 @@
+Missale Fratrum Ordinis B.M.V. de Monte Carmeli, Rome, 1866 (Prior General Angelus Savini)
+
+language:   la
+printed:    1866
+attests:    carmelitarum-romae-1866 (title-page)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Original Rome 1866 title page (PDF p. 5) inspected in repository review (western:mendicant-oc-1866), naming Prior General Angelus Savini and appended saints' Masses through Pius IX.
+
+rights basis:
+A nineteenth-century printing (1866).

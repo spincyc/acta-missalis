@@ -1,0 +1,20 @@
+Prior General Angelus Savini issues the 1866 Rome Carmelite missal
+
+station:    promulgated
+instrument: Authority of Prior General Angelus Savini attested on the title of the 1866 Rome Missale Fratrum Ordinis B.M.V. de Monte Carmeli
+authority:  Angelus Savini, Prior General of the Order of Carmelites
+date:       1866 (year)
+kind:       revision
+line:       carmelitarum
+citation:   Missale Fratrum Ordinis B.M.V. de Monte Carmeli (Rome, 1866; https://archive.org/download/Missale-Carmelitarum/MC_text.pdf), original title PDF p. 5 inspected in repository review (western:mendicant-oc-1866).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1621 Fantoni edition on the Carmelite line; intervening 1663 and 1759 printings are not yet carried as separate act stations.
+
+effect:
+No unit departure installed in this slice. Title states appended saints' Masses approved through Pope Pius IX.
+
+effect established: not established

@@ -1,0 +1,32 @@
+A 1494 printed Sarum missal is issued
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1494-missale-sarum
+date:       1494 (year)
+kind:       printing
+line:       sarum
+citation:   EEBO/BIM 1494 Sarum print (https://archive.org/download/bim_early-english-books-1475-1640_missale-secundum-usum-ec_liturgies-latin-rite-mis_1494/bim_early-english-books-1475-1640_missale-secundum-usum-ec_liturgies-latin-rite-mis_1494.pdf); tracked as western:british-sarum-1494.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the Use of Sarum in chronological print sequence.
+
+what each book declares its use to be:
+1492 ISTC im00721700 declares 'Missale ad usum Sarum'; 1494 EEBO/BIM surrogate declares 'Missale secundum usum ecclesie Sarum Anglicane'.
+
+why this is a distinct edition:
+1494 printed edition preserved in EEBO/BIM digitized surrogate tracked in western-eucharistic-books-timeline-v1.toml (western:british-sarum-1494), distinct in year and setting from 1492 and 1497.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

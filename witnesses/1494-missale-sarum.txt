@@ -1,0 +1,13 @@
+Missale secundum usum ecclesie Sarum Anglicane (1494 printing, EEBO/BIM scan)
+
+language:   la
+printed:    1494
+attests:    sarum-1494 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Digitized 1494 EEBO/BIM surrogate tracked in western-eucharistic-books-timeline-v1.toml (western:british-sarum-1494).
+
+rights basis:
+1494 incunable, public domain.

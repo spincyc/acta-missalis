@@ -1,0 +1,20 @@
+Rome confirms four optional Cistercian ceremonial particularities within the Roman Order of Mass
+
+station:    promulgated
+instrument: Reply Prot. n. 525/71 (8 June 1971; OCSO Praenotanda cites 525/70) confirming four optional Cistercian Order of Mass elements jointly for O.Cist. and OCSO
+authority:  Sacred Congregation for Divine Worship
+date:       1971-06-08 (day)
+kind:       rescript
+line:       cisterciense
+citation:   Notitiae 8 (1972), printed p. 12 (PDF p. 18), Prot. n. 525/71 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-069-1972.pdf), inspected in ocso-next.json and permissions-batch4-2026-10-21.
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the 1871 papal baseline after the 1965–1969 transition to the postconciliar Roman Missal; establishes the shared postconciliar O.Cist./OCSO framework.
+
+effect:
+No unit departure installed in this slice. Permits ad libitum deep bow for genuflection, large sign of cross at Gospel, silent Gospel kiss and lavabo, and prior chalice preparation inside the Roman Order of Mass.
+
+effect established: not established

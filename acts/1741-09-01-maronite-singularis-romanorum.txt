@@ -1,0 +1,20 @@
+Benedict XIV approves the 1736 Synod of Mount Lebanon in forma specifica
+
+station:    promulgated
+instrument: Apostolic Constitution Singularis Romanorum (1 September 1741)
+authority:  Pope Benedict XIV
+date:       1741-09-01 (day)
+kind:       papal-constitution
+line:       west-syriac-maronite
+citation:   Benedict XIV, Singularis Romanorum, 1 September 1741, in Collectio Lacensis Tomus II (archive.org bub_gb_xilqS9mJXmMC).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Singularis Romanorum expressly confirms and promulgates the acts of the 1736 Synod of Mount Lebanon.
+
+effect:
+Grants definitive papal approval in forma specifica to the 1736 Synod's Latin text, giving its canonical and liturgical statutes direct pontifical force.
+
+effect established: not established

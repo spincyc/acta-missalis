@@ -1,0 +1,21 @@
+1965 Holy Week variations revise Good Friday solemn prayers and rubrics
+
+station:    promulgated
+instrument: Decree Variationes in Ordinem Hebdomadae sanctae inducendae (7 March 1965)
+authority:  Sacred Congregation of Rites and Consilium
+date:       1965-03-07 (day)
+kind:       liturgical-decree
+line:       typica
+citation:   Variationes in Ordinem Hebdomadae sanctae inducendae (Vatican, decree 7 March 1965), inspected in roman.json (roman-stages-source-1965-holyweek).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+locus:      Variationes in Ordinem Hebdomadae sanctae inducendae (Vatican, 1965), inspected in roman.json.
+
+why this edge:
+Implements postconciliar interim revisions to Holy Week parallel to the 1965 Order of Mass.
+
+effect:
+Recasts Good Friday Solemn Prayers (e.g. prayer for Christian unity) and Holy Week rubrics (documented in roman.json).
+
+effect established: yes

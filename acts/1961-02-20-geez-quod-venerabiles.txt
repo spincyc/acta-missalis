@@ -1,0 +1,20 @@
+John XXIII erects the Ethiopian Catholic Metropolitan See of Addis Ababa
+
+station:    promulgated
+instrument: Apostolic Constitution Quod venerabiles (AAS 53 [1961], pp. 648–650)
+authority:  Pope John XXIII
+date:       1961-02-20 (day)
+kind:       apostolic-constitution
+line:       alexandrian-ethiopian-eritrean
+citation:   AAS 53 (1961), pp. 648–650 (indexed at https://www.vatican.va/archive/aas/index.htm).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-paterna-semper-benevolentia-1951` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

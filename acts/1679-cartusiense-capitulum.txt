@@ -1,0 +1,59 @@
+A general chapter of 1677 orders the Carthusian missal
+
+station:    promulgated
+instrument: The ordinance of the General Chapter of 1677, by which the missal was issued
+authority:  The General Chapter of 1677, under Innocent Le Masson, Prior of the Grande Chartreuse and General of the Order
+date:       1679 (year)
+kind:       revision
+line:       cartusiense
+citation:   Printed on the engraved title page of the 1679 edition, READ HERE IN THE PAGE
+IMAGE on 2026-08-02 and no longer taken from the catalogue: `MISSALE CARTVSIANI
+/ Ordinis ex ordinatione Capituli Generalis. / Anno Domini M.D.C.LXXVII. /
+Celebrati Sub R.P.D. Innocentio le Masson Priore / Cartusiæ ac totius eiusdem
+ordinis Generali` [verified, canvas f5 of ark:/12148/bpt6k9127828m].
+
+THE CATALOGUE'S TYPO IS THE CATALOGUE'S. Gallica's record transcribes the last
+words as `totius eiusdem odinis generali`; the engraved plate reads `ordinis`
+plainly. The earlier state of this row reproduced `odinis` and flagged it as the
+catalogue's own -- that flag was right, and it is now settled at the plate
+instead of being a guess about a transcription.
+
+THE ORDINANCE ITSELF IS PRINTED IN THE BOOK, which is better evidence than the
+title page and was not previously known to this file. Innocent Le Masson's
+prefatory letter at canvas f7, headed `FRATER INNOCENTIVS, Humilis Prior Majoris
+Cartusiæ, ac totius Ordinis Cartusiensis Minister Generalis`, recites it and
+then quotes its tenor [verified in the page image]: `... ordinationem in Capitulo
+Generali anni 1677. edidimus, cujus tenorem hic referre placet. [Quia Missalium
+penuria laboramus, ordinamus Missalia ad vsum Ordinis de novo imprimi, ac
+propterea monemus Visitatores Provinciarum & Priores Domorum, vt si quid in
+ipsis ... addendum` -- the sentence runs onto the following leaf, which was not
+fetched, and is therefore cut here at the catchword rather than completed from
+guesswork.
+
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+locus:      VERIFIED AT THE ITEM ON 2026-08-02, superseding this field's earlier statement
+that Gallica was unreachable and that the station rested on the acquisition
+audit's reading of a catalogue record. It now rests on two leaves of the book:
+the engraved title page at canvas f5 and the prior general's prefatory letter at
+canvas f7.
+
+TWO FACTS ABOUT THE COPY, recorded because neither was in this file. The
+digitised exemplar is NOT a BnF copy: the manifest labels it `Bibliothèque
+municipale de Grenoble, Vh.258 Rés.`, Gallica hosts it as part of the Grenoble
+documentary set `BnGren00`, and a `BIBLIOTHEQUE DE GRENOBLE` stamp is visible on
+the title plate itself [verified]. And the imprint, which the catalogue title
+does not carry, is engraved at the foot of that plate: `FAVRATII IN SABAVDIA /
+Typis Ludouici du Four Sereniss. Ducis Tipographi ordinary Sumptibus maioris
+Cartusiæ / 1679`, signed `L. Cossin Sculpsit` -- printed at Fourvoirie in Savoy
+at the charge of the Grande Chartreuse.
+
+
+why this edge:
+The 1622 and 1677 chapter ordinances belong to the Carthusian use and stand in this order. Nothing inspected in the 1679 book names the 1627 printing; no textual descent or inheritance is inferred from this line-order edge.
+
+effect:
+No departure. No unit of this use has been read.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Archbishop Thomas Audo's Urmia Missal following 1767 ordinary with integrated propers
+
+language:   East Syriac (syr)
+printed:    Urmia: Lazarist Mission Press (Abp. Thomas Audo), 1906
+attests:    chaldean-urmia-audo-1906 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Urmia 1906 Chaldean Catholic edition integrating propers and lections with the 1767 ordinary; deliberately branches from 1767 rather than Mosul 1901.
+
+rights basis:
+Published 1906; pre-1929 United States public domain (inspected in chaldean.json).

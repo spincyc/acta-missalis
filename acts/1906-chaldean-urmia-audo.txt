@@ -1,0 +1,29 @@
+Archbishop Thomas Audo's Urmia Missal following 1767 ordinary with integrated propers
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1906-chaldean-urmia-audo
+date:       1906 (year)
+kind:       printed-edition
+line:       east-syriac-chaldean
+citation:   Missale Chaldaicum, Urmia, 1906 (inspected title, undated approbation, and French preface in chaldean.json; Delly 1957 p. 170).
+instrument: none-claimed
+read from:  page-image
+edge:       book-states-it
+
+why this edge:
+Audo's own 1906 French preface expressly declares that the ordinary follows Rome 1767 as observed at Urmia/Salmas, declining Mesopotamian changes (Delly 1957 p. 170).
+
+why this is a distinct edition:
+Urmia 1906 Chaldean Catholic edition integrating propers and lections with the 1767 ordinary; deliberately branches from 1767 rather than Mosul 1901.
+
+effect:
+Integrates Sunday/feast Epistles, Gospels, and proper chants locally while expressly declaring its ordinary follows Rome 1767 rather than Mosul 1901.
+
+effect established: not established

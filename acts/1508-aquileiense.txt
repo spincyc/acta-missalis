@@ -1,0 +1,32 @@
+The Aquileian missal is printed at Venice in 1508
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1508-missale-aquileiense
+date:       1508 (year)
+kind:       printing
+line:       aquileiense
+citation:   USUARIUM 6909 (Braidense AB.XVIII.26 / CNCE002269), https://usuarium.elte.hu/book/6909/view.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the Aquileian use, and 1508 follows Erhard Ratdolt's 1494 Augsburg edition without asserting direct typesetting descent.
+
+what each book declares its use to be:
+1494 declares Missale Aquileiense (NUK Ljubljana Ti II 13349); 1508 declares Missale iuxta ritum almae Aquileiensis ecclesiae (Braidense AB.XVIII.26 / CNCE002269 / USUARIUM 6909).
+
+why this is a distinct edition:
+1508 Venetian printing catalogued as Braidense CNCE002269 and USUARIUM 6909, fourteen years after Augsburg 1494 and nine years before Venice 1517.
+
+effect:
+No unit departure encoded in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale iuxta ritum almae Aquileiensis ecclesiae, Venice, 1508 (Braidense AB.XVIII.26)
+
+language:   la
+printed:    1508
+attests:    aquileiense-1508 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this catalogued 1508 Venetian printing.
+
+rights basis:
+A 1508 printing; catalogue attestation only.

@@ -1,0 +1,32 @@
+The Senj Glagolitic Missal is printed (Blaž Baromić)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1494-senjski-glagoljski-misal
+date:       1494-08-07 (day)
+kind:       printing
+line:       slavonico
+citation:   NSK 22254 (https://glagolitic.eu/?books=i&id=22254; 314 canvases); Senj: Blaž Baromić, Silvestar Bedričić & Gašpar Turčić, 7 August 1494.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books print the Roman Missal in Croatian Church Slavonic and Glagolitic script in chronological sequence.
+
+what each book declares its use to be:
+1483 declares 'Misal po zakonu rimskoga dvora'; 1494 Senj colophon (7 August 1494) identifies the Roman-rite Glagolitic missal printed by Blaž Baromić, Silvestar Bedričić, and Gašpar Turčić.
+
+why this is a distinct edition:
+Senj quarto completed 7 August 1494 (NSK 22254, 314 canvases), distinct in format, press, year, and setting from 1483.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

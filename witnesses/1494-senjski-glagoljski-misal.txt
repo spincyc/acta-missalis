@@ -1,0 +1,13 @@
+Senjski glagoljski misal, Senj: Blaž Baromić, Silvestar Bedričić & Gašpar Turčić, 7 August 1494 (NSK 22254)
+
+language:   cu
+printed:    1494
+attests:    slavonico-senj-1494 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+NSK 22254 (314 canvases) tracked as western:roman-adaptations-slavonic1494.
+
+rights basis:
+1494 incunable, public domain.

@@ -1,0 +1,40 @@
+A missal to the use of the church of Lyon is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1503-missale-lugdunense
+date:       1503-12-24 (day)
+kind:       printing
+line:       lugdunense
+citation:   See the witness record 1503-missale-lugdunense for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Chronological succession within the printed Lyon missal sequence; the 1503 colophon (BnF Rés. B-28974 f439) explicitly testifies to earlier Lyon printings it seeks to correct without naming them individually.
+
+what each book declares its use to be:
+1500 printing catalogued as 'Missale Lugdunense' (USUARIUM 7242); 1503 BnF Rés. B-28974 flyleaf f5 reads 'Missale ad usum ecclesie Lugduñ.' and colophon f439 dates Lyon, Janon Carcan, 24 December 1503.
+
+why this is a distinct edition:
+The 1503 printing, BnF Réserve B-28974, 452 image views.
+
+VERIFIED AT THE ITEM ON 2026-08-02, superseding this field's earlier statement
+that Gallica was unreachable and that this was the only station in the file
+resting on a repository the run could not reach. That is no longer true of any
+station here. The shelfmark, the extent, the title and the imprint were all read
+from the manifest and the page images, and the imprint from the book's own
+printed colophon: Lyon, Janon Carcan, 24 December 1503. The witness row
+1503-missale-lugdunense carries the transcription and the loci.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

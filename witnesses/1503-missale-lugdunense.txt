@@ -1,0 +1,13 @@
+Missale ad usum ecclesie Lugdunensis, 1503, BnF Res. B-28974
+
+language:   la
+printed:    1503
+attests:    lugdunense-1503 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing; its title declares the use of the church of Lyon, and its colophon repeats the declaration and dates the printing.
+
+rights basis:
+A 1503 printing, four centuries before any line this repository applies. Gallica's own OAI-PMH record for the item carries `<dc:rights xml:lang="fre">domaine public</dc:rights>` and `<dc:rights xml:lang="eng">public domain</dc:rights>` [verified 2026-08-02 at http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/bpt6k8708528k]. THAT STATEMENT IS ABOUT THE BOOK AND NOT ABOUT GALLICA'S IMAGE FILES; see `rights_shape_of_the_host` below.

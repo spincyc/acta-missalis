@@ -1,0 +1,13 @@
+San Lazzaro MS 669 (old 1178), Lviv Armenian composite service book (1636 base + post-1677 corrections)
+
+language:   Classical Armenian (xcl)
+printed:    Manuscript codex (1636 Lviv base; post-1677 corrections; unprinted)
+attests:    armenian-lviv-theatine-college-1664 (local-manuscript-reception-witness)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Kept as a manuscript witness rather than a printed station (act-histories.md section 11). Documents material Lviv reception of Rome 1677 Mass corrections and the Annunciation shift from April 7 to March 25.
+
+rights basis:
+Seventeenth-century manuscript codex; pre-1929 public domain (Mechitarist catalogue notice inspected).

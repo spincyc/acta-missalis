@@ -1,0 +1,20 @@
+Propaganda Fide establishes the Theatine Pontifical Armenian College in Lviv to reform local Armenian liturgy and clergy
+
+station:    promulgated
+instrument: Establishment of the Pontifical Armenian College in Lviv (1664) and Theatine liturgical reform mandate (1664–1681)
+authority:  S.C. de Propaganda Fide (Theatine Mission: Clemente Galano and Louis-Marie Pidou de Saint-Olon)
+date:       1664 (year)
+kind:       curial-mission-charter
+line:       armenian-lviv
+citation:   Biblioteka Nauki / MTAK / JSAS 27 (2020) scholarship on Clemente Galano (1664–1666) and Louis-Marie Pidou de Saint-Olon (1666–1681); linked manuscript witness: San Lazzaro MS 669 (1636 base with post-1677 corrections toward Rome 1677 and Annunciation shifted from April 7 to March 25).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `armenian-lviv` following `armenian-lviv-urban-viii-1635` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

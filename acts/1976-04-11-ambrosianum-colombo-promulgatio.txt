@@ -1,0 +1,20 @@
+Cardinal Colombo promulgates the reformed Ambrosian Missal
+
+station:    promulgated
+instrument: Archiepiscopal decree promulgating the reformed Missale Ambrosianum (effective 14 November 1976)
+authority:  Giovanni Cardinal Colombo, Archbishop of Milan
+date:       1976-04-11 (day)
+kind:       promulgation
+line:       ambrosianum
+citation:   Giovanni Cardinal Colombo, decree dated 11 April 1976 (obligatory from 14 November 1976), printed in Missale Ambrosianum (Milan, 1981), pp. V–VII / PDF 9–11 (https://archive.org/details/missale-ambrosianum-1981).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+Colombo's decree of Palm Sunday, 11 April 1976 (image-inspected in the 1981 Latin Missal, pp. V–VII / PDF 9–11), promulgates the 30 November 1974 reformed Missale Ambrosianum (Prot. 2347/74, ancestor via ambrosianum-preces-eucharisticae-1975) together with the 1 September 1975 Holy Thursday and Easter Vigil Eucharistic prayers (Prot. CD 191/75), making them obligatory from 14 November 1976.
+
+effect:
+Promulgates the reformed Missale Ambrosianum and its Institutio for Milan (and granted for certain Lugano parishes on 23 November 1976, Prot. CD 1422/76); no unit departures encoded in this slice.
+
+effect established: not established

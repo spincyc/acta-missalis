@@ -1,0 +1,13 @@
+Missale Cartusiani Ordinis, Lyon: Jean Pillehotte, 1627 (formerly catalogued as 1620)
+
+language:   la
+printed:    1627
+attests:    cartusiense-1620 (title-page-act)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+The title expressly identifies the ordinance of the General Chapter held in 1622 under Bruno d'Haffringues. Its imprint separately dates the printing to Lyon 1627. The stable witness and station IDs retain their former catalogue year for existing links.
+
+rights basis:
+Historical 1627 wording is public domain in the United States by publication date. The BSB digital artifact separately carries No Copyright - Non-Commercial Use Only 1.0; its canonical artifact manifest owns the exact digital-image conditions.

@@ -1,0 +1,20 @@
+The General Chapter orders a Carthusian missal, printed in Lyon in 1627
+
+station:    promulgated
+instrument: Ordinance of the General Chapter of 1622, attested on the title of the 1627 Missale Cartusiani Ordinis
+authority:  The General Chapter of 1622 under Bruno d'Haffringues, Prior of the Grande Chartreuse and General of the Order
+date:       1622 (year)
+kind:       printing-order
+line:       cartusiense
+citation:   Missale Cartusiani Ordinis (Lyon: Jean Pillehotte, 1627), BSB bsb10496380, title at canvas 7: ex ordinatione capituli generalis Anno Domini M.DC.XXII celebrati, under Bruno d'Haffringues; imprint M.DC.XXVII. Title image independently inspected by two reviewers on 2026-10-17. https://mdz-nbn-resolving.de/details:bsb10496380
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Optional continuity link: once cartusiense-capitulum-1602 (General Chapter mandate behind the 1603 Paris edition) is added, linking the 1622 General Chapter mandate via line-order joins the 1496–1602 and 1622–2018 segments without asserting direct textual copying.
+
+effect:
+The title documents an order to issue the book. No substantive textual change or inherited unit is inferred from that order.
+
+effect established: not established

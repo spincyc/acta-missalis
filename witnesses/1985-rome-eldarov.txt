@@ -1,0 +1,13 @@
+Служебник (Георги Елдъров, Rome 1985)
+
+language:   Bulgarian / Church Slavonic (bg, cu)
+printed:    1985
+attests:    bulgarian-eldarov-1985 (unstated)
+read from:  not-read
+rights:     holy-see-post-1929
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `bulgarian-eldarov-1985`.
+
+rights basis:
+Published 1985 in Rome/Vatican; post-1929 Holy See publication rights retained. No text carried in this slice.

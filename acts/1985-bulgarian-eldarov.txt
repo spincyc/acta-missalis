@@ -1,0 +1,29 @@
+Georgi Eldarov publishes Bulgarian Catholic Sluzhebnik in Rome (contents-verified witness)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1985-rome-eldarov
+date:       1985 (year)
+kind:       printing
+line:       byzantine-bulgarian
+citation:   Служебник (Георги Елдъров, Rome 1985), eastern-expansion-2026-11:bulgarian-eldarov-1985.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Full Bulgarian Catholic celebrant Sluzhebnik containing the three Byzantine liturgies, calendar, and Latin-associated propers.
+
+why this is a distinct edition:
+Rome 1985 Georgi Eldarov Sluzhebnik (eastern:byzantine-regional-bulgarian1985): distinct from the 1985 Bulgarian Orthodox Synodal Sluzhebnik.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

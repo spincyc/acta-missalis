@@ -1,0 +1,32 @@
+A 1556 pre-Tridentine Lyon missal is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1556-missale-lugdunense
+date:       1556 (year)
+kind:       printing
+line:       lugdunense
+citation:   USUARIUM Book 7253 (https://usuarium.elte.hu/book/7253/view); tracked as western:french-lyon-usuarium-7253.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the Use of Lyon in chronological print succession.
+
+what each book declares its use to be:
+1530 BnF Rés. B-27670 declares 'Missale secundum ritum ecclesiae Lugdunensis'; 1556 USUARIUM 7253 declares 'Missale iuxta ritum sancte Ecclesie Lugdunensis'.
+
+why this is a distinct edition:
+1556 pre-Tridentine Lyon printing catalogued in USUARIUM 7253 (western:french-lyon-usuarium-7253), distinct in year from 1530.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale iuxta ritum sancte Ecclesie Lugdunensis, Lyon, 1556 (USUARIUM 7253)
+
+language:   la
+printed:    1556
+attests:    lugdunense-1556 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Catalogued in USUARIUM Book 7253 (tracked as western:french-lyon-usuarium-7253).
+
+rights basis:
+1556 printing, public domain.

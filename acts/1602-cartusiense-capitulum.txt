@@ -1,0 +1,20 @@
+The General Chapter of 1602 orders the 1603 Paris Carthusian missal
+
+station:    promulgated
+instrument: Ordinance of the General Chapter of 1602, attested on the title of the 1603 Paris Missale Cartusiani Ordinis (Jamet Mettayer)
+authority:  The General Chapter of 1602 of the Carthusian Order
+date:       1602 (year)
+kind:       printing-order
+line:       cartusiense
+citation:   Waldemar Pałęcki, Roczniki Teologiczne 62/8 (2015), p. 115 n. 32 (https://ojs.tnkul.pl/index.php/rt/article/download/8689/8368), citing the title (General Chapter of 1602) and fol. 92v of Missale Cartusiani Ordinis (Paris: Jamet Mettayer, 1603).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Follows the 1560/1561 Pavia printing licence on the Carthusian line; precedes the 1622 General Chapter ordinance.
+
+effect:
+No unit departure installed in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale Cartusiani Ordinis, Paris: Jamet Mettayer, 1603
+
+language:   la
+printed:    1603
+attests:    cartusiense-capitulum-1602 (scholarly-cited-title-and-ordinary)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Cited by Waldemar Pałęcki (Roczniki Teologiczne 62/8, 2015, p. 115 n. 32) from fol. 92v and title invoking the General Chapter of 1602.
+
+rights basis:
+A seventeenth-century printing.

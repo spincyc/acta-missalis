@@ -1,0 +1,20 @@
+Benedict XVI elevates the Romanian Greek Catholic Church to a Major Archiepiscopate
+
+station:    promulgated
+instrument: Apostolic Constitution Ad totius Dominici gregis
+authority:  Pope Benedict XVI
+date:       2005-12-14 (day)
+kind:       apostolic-constitution
+line:       byzantine-romanian-blaj
+citation:   Pope Benedict XVI, Ad totius Dominici gregis, 14 December 2005, AAS 98 (2006), p. 107.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Elevates Blaj to Major Archiepiscopal status, directly prompting Circular 723 (9 May 2006) fixing new liturgical commemoration formulas.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,17 @@
+Missale Romanum, 1604
+
+language:   la
+printed:    1604
+attests:    cum-sanctissimum-1604 (item-identification)
+read from:  ocr-only
+rights:     public-domain
+artifact:   MissaleRomanum1604_djvu.txt, 63204 lines, 2025007 bytes
+
+why it attests that act:
+The Internet Archive item identifies itself as the Missal as revised under Clement VIII. Not checked against the title page.
+
+rights basis:
+Pre-1900 printing marked public domain at the Internet Archive.
+
+what was read:
+Two-column scan whose OCR interleaves the columns; Holy Week at roughly lines 23300-30100 is not in liturgical order in the text layer.

@@ -1,0 +1,20 @@
+National Synod of Sharfeh legislates Syriac Catholic Eucharistic discipline and feast calendar
+
+station:    promulgated
+instrument: Synodus Sciarfensis Syrorum (held 22 July-13 October 1888; printed Rome 1896)
+authority:  Patriarch Ignatius George V Shelhot and Apostolic Delegate Luigi Piavi
+date:       1888-10-13 (day)
+kind:       patriarchal-synod
+line:       west-syriac-catholic
+citation:   Synodus Sciarfensis Syrorum in Monte Libano celebrata anno 1888 (Rome, 1896); e-GEDSH 'Syriac Catholic Church' & 'Sharfeh'.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+National legislative synod of the Syriac Catholic Church governing liturgical books after the 1843 Roman print.
+
+effect:
+Regulates Eucharistic distribution (cochlear/intinction; laity not bound by divine law to both species), enumerates mandatory missa pro populo feasts, and places liturgical books under Propaganda Fide oversight.
+
+effect established: not established

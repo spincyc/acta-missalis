@@ -1,0 +1,29 @@
+Lviv 1905 Sluzhebnik codifies eight provisions for private celebration
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1905-lviv-sluzhebnik
+date:       1905 (year)
+kind:       printing
+line:       byzantine-ruthenian-ukrainian
+citation:   Služebnik (Lviv, 1905), eastern:byz-lviv-1905.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Galician Ruthenian Sluzhebnik codifying post-1891 Lviv Synod provisions later directly revised by the 1940–1942 Roman reform.
+
+why this is a distinct edition:
+Lviv 1905 Sluzhebnik (eastern:byz-lviv-1905; Canadian reprint p. 320 inspected): distinct Lviv Synod-era standard.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

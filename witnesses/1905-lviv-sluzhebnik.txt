@@ -1,0 +1,13 @@
+Služebnik (Lviv, 1905)
+
+language:   Church Slavonic (cu)
+printed:    1905
+attests:    ruthenian-lviv-1905 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `ruthenian-lviv-1905`.
+
+rights basis:
+Published 1905; pre-1929 United States public domain.

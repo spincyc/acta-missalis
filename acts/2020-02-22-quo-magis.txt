@@ -1,0 +1,21 @@
+Seven optional prefaces are approved for use with the 1962 Missal
+
+station:    promulgated
+instrument: Decree Quo magis (22 February 2020)
+authority:  Congregation for the Doctrine of the Faith, approved by Francis
+date:       2020-02-22 (day)
+kind:       liturgical-decree
+line:       usus-antiquior
+citation:   Congregation for the Doctrine of the Faith, Decree Quo magis, 22 February 2020 (effective 19 March 2020), vatican.va Latin HTML (inspected in roman.json roman-stages-source-2020-prefaces).
+instrument: cited-externally
+read from:  ocr-only
+edge:       act-states-it
+locus:      https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200222_decreto-quo-magis_la.html (inspected in roman.json).
+
+why this edge:
+Supplements the 1962 Missal under the Summorum Pontificum / Universae Ecclesiae regime prior to Traditionis custodes (2021).
+
+effect:
+Authorizes seven optional prefaces with usage rubrics for celebrations according to the 1962 Roman Missal.
+
+effect established: yes

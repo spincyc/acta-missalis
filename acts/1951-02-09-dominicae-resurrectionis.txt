@@ -1,0 +1,21 @@
+Pius XII permits the experimental restored Easter Vigil for one year
+
+station:    promulgated
+instrument: SRC Decree Dominicae Resurrectionis (9 February 1951)
+authority:  Pius XII, through the Sacred Congregation of Rites
+date:       1951-02-09 (day)
+kind:       reform
+line:       typica
+citation:   Sacred Congregation of Rites, Decree of 9 February 1951 and Ordo Sabbati sancti rubrics, in Acta Apostolicae Sedis 43 (1951), pp. 128-137 (inspected in roman.json roman-stages-source-aas-1951).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+locus:      AAS 43 (1951), pp. 128-137 (inspected in roman.json).
+
+why this edge:
+Modifies the Holy Saturday Vigil of the 1920 typical Roman Missal on a one-year optional experimental basis at the Ordinary's judgement.
+
+effect:
+Permits experimental nocturnal Easter Vigil celebration with published 1951 rubrics.
+
+effect established: yes

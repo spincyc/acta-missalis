@@ -1,0 +1,32 @@
+The first Rouen Sarum missal is printed (Martin Morin)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1492-missale-sarum-rothomagi
+date:       1492-10-12 (day)
+kind:       printing
+line:       sarum
+citation:   CERL ISTC im00721700 (https://data.cerl.org/istc/im00721700); Rouen: Martin Morin, 12 October 1492.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both editions declare the Use of Sarum; chronological succession from Paris 1487 to the first Rouen press printing without asserting copy-setting parentage.
+
+what each book declares its use to be:
+1487 ISTC im00719200 declares 'Missale ad usum Sarum'; 1492 ISTC im00721700 declares 'Missale ad usum Sarum' (Rouen: Martin Morin, 12 October 1492).
+
+why this is a distinct edition:
+Rouen printing of 12 October 1492 by Martin Morin (ISTC im00721700), distinct in city, printer, year, and setting from 1487 Paris and 1497 Rouen.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale ad usum Sarum, Rouen: Martin Morin, 12 October 1492 (ISTC im00721700)
+
+language:   la
+printed:    1492
+attests:    sarum-rothomagi-1492 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+CERL ISTC im00721700 verifies Rouen 12 October 1492 Martin Morin imprint.
+
+rights basis:
+1492 incunable, public domain.

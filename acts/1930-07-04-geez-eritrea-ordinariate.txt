@@ -1,0 +1,20 @@
+Pius XI erects the Ethiopic-rite Ordinariate of Eritrea
+
+station:    promulgated
+instrument: Erection of the Ordinariate of Eritrea for the Ethiopic Rite (4 July 1930)
+authority:  Pope Pius XI
+date:       1930-07-04 (day)
+kind:       papal-act
+line:       alexandrian-ethiopian-eritrean
+citation:   4 July 1930 erection of Ordinariatus Erythraeae under Ordinary Kidanè-Maryam Cassà (AAS 1930 lead; exact AAS page not yet raster-checked).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-asmara-approbation-1913` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,20 @@
+First Roman printed Syro-Malabar Qurbana and lectionary set
+
+station:    promulgated
+instrument: Superiorum permissu approval of Ordo Chaldaicus Missae Beatorum Apostolorum (Rome, 1774) and Rituum et Lectionum (1775)
+authority:  Sacra Congregatio de Propaganda Fide (under Pope Clement XIV)
+date:       1774 (year)
+kind:       congregation-approval
+line:       east-syriac-malabar
+citation:   Ordo Chaldaicus Missae Beatorum Apostolorum juxta ritum Ecclesiae Malabaricae (Rome: Propaganda Fide, 1774) & Rituum et Lectionum (1775); attested in Liturgical Catechesis §§ 21-25 & 1904 Pareparambil permission.
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Official Syro-Malabar retrospective and scholarship treat the 1774-1775 Rome Propaganda set as the printed codification of the post-Diamper Malabar liturgy.
+
+effect:
+Codifies the post-Diamper Malabar Apostles' Qurbana in print alongside Roman-aligned calendar and lectionary tables.
+
+effect established: not established

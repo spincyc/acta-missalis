@@ -1,0 +1,20 @@
+Catholicos-Patriarch John Peter XVIII prescribes the revised Armenian Catholic Patarag order from Pentecost 1994
+
+station:    promulgated
+instrument: Patriarchal decree prescribing the revised Armenian Catholic Patarag order effective from Pentecost 1994 (cited in Awetik‘ 1994, p. 365)
+authority:  Catholicos-Patriarch John Peter XVIII Kasparian
+date:       1994 (year)
+kind:       patriarchal-decree
+line:       armenian-catholic
+citation:   Movses Tonanian, Vatican News broadcast 54 (25 June 2021), https://www.vaticannews.va/hy/church/news/2021-06/hy-rubrica-liturgia-armena-54.html, citing Աւետիք (1994), p. 365.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `armenian-catholic` following `armenian-synod-rome-1911` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Rome prints the complementary Lyturgia Armena and Ministerium Missae with Armenian-form Creed and Nicene anathema
+
+language:   Classical Armenian / Latin (xcl, la)
+printed:    Rome: Propaganda Fide, 1677
+attests:    armenian-rome-lyturgia-1677 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Distinct two-part Roman set: Lyturgia Armena (20 pp.) + Ministerium Missae (30 pp., including Office and hymnal corrections), Biblioteca Angelica copy (Google ZYYB9ymm0iAC; Bibliography 1512–1800 entry 103).
+
+rights basis:
+Published 1677; pre-1929 United States public domain (Google Books ZYYB9ymm0iAC inspected).

@@ -1,0 +1,28 @@
+Rome prints the complementary Lyturgia Armena and Ministerium Missae with Armenian-form Creed and Nicene anathema
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1677-armenian-rome-liturgia
+date:       1677 (year)
+kind:       printing
+line:       armenian-catholic
+citation:   https://books.google.com/books?id=ZYYB9ymm0iAC; Voskanian et al. (1988), p. 79, entry 103.
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+Bounded Creed collation shows major structural divergence from 1642 (restoring the Nicene anathema), while whole-book descent from 1642 is unestablished; therefore kept as an honest root.
+
+why this is a distinct edition:
+Distinct two-part Roman set: Lyturgia Armena (20 pp.) + Ministerium Missae (30 pp., including Office and hymnal corrections), Biblioteca Angelica copy (Google ZYYB9ymm0iAC; Bibliography 1512–1800 entry 103).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

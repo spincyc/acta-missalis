@@ -1,0 +1,20 @@
+Pope Francis erects the Hungarian Greek Catholic Metropolitan Church sui iuris of Hajdúdorog
+
+station:    promulgated
+instrument: Apostolic Constitution In hac suprema (with De spiritali itinere)
+authority:  Pope Francis
+date:       2015-03-19 (day)
+kind:       apostolic-constitution
+line:       byzantine-hungarian-hajdudorog
+citation:   Pope Francis, In hac suprema, 19 March 2015, AAS 107 (2015), p. 505 (announced 20 March 2015).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Elevates Hajdúdorog to an autonomous Metropolitan Church sui iuris (with Miskolc and Nyíregyháza).
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

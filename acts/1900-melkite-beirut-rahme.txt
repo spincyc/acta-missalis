@@ -1,0 +1,32 @@
+Beirut Jesuit Press prints the Rahmé Arabic Liturgikon (1899 small; 1900 grand duodecimo)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1900-beirut-rahme
+date:       1900 (year)
+kind:       printing
+line:       byzantine-melkite
+citation:   Rahmé Arabic Liturgikon (Beirut: Jesuit Press, 1899–1900), eastern-expansion-2026-11:melkite-beirut-rahme-1900.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Standard early-20th-century Arabic Melkite Liturgikon preceding the 1956–1972 synodal reforms.
+
+what each book declares its use to be:
+Melkite Greek Catholic Arabic Byzantine Liturgy
+
+why this is a distinct edition:
+Beirut 1899/1900 Rahmé Arabic Liturgikon (eastern:byzantine-greek-beirut1900): distinct Beirut Jesuit Press edition.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

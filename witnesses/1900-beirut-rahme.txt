@@ -1,0 +1,13 @@
+Rahmé Arabic Liturgikon (Beirut: Jesuit Press, 1900)
+
+language:   Arabic / Greek (ar, grc)
+printed:    1900
+attests:    melkite-beirut-rahme-1900 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `melkite-beirut-rahme-1900`.
+
+rights basis:
+Published 1900; pre-1929 United States public domain.

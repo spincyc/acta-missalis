@@ -1,0 +1,29 @@
+Thomas Anshelm prints the re-emended Bursfelde Benedictine missal at Hagenau
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1518-missale-bursfeldense-hagenau
+date:       1518-01 (month)
+kind:       printing
+line:       monasticum
+citation:   VD16 M 5641 (Hagenau: Thomas Anshelm, January 1518), title, recognitor's letter, January calendar, Canon, and colophon inspected in bursfelde.json.
+instrument: none-claimed
+read from:  page-image
+edge:       book-states-it
+
+why this edge:
+The 1518 recognitor's letter (image 12, inspected in bursfelde.json) explicitly names Johannes Trithemius's earlier emendation of the Bursfelde missals in orthography and accents and states that this edition removes later copyist faults.
+
+why this is a distinct edition:
+Hagenau printing by Thomas Anshelm dated January 1518 (VD16 M 5641), distinct in city, press, year, and January golden-number column from the 1498 Speyer printing.
+
+effect:
+No unit departure installed in this act tree. Sampled Canon units and January feast entries agree with 1498 while golden numbers differ (bursfelde.json).
+
+effect established: not established

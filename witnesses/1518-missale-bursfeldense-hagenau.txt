@@ -1,0 +1,13 @@
+Missale denuo diligentissime castigatum et revisum Ordinis sancti Benedicti reformatorum nigrorum monachorum Bursfeldensium, Hagenau: Thomas Anshelm, January 1518 (VD16 M 5641)
+
+language:   la
+printed:    1518
+attests:    monasticum-bursfelde-1518 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Title (image 7), 1518 recognitor's letter naming Trithemius's earlier emendation (image 12), January calendar (image 13), Canon (images 319–320), and January 1518 colophon (image 559) inspected in bursfelde.json.
+
+rights basis:
+A sixteenth-century printing.

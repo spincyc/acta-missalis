@@ -1,0 +1,24 @@
+Clement XI orders seven 1662-1706 SRC rubric decrees printed in the Roman Missal
+
+station:    promulgated
+instrument: SRC Decree of 15/29 September 1714 appending 1662-1706 decrees to the Roman Missal
+authority:  Clement XI, through the Sacred Congregation of Rites (decreed 15 September 1714, approved 29 September 1714)
+date:       1714-09-29 (day)
+kind:       rubrical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, Decree of 15 September 1714, approved by Clement XI on 29 September 1714 (signed F. Card. de Abdua & N. M. Tedeschi), printed in the front matter of the 1889 Tournai Desclee Missale Romanum.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       line-order
+locus:      1889-missale-romanum-desclee OCR lines 502-612
+
+dateline as printed:
+Die 15. Septembris 1714 ... Die 29. Septembris ejusdem anni 1714.
+
+why this edge:
+Stands on the typica line following Urban VIII's 1634 constitution and modifies the Missal's General Rubrics appendix for the new Propaganda Fide printing.
+
+effect:
+Appends binding decrees on Requiem Masses, privileged altars, octaves of Corpus Christi and Nativity, and saints' relics after the General Rubrics.
+
+effect established: yes

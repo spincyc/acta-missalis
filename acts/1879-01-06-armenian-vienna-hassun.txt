@@ -1,0 +1,20 @@
+Patriarch Anton Petros IX Hassun issues the Vienna Khorhrdatetr for episcopal examination ahead of a national synod
+
+station:    promulgated
+instrument: Patriarchal Declaration (Յայտարարութիւն, Pera, 6 January 1879) prefixed to the Vienna Khorhrdatetr
+authority:  Catholicos-Patriarch Anton Petros IX Hassun
+date:       1879-01-06 (day)
+kind:       patriarchal-declaration
+line:       armenian-catholic
+citation:   https://arar.sci.am/dlibra/publication/292708/edition/268743, title PDF 5, Declaration PDF pp. 6–7 (dated Pera, 6 January 1879).
+instrument: cited-in-corpus
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Chronological and historical succession within line `armenian-catholic` following `armenian-cilicia-patriarchate-1742` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,21 @@
+SRC approves textual and rubrical corrections for Pustet's Missal
+
+station:    promulgated
+instrument: SRC Decree 3421 (25 May 1877, responses II, IV, VI)
+authority:  Pius IX, through the Sacred Congregation of Rites
+date:       1877-05-25 (day)
+kind:       rubrical-decree
+line:       typica
+citation:   Decreta authentica Congregationis Sacrorum Rituum, vol. III (Rome, 1900), p. 80, decree 3421 (25 May 1877), inspected in roman.json (roman-stages-source-1877).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+locus:      Decreta authentica Vol. III (1900), printed p. 80, decree 3421 responses II, IV, VI (inspected in roman.json).
+
+why this edge:
+Stands on the typica line enacting specific proper-text and Creed-rubric corrections for the Roman Missal.
+
+effect:
+Corrects the Seven Sorrows Secret pronoun and St. Boniface Epistle heading; makes Creed rubric explicit on 9 November.
+
+effect established: yes

@@ -1,0 +1,20 @@
+Benedict XVI elevates Prešov to the Slovak Greek Catholic Metropolitan Church sui iuris
+
+station:    promulgated
+instrument: Apostolic Constitution Spiritali emolumento
+authority:  Pope Benedict XVI
+date:       2008-01-30 (day)
+kind:       apostolic-constitution
+line:       byzantine-slovak
+citation:   Pope Benedict XVI, Spiritali emolumento, 30 January 2008, AAS 100 (2008), pp. 58–59.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Establishes autonomous Metropolitan governance for the Slovak Greek Catholic Church.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

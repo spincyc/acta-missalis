@@ -1,0 +1,29 @@
+Propaganda Fide prints Euchologion to mega (1873) opening the 1873–1902 Roman Greek series
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1873-rome-euchologion
+date:       1873 (year)
+kind:       printing
+line:       byzantine-roman-greek
+citation:   Εὐχολόγιον τὸ μέγα (Rome: Propaganda Fide, 1873), eastern:byz-greek-1873.
+instrument: none-claimed
+read from:  page-image
+edge:       book-states-it
+
+why this edge:
+Retains the 1754/1756 Roman-communion commemoration preliminaries and adds an explicit choir hymn rubric at the Marian intercession.
+
+why this is a distinct edition:
+Rome Propaganda Fide 1873 Euchologion to mega (Google Books m2TsEVn4SzcC; eastern:byz-greek-1873): distinct 19th-century resetting.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

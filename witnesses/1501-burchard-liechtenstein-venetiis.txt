@@ -1,0 +1,13 @@
+Johannes Burchard, Ordo Missae (shorter recension), printed in Missale Romanum, Venice: Peter Liechtenstein, 1501 (mediated via J. Wickham Legg, Tracts on the Mass, HBS 27, 1904)
+
+language:   la
+printed:    1501
+attests:    burchard-ordo-1501 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+The station IS the shorter Burchard Ordo Missae recension printed in Liechtenstein's 1501 Venice Roman Missal, inspected via Legg 1904 pp. xxvi-xxvii in roman.json (roman-stages-source-legg).
+
+rights basis:
+1501 printing and 1904 HBS critical edition; pre-1931 public domain.

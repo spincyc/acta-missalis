@@ -1,0 +1,33 @@
+Burchard's shorter Ordo Missae printed in Liechtenstein's Venice Roman Missal (1501)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1501-burchard-liechtenstein-venetiis
+date:       1501 (year)
+kind:       printed-ceremonial
+line:       romana-curia
+citation:   Johannes Burchard, Ordo Missae (Venice: Petrus Liechtenstein, 1501), collated in Tracts on the Mass, ed. J. Wickham Legg, Henry Bradshaw Society vol. 27 (London, 1904), pp. 121-178; inspected in src/sources/inventories/eucharistic-stages/roman.json.
+instrument: none-claimed
+read from:  page-image
+edge:       use-continuity
+locus:      Page-image reading of Legg's Henry Bradshaw Society vol. 27 critical edition (1904), pp. 121-178, collating Burchard's 1501 Venetian imprint.
+
+why this edge:
+Both printings declare the Roman curial use; use-continuity records chronological order within the curial printed stream without asserting typesetting descent.
+
+what each book declares its use to be:
+Roman curial use
+
+why this is a distinct edition:
+Distinct Venice 1501 printing by Peter Liechtenstein (separate from Lucantonio Giunta's Venice 1501 printing romanum-venetiis-1501) containing the shorter recension of papal master of ceremonies Johannes Burchard's Ordo Missae, identified in Legg 1904 pp. xxvi-xxvii.
+
+effect:
+No unit departure encoded in this slice; documents pre-Tridentine papal ceremonial codification.
+
+effect established: not established

@@ -1,0 +1,17 @@
+Missale ad usum insignis Ecclesiae Eboracensis, ed. W. G. Henderson, Surtees Society, Durham 1874
+
+language:   la
+printed:    1874
+attests:    eboracensis-1517 (critical-edition-of-the-use)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+A nineteenth-century critical edition of the York use, attached to the printed
+station as a witness rather than given a station of its own. A scholarly edition
+is not a state of the rite anyone celebrated; it is an instrument for reading
+one, and giving it a station would put an editor's reconstruction into a history
+of acts.
+
+rights basis:
+An 1874 printing; the Internet Archive item is marked NOT_IN_COPYRIGHT [verified].

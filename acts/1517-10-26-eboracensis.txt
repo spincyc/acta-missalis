@@ -1,0 +1,32 @@
+The third York missal is printed at Rouen (Pierre Olivier for Bernard & Jacques Cousin)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1517-missale-eboracensis
+date:       1517-10-26 (day)
+kind:       printing
+line:       eboracensis
+citation:   See the witness record 1517-missale-eboracensis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both Rouen printings come from Pierre Olivier's press and declare the Use of York; 1517 succeeds 1516 in Henderson's collation (STC 16221 to STC 16222).
+
+what each book declares its use to be:
+1516 print declares 'Missale ad usum celeberrime ecclesie Eboracensis'; 1517 print declares 'Missale ad usum celeberrime ecclesie Eboracensis' (Rouen: Pierre Olivier for Guillaume Bernard & Jacques Cousin, 26 October 1517, STC 16222).
+
+why this is a distinct edition:
+The 1517 printing, 415 images. The Surtees Society edition of 1874 attached beside it is a CRITICAL EDITION and hangs as a witness, not as a second station.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

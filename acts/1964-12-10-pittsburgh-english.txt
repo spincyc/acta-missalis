@@ -1,0 +1,20 @@
+Holy See approves first English translation of the Divine Liturgies for Pittsburgh and Passaic
+
+station:    promulgated
+instrument: Approval Rescript Prot. N. 380/62 (10 December 1964)
+authority:  Sacred Congregation for the Eastern Churches (for Pittsburgh and Passaic Eparchies)
+date:       1964-12-10 (day)
+kind:       dicastery-approval
+line:       byzantine-ruthenian-pittsburgh
+citation:   S. Congr. pro Ecclesia Orientali, Prot. N. 380/62, 10 December 1964; published 1965 (mci.archpitt.org/liturgy/Liturgikon.html).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Official MCI history states the 1964–1965 English Divine Liturgies were translated from the 1942 Rome Ruthenian Liturgikon.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

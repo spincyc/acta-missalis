@@ -1,4 +1,4 @@
-# eastern-liturgies: Kyivan–Ruthenian–Ukrainian Byzantine Catholic line
+# eastern-liturgies: Pittsburgh Byzantine Ruthenian Metropolia (English line)
 
 Part of the unified derived repository `spincyc/acta-missalis` (https://github.com/spincyc/acta-missalis).
 It is a replaceable build artifact generated from Triptych's tracked inventories
@@ -168,4 +168,4 @@ from the working tree."
 That ruling stands unchanged and is narrowed by nothing written here. This
 paragraph restates it, in its own terms, for the repository you are holding.
 
-From the 1595–1596 Union of Brest through Vilnius/Supraśl/Univ/Lviv printings, the 1720–1724 Synod of Zamość, the 1929 Rome Bishops' Conference, the 1940–1944 Roman Recensio Ruthena, the 2006 UGCC Ordo decree, and the 2024 UGCC Ukrainian Sluzhebnik.
+Forks from the 1942 Rome Recensio Ruthena Liturgikon at the 1964 Prot. 380/62 English approval, through the 1978 Levkulic pew book, to the 2007 promulgated Revised Divine Liturgies.

@@ -1,0 +1,13 @@
+Missale et Lectionarium iuxta ritum Sacri Ordinis Praedicatorum, editio typica, Rome: ad Sanctae Sabinae, 1985
+
+language:   la
+printed:    1985
+attests:    praedicatorum-proprium-1985 (title-mandate-and-promulgation-letter)
+read from:  page-image
+rights:     restricted
+
+why it attests that act:
+Title (PDF 1), Master Damian Byrne's printing mandate of 3 April 1985 (Prot. 50/85/310, PDF 2), CD decrees 671/76, 1590/77, 998/80 (PDF 3–6), and Master Vincent de Couesnongle's promulgation letter of 15 August 1983 (PDF 7–17) inspected in repository review.
+
+rights basis:
+1985 Order of Preachers typical edition; metadata and decree citations only, no liturgical text reproduced.

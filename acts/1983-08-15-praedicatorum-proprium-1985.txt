@@ -1,0 +1,20 @@
+The Master of the Order promulgates the postconciliar Dominican Proprium Missale et Lectionarium
+
+station:    promulgated
+instrument: Promulgation letter of 15 August 1983 (Rome, Santa Sabina) for Missale et Lectionarium O.P., editio typica (1985)
+authority:  Master Vincent de Couesnongle, Master of the Order of Preachers (with printing mandate of Master Damian Byrne, 3 April 1985, Prot. 50/85/310, and CDW decrees CD 671/76, 1590/77, 998/80)
+date:       1983-08-15 (day)
+kind:       promulgation
+line:       praedicatorum
+citation:   Missale et Lectionarium O.P., editio typica (Rome: ad Sanctae Sabinae, 1985; https://www.op.org/wp-content/uploads/2026/05/TL-01-Missale-et-Lectionarium-OP-1985.pdf), PDF pp. 1–17 inspected in repository review (orders-batch5-2026-10-22).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+The 15 August 1983 promulgation letter (nn. 3–5 and n. 5, printed pp. X–XI) explicitly recites the 1968 chapter and CDW Prot. n. 98/69 of 2 June 1969 as its juridical basis.
+
+effect:
+No unit departure installed in this slice. Promulgates the Order's proper Mass prayers, readings, calendar, and chants as a supplement to the postconciliar Roman Missal.
+
+effect established: not established

@@ -1,0 +1,16 @@
+Missale antique professionis Regularium ... de Monte Carmelo, ad normam et consuetudinem Hierosolymitane Ecclesie, Venice: apud Iuntas, 1574
+
+language:   la
+printed:    1574
+attests:    carmelitarum-venetiis-1574 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing, and its title carries the order's own account of
+its use: conformed TO THE NORM AND CUSTOM OF THE CHURCH OF JERUSALEM. The
+Holy Sepulchre attribution is the book's, printed in 1574, and not a modern
+scholarly gloss [verified at the Internet Archive metadata record].
+
+rights basis:
+A 1574 printing; CC public-domain mark, Biblioteca de la Universidad de Sevilla [verified].

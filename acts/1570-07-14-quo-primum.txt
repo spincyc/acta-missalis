@@ -1,0 +1,63 @@
+Quo primum promulgates the Missale Romanum
+
+station:    promulgated
+instrument: Apostolic constitution Quo primum tempore
+authority:  Pius V
+date:       1570-07-14 (day)
+kind:       promulgation
+line:       typica
+citation:   Pius V, Quo primum tempore, 14 July 1570, printed in the front matter of the witnesses below.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      pustet-1862 OCR lines 155-283; missale-romanum-later-composite-pre-1955-body OCR lines 80-230
+
+dateline as printed:
+Datum Romae apud S. Petrum, anno Incarnationis Dominicae millesimo quingentesimo, septuagesimo, pridie Idus Julii, Pontificatus nostri anno quinto.
+
+why this was formerly a root:
+Superseded on 2026-08-01 by the edge above. What it said:
+
+  The earliest act this tracer represents. It is not the beginning of the Roman
+  Mass and is not offered as one: what stands before it -- the pre-Tridentine
+  curial missal, the 1474 Milan printing, the diocesan uses out of which the
+  Tridentine commission worked -- is a live question this tracer takes no
+  position on and draws no edge into. A root here means "this record starts
+  here", not "nothing preceded it".
+
+Its parenthetical list is still right about the 1474 printing and the diocesan
+uses: this slice draws NO edge from any of them into Quo primum either, and the
+pre-Tridentine Roman printings it does carry stand on their own line and stop
+before 1570. What changed is only that the Tridentine mandate, which the bull
+itself cites, is now carried. The quotation supporting the new edge stands at
+pustet-1862 OCR lines 158-164, with OCR damage reproduced, including `(..umque`
+for `Cumque` and `Catecbismo` for `Catechismo`.
+
+why this edge:
+The bull recites the decree it is executing: among the other decrees of the
+Sacred Tridentine Council it fell to us to determine concerning the sacred
+books, the Catechism, the Missal and the Breviary, to be issued and emended.
+Read here in the base slice's own 1862 witness [corpus].
+
+why this row was amended:
+QUO PRIMUM IS NO LONGER A ROOT. The base slice drew it as one and said in terms
+that it took no position on what preceded it. This slice goes earlier, and the
+edge it draws is not a guess: the bull's own opening recites the Tridentine
+decree that committed the missal to the Pope. An act that says what it is
+executing has drawn its own edge.
+
+The base slice's root basis is kept, not deleted, and is printed as superseded.
+It was correct about its own corpus, and a record that quietly stops saying
+something it once said is a record a reader cannot check.
+
+quoted for the edge:
+(..umque
+inter  alia  Sacri  Tridentini  Concilii  decreta,  nobis  statuendum  esset  de
+sacris  libris,  Catechismo,  Missali,  et  Breviario  edendis,  atque  emendan-
+dis:  edito  jam,  Deo  ipso  annuente,  ad  populi  eruditionem  Catecbismo,
+et  ad  debitas  Deo  persolvendas  laudes  Breviario  castigato
+
+effect:
+Establishes the state this tracer treats as its base.
+
+effect established: yes

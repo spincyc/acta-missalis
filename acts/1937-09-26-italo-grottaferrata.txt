@@ -1,0 +1,20 @@
+Pius XI elevates Santa Maria di Grottaferrata to an Exarchic Territorial Abbey
+
+station:    promulgated
+instrument: Apostolic Constitution Pervetustum Cryptaeferratae Coenobium
+authority:  Pope Pius XI
+date:       1937-09-26 (day)
+kind:       apostolic-constitution
+line:       byzantine-italo-albanian
+citation:   Pope Pius XI, Pervetustum Cryptaeferratae Coenobium, 26 September 1937, AAS 30 (1938), pp. 183–186.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Establishes Grottaferrata as an autonomous Exarchic Abbey directly subject to the Holy See.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,20 @@
+Pope Francis erects the autonomous Eritrean Catholic Metropolitan Church sui iuris
+
+station:    promulgated
+instrument: Apostolic Constitution Multum fructum / Ecclesia Metropolitana Asmarensis (AAS 107 [2015], p. 246)
+authority:  Pope Francis
+date:       2015-01-19 (day)
+kind:       apostolic-constitution
+line:       alexandrian-ethiopian-eritrean
+citation:   https://www.vatican.va/content/francesco/la/apost_constitutions/documents/papa-francesco_costituzione-ap_20150119_ecclesia-metropolitana-asmarensis.html; AAS 107 (2015), p. 246.
+instrument: cited-in-corpus
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-quod-venerabiles-1961` (act-states-it; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

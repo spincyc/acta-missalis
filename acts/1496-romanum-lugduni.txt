@@ -1,0 +1,28 @@
+A Roman missal is printed at Lyon
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1496-missale-romanum-lugduni
+date:       1496 (year)
+kind:       printing
+line:       romana-curia
+citation:   See the witness record 1496-missale-romanum-lugduni for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The earliest printing on this line, and the record starts here. What the Roman use was before it -- the curial missal, the Milan printing of 1474 -- is not carried, and no edge is drawn into this station.
+
+why this is a distinct edition:
+The Lyon printing of Claude Gibolet, catalogued `[circa 1496-1497]`. It is a distinct edition and not a rescan: no other item in this file shares its printer, place or catalogue date.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

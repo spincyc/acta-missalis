@@ -1,0 +1,29 @@
+San Lazzaro Mekhitarists print an expanded 80-page Khorhrdatetr explicitly following Rome 1677
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1823-armenian-venice-mekhitarist
+date:       1823 (year)
+kind:       printing
+line:       armenian-catholic
+citation:   https://books.google.com/books?id=r7gzAAAAMAAJ, title p. 1, pp. 40–41, 69–80.
+instrument: none-claimed
+read from:  page-image
+edge:       book-states-it
+
+why this edge:
+Chronological and historical succession within line `armenian-catholic` following `armenian-rome-lyturgia-1677` (book-states-it; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+why this is a distinct edition:
+Distinct expanded San Lazzaro 1823 printing (80 pp., Michigan copy Google r7gzAAAAMAAJ) whose title page explicitly names Rome 1677 as exemplar while printing full Gospel bodies (John 1:1–14, John 21:15–22) and an Alleluia appendix.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

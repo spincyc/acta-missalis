@@ -1,0 +1,13 @@
+San Lazzaro Mekhitarists print an expanded 80-page Khorhrdatetr explicitly following Rome 1677
+
+language:   Classical Armenian (xcl)
+printed:    Venice: San Lazzaro Mekhitarist Press, 1823
+attests:    armenian-venice-1823 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Distinct expanded San Lazzaro 1823 printing (80 pp., Michigan copy Google r7gzAAAAMAAJ) whose title page explicitly names Rome 1677 as exemplar while printing full Gospel bodies (John 1:1–14, John 21:15–22) and an Alleluia appendix.
+
+rights basis:
+Published 1823; pre-1929 United States public domain (Google Books r7gzAAAAMAAJ inspected).

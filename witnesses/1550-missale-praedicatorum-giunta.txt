@@ -1,0 +1,13 @@
+Missale ad vsum fratrum Praedicatorum Sancti Dominici, Venice: heirs of Lucantonio Giunta, 1550
+
+language:   la
+printed:    1550
+attests:    praedicatorum-venetiis-1550 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+The station is this printing. Its title declares both the use and a revision: `nouissime summa diligentia reuisum, & multis purgatum erroribus`.
+
+rights basis:
+A 1550 printing; CC public-domain mark, National Library of Naples [verified].

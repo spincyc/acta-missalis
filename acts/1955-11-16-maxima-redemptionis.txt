@@ -1,0 +1,30 @@
+Maxima redemptionis restores the order of Holy Week
+
+station:    promulgated
+instrument: Decree Maxima redemptionis nostrae mysteria
+authority:  Pius XII, through the Sacred Congregation of Rites
+date:       1955-11-16 (day)
+kind:       reform
+line:       typica
+citation:   Sacred Congregation of Rites, Maxima redemptionis nostrae mysteria, 16 November 1955, in Acta Apostolicae Sedis 47 (1955), with the accompanying Instruction.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       line-order
+locus:      aas-47-1955 OCR lines 51723-51945 (decree) and 51946-52847 (instruction)
+
+why this edge:
+The state the decree reformed is the one the 1920 typical edition carried; that
+is the book in use when it was issued, and the departures below are measured
+against it. The decree is not a revision of a printing but of the rite the
+printings held.
+
+effect:
+The largest set of departures in this slice: see the departures keyed to this act.
+
+on that effect:
+The individual departures below are separately marked. That the decree restored
+the Holy Week order is not in question; which units it touched, in what way, is
+read here from witnesses on either side of it and not from the decree's own text,
+except where a departure quotes the decree.
+
+effect established: yes

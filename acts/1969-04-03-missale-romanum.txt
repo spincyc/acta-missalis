@@ -1,0 +1,49 @@
+Paul VI promulgates the Missal restored by decree of the Council
+
+station:    promulgated
+instrument: Apostolic constitution Missale Romanum
+authority:  Paul VI
+date:       1969-04-03 (day)
+kind:       promulgation
+line:       typica
+citation:   Paul VI, Missale Romanum, 3 April 1969, printed in the front matter of the 1970 typical edition; registered in this repository as work.paul-vi.missale-romanum-constitutio.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      1970-missale-romanum-typica OCR lines 136-397
+
+dateline as printed:
+Datum Romz, apud S. Petrum, die 111 mensis aprilis, in Cena Domini N. I. C., anno MCMLXIX, Pontificatus Nostri sexto. PAULUS PP. VI
+
+why this edge:
+The constitution's own title states the descent: the Roman Missal restored BY
+DECREE OF THE SECOND VATICAN ECUMENICAL COUNCIL is promulgated. Its opening
+sentence then recites the other end of the line as well -- the Missal
+promulgated by our predecessor St Pius V in the year 1570 by decree of the
+Council of Trent -- with a footnote citing Quo primum by title and by day.
+
+quoted for the edge:
+CONSTITUTIO  APOSTOLICA
+QUA  MISSALE  ROMANUM
+EX  DECRETO  CONCILII  CECUMENICI  VATICANI  II
+INSTAURATUM  PROMULGATUR
+[...]
+MISSALE  ROMANUM,  ex  decreto  Concilii  Tridentini  a  De-
+cessore  Nostro  S.  Pio  V  anno  MDLXX  prumulgatum,  nemo
+non  suscipit  in  multis  iisque  mirificis  utilitatis  fructibus
+esse  numerandum
+[...]
+1  Const.  Apost.  Quo  primum,  die  14  iulii  1570  data.
+
+effect:
+Promulgates the restored Missal and approves its texts. No departure is attached to this station; see the note.
+
+on that effect:
+A DELIBERATE PLACEMENT, and the kind of decision this apparatus exists to make
+visible. The constitution approves the texts; the decree of 1970 declares the
+BOOK typical, and the book is what this file could read. Every departure below
+is measured between the 1962 witness and the 1970 typical edition, so every
+departure is attached to the act that put that book out. Attaching them here
+instead would attach a measurement to an instrument nobody measured against.
+
+effect established: yes

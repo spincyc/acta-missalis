@@ -1,0 +1,21 @@
+SRC issues clarifications for simple celebrations of the restored Sacred Triduum
+
+station:    promulgated
+instrument: SRC Declaratio circa functiones 'tridui sacri' secundum Ordinem hebdomadae sanctae instauratum (15 March 1956)
+authority:  Pius XII, through the Sacred Congregation of Rites
+date:       1956-03-15 (day)
+kind:       rubrical-decree
+line:       typica
+citation:   Sacred Congregation of Rites, Declaratio of 15 March 1956, in Acta Apostolicae Sedis 48 (1956), pp. 153-154 (registered edition 1956-acta-aas-048; incorporated by AAS 49 [1957] pp. 91-95).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+locus:      AAS 48 (1956), pp. 153-154 (cross-verified via inspected AAS 49 [1957] pp. 91-95).
+
+why this edge:
+Directly clarifies operational doubts on the restored Holy Week promulgated by Maxima redemptionis (16 November 1955) ten days before its 25 March 1956 effective date.
+
+effect:
+Clarifies rubrics for celebrations of the Sacred Triduum without sacred ministers.
+
+effect established: yes

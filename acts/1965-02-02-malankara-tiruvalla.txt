@@ -1,0 +1,20 @@
+Tiruvalla 1965 Syro-Malankara Qurbana book imprimatur
+
+station:    promulgated
+instrument: Imprimatur of 2 February 1965 in Tiruvalla Qurbana book (1965)
+authority:  Eparchy of Tiruvalla
+date:       1965-02-02 (day)
+kind:       episcopal-imprimatur
+line:       west-syriac-malankara
+citation:   Tiruvalla 1965 Qurbana book scan (archive.malankaralibrary.com; eastern:syriac-malankara-mal-tiruvalla-1965).
+instrument: cited-externally
+read from:  not-read
+edge:       book-states-it
+
+why this edge:
+Directly documented witness-succession from Tiruvalla 1960 in eastern-expansion-2026-11.json.
+
+effect:
+Reissues the Tiruvalla Qurbana text under a fresh episcopal imprimatur.
+
+effect established: not established

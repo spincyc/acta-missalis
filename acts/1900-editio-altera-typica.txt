@@ -1,0 +1,26 @@
+Second Leonine typical edition of 1900 serves as the direct baseline for 1920
+
+station:    promulgated
+instrument: Missale Romanum editio altera typica of 1900 (standalone approbation decree unlocated; directly cited by 1920 decree)
+authority:  Leo XIII, through the Sacred Congregation of Rites
+date:       1900 (year)
+kind:       promulgation
+line:       typica
+citation:   Cited in Decretum de editione typica Missalis Romani (25 July 1920), AAS 12 (1920), p. 449: 'ex altera typica anni 1900 deprompta'.
+instrument: not-found
+read from:  not-read
+edge:       line-order
+
+why this edge:
+The 25 July 1920 Vatican approbation decree (AAS 12 [1920] p. 449) explicitly names this edition 'altera typica anni 1900'—the second typical edition following 1884—and states that the 1920 Missal was drawn directly from it. Adding this station resolves the sole via_unrepresented hole on editio-typica-1920.
+
+on the missing instrument:
+The edition's existence, year (1900), and status as 'altera typica' are directly verified in AAS 12 (1920) p. 449, but its own 1900 approbation instrument and original folio have not been located. Date kept year-only ('1900').
+
+what was searched, and where not-found stops:
+Searched on 2026-12-08: tracked ASS 32 (1899-1900), tracked ASS 33 (1900-1901), tracked ASS 34 (1901-1902), tracked AAS 12 (1920) pp. 448-449, missal-acquisition-audit-v1.toml, and live web queries across archive.org, Decreta authentica, and vatican.va. NOT searched: physical 1900 Ratisbon Pustet folio holdings in European libraries.
+
+effect:
+Closes the via_unrepresented gap between 1634/1884 and 1920; no unit departure encoded yet.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Missale ad usum Sarum, Paris: Guillaume Maynyal for William Caxton, 4 December 1487 (ISTC im00719200 / STC 16164)
+
+language:   la
+printed:    1487
+attests:    sarum-parisiis-1487 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+CERL ISTC im00719200 verifies imprint, date (4 December 1487), printer (Maynyal), publisher (Caxton), and Lyme Park copy.
+
+rights basis:
+1487 incunable, public domain.

@@ -1,0 +1,28 @@
+The Sarum missal editio princeps is printed at Paris (Maynyal for Caxton)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1487-missale-sarum-parisiis
+date:       1487-12-04 (day)
+kind:       printing
+line:       sarum
+citation:   CERL ISTC im00719200 (https://data.cerl.org/istc/im00719200), STC 16164; Paris: Guillaume Maynyal for William Caxton, 4 December 1487.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed edition of the Use of Sarum (ISTC im00719200 / STC 16164), printed at Paris by Guillaume Maynyal for William Caxton on 4 December 1487; pre-print Sarum manuscripts are modeled in eucharistic-stages/latin-uses.json rather than as printed act stations.
+
+why this is a distinct edition:
+Paris folio completed 4 December 1487 by Guillaume Maynyal for William Caxton (ISTC im00719200, STC 16164; Lyme Park copy; first book with Caxton's W.C. device), distinct in date, place, printer, and setting from all subsequent Rouen and Paris printings.
+
+effect:
+No departure read in this slice; establishes the printed root of the Sarum line.
+
+effect established: not established

@@ -1,0 +1,29 @@
+Propaganda Fide prints the Greek–Arabic Melkite Liturgikon in Rome
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1839-rome-melkite
+date:       1839 (year)
+kind:       printing
+line:       byzantine-melkite
+citation:   Propaganda Fide Greek–Arabic Liturgikon (Rome, 1839), Nassif 2022 (books.openedition.org/efr/46083).
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Roman Propaganda bilingual Greek–Arabic Liturgikon produced for Melkite Catholic use (later reprinted Vienna 1862).
+
+why this is a distinct edition:
+Rome 1839 Propaganda Fide Greek–Arabic Liturgikon (eastern:byzantine-greek-rome1839): distinct bilingual Roman imprint.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

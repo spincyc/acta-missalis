@@ -1,0 +1,13 @@
+Propaganda Fide Greek–Arabic Liturgikon (Rome, 1839)
+
+language:   Arabic / Greek (ar, grc)
+printed:    1839
+attests:    melkite-rome-1839 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `melkite-rome-1839`.
+
+rights basis:
+Published 1839; pre-1929 United States public domain.

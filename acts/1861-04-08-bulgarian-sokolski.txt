@@ -1,0 +1,19 @@
+Pius IX consecrates Joseph Sokolski first Archbishop and Apostolic Vicar for Bulgarian Byzantine Catholics
+
+station:    promulgated
+instrument: Episcopal consecration and appointment of Archbishop Joseph Sokolski as Apostolic Vicar
+authority:  Pope Pius IX
+date:       1861-04-08 (day)
+kind:       papal-consecration-appointment
+line:       byzantine-bulgarian
+citation:   8 April 1861 papal consecration following the December 1860 Constantinople Union Act.
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Foundational canonical act of the Bulgarian Greek Catholic Church; earlier Church Slavonic parish printings remain unlocated.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,20 @@
+Czechoslovakia legally restores the Greek Catholic Church after the 1950 Communist suppression
+
+station:    promulgated
+instrument: Government Resolutions No. 70/1968 and 205/1968 (13 June 1968)
+authority:  Government of Czechoslovakia
+date:       1968-06-13 (day)
+kind:       civil-rehabilitation-act
+line:       byzantine-slovak
+citation:   Czechoslovak Government Resolution of 13 June 1968 re-legalizing the Greek Catholic Church.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Enables open liturgical worship and the launch of printed Slovak-language Byzantine altar editions.
+
+effect:
+Civil state rehabilitation act (Czechoslovak Government Decree No. 70/1968, 13 June 1968) restoring legal status of the Greek Catholic Church in Czechoslovakia after the 1950 Communist suppression; promulgates no liturgical text or rubrical revision.
+
+effect established: not established

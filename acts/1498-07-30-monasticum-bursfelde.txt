@@ -1,0 +1,28 @@
+Peter Drach prints the Bursfelde Benedictine observance missal at Speyer
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1498-missale-bursfeldense-spirae
+date:       1498-07-30 (day)
+kind:       printing
+line:       monasticum
+citation:   BSB 2 Inc.c.a. 3665 s and USUARIUM 220 (https://usuarium.elte.hu/book/220/view), inspected in bursfelde.json.
+instrument: none-claimed
+read from:  page-image
+
+why this is a root:
+Earliest directly inspected Bursfelde observance missal (BSB 2 Inc.c.a. 3665 s; Trithemius 1497 orthographic preface). Left as a root because no General Chapter promulgation act is inspected and textual descent from 1481 Bamberg is unproved.
+
+why this is a distinct edition:
+Speyer printing by Peter Drach (BSB 2 Inc.c.a. 3665 s; USUARIUM 220), distinct in city, press, year, and explicit Bursfelde temporal heading from 1481 Bamberg and 1518 Hagenau.
+
+effect:
+No departure installed in this act tree. Bounded Te igitur, Memento, Advent opening, and January calendar inspected in bursfelde.json.
+
+effect established: not established

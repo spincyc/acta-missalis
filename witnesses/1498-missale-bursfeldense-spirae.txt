@@ -1,0 +1,13 @@
+Missale Ordinis Sancti Benedicti (Bursfelde observance), Speyer: Peter Drach, 1498 (BSB 2 Inc.c.a. 3665 s)
+
+language:   la
+printed:    1498
+attests:    monasticum-bursfelde-1498 (the-printing-itself)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+BSB 2 Inc.c.a. 3665 s (USUARIUM 220) title, Trithemius 1497 orthographic letter (image 6), January calendar (image 7), temporal opening (image 19), and Te igitur/Memento (images 331–332) inspected in bursfelde.json.
+
+rights basis:
+A fifteenth-century printing.

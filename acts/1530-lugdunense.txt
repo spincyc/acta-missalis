@@ -1,0 +1,32 @@
+A 1530 Lyon missal is printed (BnF Rés. B-27670)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1530-missale-lugdunense
+date:       1530 (year)
+kind:       printing
+line:       lugdunense
+citation:   BnF Rés. B-27670 (https://gallica.bnf.fr/ark:/12148/bpt6k8708345d; 430 canvases); USUARIUM Book 7116 (https://usuarium.elte.hu/book/7116/view).
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both BnF Réserve printings declare the liturgy of the Church of Lyon in chronological sequence.
+
+what each book declares its use to be:
+1503 BnF Rés. B-28974 declares 'Missale ad usum ecclesie Lugduñ.'; 1530 BnF Rés. B-27670 declares 'Missale secundum ritum ecclesiae Lugdunensis novissime impressum'.
+
+why this is a distinct edition:
+1530 printing preserved at BnF Rés. B-27670 (430 canvases in Gallica IIIF manifest), distinct in year and extent from 1503 (452 canvases) and 1556.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

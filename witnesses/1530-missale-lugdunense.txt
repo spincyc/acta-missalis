@@ -1,0 +1,13 @@
+Missale secundum ritum ecclesiae Lugdunensis novissime impressum, Lyon, 1530 (BnF Rés. B-27670)
+
+language:   la
+printed:    1530
+attests:    lugdunense-1530 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Gallica manifest and OAI metadata verified for BnF Rés. B-27670 (430 canvases).
+
+rights basis:
+1530 printing, public domain.

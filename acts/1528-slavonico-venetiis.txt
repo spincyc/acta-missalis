@@ -1,0 +1,32 @@
+Pavao Modrušanin's Glagolitic Missal is printed at Venice (Bindoni & Pasini)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1528-misal-pavla-modrusanina
+date:       1528 (year)
+kind:       printing
+line:       slavonico
+citation:   NSK 15228 (https://glagolitic.eu/?books=i&id=15228; 460 canvases); Venice: Francesco Bindoni & Maffeo Pasini, 1528.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both printings present the Croatian Church Slavonic Glagolitic Roman Missal in chronological sequence.
+
+what each book declares its use to be:
+1494 Senj prints the Glagolitic Roman Missal; 1528 Venice edition edited by Pavao Modrušanin prints the Glagolitic Roman Missal (Bindoni & Pasini, NSK 15228).
+
+why this is a distinct edition:
+Venice 1528 edition by Francesco Bindoni and Maffeo Pasini (NSK 15228, 460 canvases), distinct in place, printers, editor, and year from 1494 and 1531.
+
+effect:
+No departure read in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Misal Pavla Modrušanina, Venice: Francesco Bindoni & Maffeo Pasini, 1528 (NSK 15228)
+
+language:   cu
+printed:    1528
+attests:    slavonico-venetiis-1528 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+NSK 15228 (460 canvases) tracked as western:roman-adaptations-slavonic1528.
+
+rights basis:
+1528 printing, public domain.

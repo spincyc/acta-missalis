@@ -1,0 +1,20 @@
+First printed Syriac Catholic Missale Syriacum with seven named anaphoras
+
+station:    promulgated
+instrument: Patriarchal attestation of 31 August 1840 printed in Missale Syriacum (Rome: Propaganda Fide, 1843)
+authority:  Patriarch Ignatius Peter VII Jarweh (with Roman imprimaturs by Dominicus Buttaoni and Joseph Canali)
+date:       1840-08-31 (day)
+kind:       patriarchal-attestation
+line:       west-syriac-catholic
+citation:   Missale Syriacum juxta ritum Ecclesiae Antiochenae Syrorum, Rome: Propaganda Fide, 1843, PDF 10 & PDF 272 (inspected in west-syriac.json).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+First printed altar missal of the permanent Syriac Catholic patriarchal line established in 1783.
+
+effect:
+Establishes the first printed Syriac Catholic altar missal with seven anaphoras (James, Peter, John Chrysostom, Xystus, Matthew the Shepherd, Basil, John Evangelist) and Presanctified compilation.
+
+effect established: not established

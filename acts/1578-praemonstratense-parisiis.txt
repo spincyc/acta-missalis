@@ -1,0 +1,35 @@
+The Premonstratensian missal is printed at Paris again
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1578-missale-praemonstratense-parisiis
+date:       1578 (year)
+kind:       printing
+line:       praemonstratense
+citation:   See the witness record 1578-missale-praemonstratense-parisiis for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the same use, and this is their order. The edge asserts that
+and nothing else: it does not claim the later printing was set from the earlier,
+and no colophon read here says so.
+
+what each book declares its use to be:
+Read from the two books' catalogued titles at the metadata records fetched here
+[verified]. Each names its use; neither names the other.
+
+why this is a distinct edition:
+The Paris printing of 1578, 604 canvases, shelfmark Res/2 Liturg. 235. Distinct in year, extent and shelfmark from the 1530.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

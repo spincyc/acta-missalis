@@ -1,0 +1,29 @@
+Catholic mission press at Keren prints the fourteen-anaphora Ge’ez missal
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1890-geez-keren-missal
+date:       1890 (year)
+kind:       printing
+line:       alexandrian-ethiopian-eritrean
+citation:   Abba Uqbagaber Woldeghiorghis (2009), http://www.eparchyofkeren.com/topics/Catholic%20Mass%20Book.pdf, pp. 4–5; NCE 'Ethiopian (Ge'ez) Catholic Church'.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-propaganda-permissions-1847` (attributed; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+why this is a distinct edition:
+First Catholic printed Ge’ez missal in Eritrea/Abyssinia (Keren press, 1890, 14 anaphoras, Coulbeaux / July 1889 commission). Original book and any formal approval act remain unacquired.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Catholic mission press at Keren prints the fourteen-anaphora Ge’ez missal
+
+language:   Ge'ez (gez)
+printed:    Keren: Lazarist Mission Press, 1890
+attests:    geez-keren-missal-1890 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+First Catholic printed Ge’ez missal in Eritrea/Abyssinia (Keren press, 1890, 14 anaphoras, Coulbeaux / July 1889 commission). Original book and any formal approval act remain unacquired.
+
+rights basis:
+Published 1890; pre-1929 United States public domain.

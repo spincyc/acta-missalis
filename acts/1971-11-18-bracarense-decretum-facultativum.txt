@@ -1,0 +1,20 @@
+Rome preserves the 1924 Braga Missal intact and makes the Rite of Braga optional
+
+station:    promulgated
+instrument: Decree on the Rite of Braga (Prot. n. 1857/71)
+authority:  Paul VI, through the Sacred Congregation for Divine Worship
+date:       1971-11-18 (day)
+kind:       decree
+line:       bracarense
+citation:   Sacred Congregation for Divine Worship, Decree Prot. n. 1857/71, 18 November 1971, reported in Notitiae 8 (1972), no. 73, pp. 145–150, esp. 149–150 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-073-1972.pdf).
+instrument: cited-externally
+read from:  page-image
+edge:       act-states-it
+
+why this edge:
+The 18 November 1971 decree (Prot. 1857/71, reported in Notitiae 8 [1972], pp. 145–150) expressly preserves the traditional Braga Ordo Missae of the 1924 Pius XI typical Missale Bracarense, declines a proposed new Ordo, forbids hybridization, and makes the rite facultative alongside the revised Roman Missal.
+
+effect:
+Preserves the 1924 Braga Ordo unchanged while shifting use from mandatory to facultative and permitting adoption of the revised Roman Rite; no textual departures encoded in this slice.
+
+effect established: not established

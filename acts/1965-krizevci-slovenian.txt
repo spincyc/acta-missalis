@@ -1,0 +1,32 @@
+Trieste–Rome 1965 Slovenian Božja liturgija of Chrysostom and Basil
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1965-trieste-slovenian
+date:       1965 (year)
+kind:       printing
+line:       byzantine-croatia-serbia
+citation:   Božja liturgija sv. Janeza Zlatoustega in sv. Vasilija Velikega (Trieste and Rome, 1965), Bogataj 2022.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Expands Slovenian Byzantine translation to full Chrysostom and Basil with rubrics and propers.
+
+what each book declares its use to be:
+Križevci Byzantine-Slavic Slovenian translation
+
+why this is a distinct edition:
+Trieste and Rome 1965 (Markuža, Koren, Janežič; eastern:byzantine-regional-slovenian1965): distinct bilingual-era Slovenian book.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Božja liturgija sv. Janeza Zlatoustega in sv. Vasilija Velikega (Trieste and Rome, 1965)
+
+language:   Slovenian (sl)
+printed:    1965
+attests:    krizevci-slovenian-1965 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `krizevci-slovenian-1965`.
+
+rights basis:
+Published 1965; modern ecclesiastical liturgical copyright retained. No text carried in this slice.

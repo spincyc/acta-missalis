@@ -1,0 +1,32 @@
+The Carthusian missal is printed at Lyon by Simon Bevilacqua
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1517-missale-carthusiensium-lugduni
+date:       1517 (year)
+kind:       printing
+line:       cartusiense
+citation:   Carthusian liturgical bibliography and Archdale A. King (1955, https://archive.org/details/liturgiesofrelig00king); repository candidate western:carthusian-1517-lyon.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both early printings declare the Carthusian Order use and stand in this chronological order; no textual descent from 1496 to 1517 is claimed.
+
+what each book declares its use to be:
+1496 Speyer BSB bsb00030081 catalogued as Missale Cartusiense; 1517 Lyon Simon Bevilacqua attested as Missale secundum ordinem Carthusiensium.
+
+why this is a distinct edition:
+1517 Lyon printing by Simon Bevilacqua, distinct in city, press, and year from the [1496] Speyer Drach incunable and the 1561 Pavia Charterhouse printing.
+
+effect:
+No unit departure in this slice.
+
+effect established: not established

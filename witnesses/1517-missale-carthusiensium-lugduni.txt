@@ -1,0 +1,13 @@
+Missale secundum ordinem Carthusiensium, Lyon: Simon Bevilacqua, 1517
+
+language:   la
+printed:    1517
+attests:    cartusiense-lugduni-1517 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Early sixteenth-century Lyon printing by Simon Bevilacqua attested in Carthusian liturgical bibliography and repository inventory western:carthusian-1517-lyon.
+
+rights basis:
+A sixteenth-century printing.

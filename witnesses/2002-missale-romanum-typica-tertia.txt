@@ -1,0 +1,23 @@
+Missale Romanum, editio typica tertia, Typis Vaticanis, 2002
+
+language:   la
+printed:    2002
+attests:    de-editione-typica-tertia-2000 (decree-printed-in-book)
+read from:  ocr-only
+rights:     holy-see-post-1929
+artifact:   latin_missal2002.txt, 34,571 lines
+
+why it attests that act:
+The book prints the decree that declared it typical, and above it the two
+decrees of its predecessors, so it attests four acts of this line at once: the
+1970 decree, the 1975 second edition, the 2000 third edition, and -- on its
+printing-history leaf -- the existence of the 1971 emended reprint.
+
+rights basis:
+Read at the bytes on the leaf after the title page: `" Copyright " apud
+Administrationem Patrimonii Sedis Apostolicae in Civitate Vaticana / Venditio
+operis fit cura Librariae Editricis Vaticanae`. The holder of record is APSA,
+with Libreria Editrice Vaticana as sales agent, which is the book's own claim
+and better evidence than any inference about practice. Registered in this
+repository as edition.catholic-church.missale-romanum.vatican-typica-tertia-2002,
+storage restricted.

@@ -1,0 +1,36 @@
+The third typical edition is declared typical
+
+station:    promulgated
+instrument: Decretum de editione typica tertia, Prot. N. 143/00/L
+authority:  Congregation for Divine Worship and the Discipline of the Sacraments; approved by John Paul II on 10 April 2000
+date:       2000-04-20 (day)
+kind:       promulgation
+line:       typica
+citation:   Congregation for Divine Worship and the Discipline of the Sacraments, Decretum de editione typica tertia, Prot. N. 143/00/L, 20 April 2000, printed in the front matter of the 2002 typical edition; registered as work.holy-see.decretum-de-editione-typica-tertia-missalis-romani-2000.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       act-states-it
+locus:      2002-missale-romanum-typica-tertia lines 80-120
+
+why this edge:
+The decree stands third in the sequence the same book prints, and its own text
+gives the reason for a new edition: at the beginning of the third millennium it
+seemed good to prepare a new edition of the Roman Missal which should take in
+the more recent documents of the Apostolic See and above all the new Code of
+Canon Law. The printing-history leaf, read here, orders the three editions and
+the reprint.
+
+effect:
+No departure in this slice; the changes the decree names lie outside it.
+
+on that effect:
+The decree lists what it changed, read here: variations in the Institutio
+generalis, a wholly new chapter IX, added formularies for celebrations newly
+inserted in the General Roman Calendar, new Mass formularies in the Common of
+the Blessed Virgin Mary, an oration over the people for each day of Lent
+restored according to ancient liturgical custom, and the Eucharistic Prayer for
+Reconciliation and the one for various needs placed in an appendix to the Order
+of Mass. None of those is in this slice, whose Ordinary units are the ones the
+1970 edition dropped, kept or replaced.
+
+effect established: not established

@@ -1,0 +1,33 @@
+Divino afflatu orders the new arrangement of the Psalter
+
+station:    promulgated
+instrument: Apostolic constitution Divino afflatu
+authority:  Pius X
+date:       1911-11-01 (day)
+kind:       reform
+line:       typica
+citation:   Pius X, Divino afflatu, 1 November 1911, cited by name in the 1920 decree of approbation.
+instrument: cited-in-corpus
+read from:  ocr-only
+edge:       line-order
+locus:      missale-romanum-later-composite-pre-1955-body OCR lines 18-19 (citation only; the constitution's own text is not in this corpus)
+
+why this edge:
+Named as one of the two norms the 1920 edition was made to, in the decree of
+approbation printed at the head of that edition: `ad normam Bullae Divino
+afflatu et Motu Proprio Abhinc duos annos et subsequentium hujus Sacrae
+Congregationis Decretorum`. The edge to the preceding revision is the line's
+own order; see `via_unrepresented` on `editio-typica-1920` for what is missing
+between them.
+
+effect:
+No departure in this slice.
+
+on that effect:
+This station exists precisely to write no row. The act is citable, dated and
+named by the edition it governs; its reach is the Office and the calendar, and
+Holy Week's formularies are not among the things it moved. A history keyed on
+diffs would have dropped it. A history keyed on acts keeps it, and the empty
+commit is the record saying that an authority acted and this slice did not move.
+
+effect established: yes

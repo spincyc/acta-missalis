@@ -1,0 +1,19 @@
+Julius III confirms Yohannan Sulaqa as first Chaldean Catholic Patriarch
+
+station:    promulgated
+instrument: Papal bulls Divina disponente clementia and Cum nos nuper (spring 1553; consistory/pallium 28 April 1553)
+authority:  Pope Julius III
+date:       1553-04-28 (day)
+kind:       papal-bull
+line:       east-syriac-chaldean
+citation:   Samuel Giamil, Genuinae relationes (Rome, 1902), pp. 19-23; e-GEDSH 'Chaldean Catholic Church' (profession 20 Feb, consecration 9 Apr, pallium/confirmation 28 Apr 1553).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Founding canonical act of the Chaldean Catholic Church; patristic Addai & Mari, Isho'yahb III (649-659), and medieval East Syriac Hudra manuscripts precede it as shared ancestral tradition.
+
+effect:
+Establishes the Chaldean Catholic patriarchal communion retaining the East Syriac liturgy in manuscript form. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

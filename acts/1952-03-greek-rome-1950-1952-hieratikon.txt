@@ -1,0 +1,20 @@
+Holy See approved Roman Greek Hieratikon completed at Harissa (title 1950; colophon March 1952)
+
+station:    promulgated
+instrument: Printed Holy See approval in the Rome 1950 / Harissa March 1952 Greek Hieratikon
+authority:  Holy See (Congregation for the Eastern Church)
+date:       1952-03 (month)
+kind:       holy-see-approved-edition
+line:       byzantine-roman-greek
+citation:   Ἱερατικόν (Title: Rome 1950; colophon: Harissa, March 1952), Archive.org hieratikon_1950 PDF pp. 3–4, 343.
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Continues the Roman Greek celebrant-book series; Harissa printing does not by itself establish Athens or Melkite reception.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

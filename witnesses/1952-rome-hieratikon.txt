@@ -1,0 +1,13 @@
+Ἱερατικόν (Title: Rome 1950; colophon: Harissa, March 1952)
+
+language:   Greek (grc)
+printed:    1952-03
+attests:    greek-rome-1950-1952-hieratikon (unstated)
+read from:  not-read
+rights:     holy-see-post-1929
+
+why it attests that act:
+Official published altar book attesting promulgated station `greek-rome-1950-1952-hieratikon`.
+
+rights basis:
+1952 Vatican Polyglot Greek Hieratikon published under the Congregation for the Oriental Church; post-1929 Holy See publication rights retained.

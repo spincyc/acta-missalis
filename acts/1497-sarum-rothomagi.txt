@@ -1,0 +1,32 @@
+The Sarum missal is printed at Rouen for the English market
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1497-missale-sarum-rothomagi
+date:       1497 (year)
+kind:       printing
+line:       sarum
+citation:   See the witness record 1497-missale-sarum-rothomagi for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Both books declare the Use of Sarum in their titles/catalogued imprints; chronological print succession without claiming copy-setting parentage.
+
+what each book declares its use to be:
+1494 print declares 'Missale secundum usum ecclesie Sarum Anglicane'; 1497 Rouen Morin/Richard print declares 'Missale secundum vsum ecclesie Sarum Anglicane'.
+
+why this is a distinct edition:
+The Rouen printing of Martin Morin for Jean Richard, 1497, 540 images. It is the only Sarum item in this file that is fresh photography rather than an EEBO microfilm reel.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

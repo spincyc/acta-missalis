@@ -1,0 +1,28 @@
+The Aquileian missal is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1494-missale-aquileiense
+date:       1494 (year)
+kind:       printing
+line:       aquileiense
+citation:   See the witness record 1494-missale-aquileiense for the imprint, the extent and the repository.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+The earliest Aquileian printing located, and the record starts here.
+
+why this is a distinct edition:
+The 1494 printing. Distinct in year and setting from the 1517 station beside it.
+
+effect:
+No departure. No unit of this use has been read, so this station changes nothing in the tree.
+
+effect established: not established

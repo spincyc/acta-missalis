@@ -1,0 +1,20 @@
+Abbreviated experimental Malayalam Qurbana introduced (1968)
+
+station:    promulgated
+instrument: Episcopal imprimatur of 20 May 1968 and Congregation ad experimentum permission (15 August 1968, reported in AAS 78 [1986], 588)
+authority:  Seven Syro-Malabar Bishops (imprimatur 20 May 1968) and Congregation for Oriental Churches (ad experimentum permission reported 15 August 1968)
+date:       1968-05-20 (day)
+kind:       episcopal-imprimatur
+line:       east-syriac-malabar
+citation:   Alwaye 1968 revised Qurbana scan PDF 7-8 (imprimatur 20 May 1968) & AAS 78 (1986), p. 588 (reporting 15 August 1968 Congregation ad experimentum permission).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+AAS 78 (1986), p. 588 retrospectively traces the 1968 experimental Malayalam permission directly after the 1962 introduction.
+
+effect:
+Permits ad experimentum a Malayalam Qurbana text featuring restructuring, abbreviation, and prayer reformulation.
+
+effect established: not established

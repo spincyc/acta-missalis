@@ -1,0 +1,20 @@
+Mary I's First Statute of Repeal briefly restores Catholic Hereford celebration
+
+station:    promulgated
+instrument: First Statute of Repeal (1 Mary sess. 2 c. 2), effective 20 December 1553
+authority:  Crown in Parliament of England (Mary I)
+date:       1553-12-20 (day)
+kind:       promulgation
+line:       herefordense
+citation:   Statute 1 Mary sess. 2 c. 2 (effective 20 December 1553), repealed in 1 Eliz. 1 c. 2 (https://www.legislation.gov.uk/aep/Eliz1/1/2).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+Statutory repeal of Edwardian uniformity laws permitting resumed pre-1549 Catholic liturgy in Hereford (no Marian Hereford printing appeared).
+
+effect:
+Restored lawful Catholic liturgy in Hereford from December 1553 until June 1559.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Служебник with All Saints of Rus appendix (Rome, 1953)
+
+language:   Church Slavonic (cu)
+printed:    1953
+attests:    russian-vulgata-1953 (unstated)
+read from:  not-read
+rights:     holy-see-post-1929
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `russian-vulgata-1953`.
+
+rights basis:
+Published 1953 in Rome/Vatican; post-1929 Holy See publication rights retained. No text carried in this slice.

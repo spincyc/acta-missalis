@@ -1,0 +1,32 @@
+Rome 1953 Vulgata Sluzhebnik adds All Saints of Rus appendix propers
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1953-rome-vulgata-supplement
+date:       1953 (year)
+kind:       printing
+line:       byzantine-russian
+citation:   Служебник (Rome, 1953), Semenenko-Basin & Caprio 2021 pp. 382–383; byzantine-stages:vulgata1953.
+instrument: none-claimed
+read from:  not-read
+edge:       use-continuity
+
+why this edge:
+Reissues the 1942 Vulgata Sluzhebnik with new appendix propers for All Saints of Rus (2nd Sunday after Pentecost, pp. 47–48).
+
+what each book declares its use to be:
+Roman Slavonic Vulgata (Russian-use Byzantine Liturgy)
+
+why this is a distinct edition:
+Rome 1953 Vulgata Sluzhebnik (Semenenko-Basin & Caprio 2021 pp. 382–383; eastern:byz-vulgata-1953): distinct supplemented state.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

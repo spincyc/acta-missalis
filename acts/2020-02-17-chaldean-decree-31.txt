@@ -1,0 +1,20 @@
+Patriarch Sako promulgates the definitive 2020 typical edition of the Chaldean Taksa
+
+station:    promulgated
+instrument: Patriarchal Decree No. 31 (Baghdad, 17 February 2020; effective 5 April 2020)
+authority:  Patriarch Louis Raphael Sako and the Chaldean Synod
+date:       2020-02-17 (day)
+kind:       patriarchal-decree
+line:       east-syriac-chaldean
+citation:   Signed and sealed Arabic/English Decree No. 31 (17 February 2020), PDF 2 of the 2020 Baghdad digital Taksa (inspected in chaldean.json).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Decree No. 31 expressly cites the 2014, 2016, and 2019 synodal review process culminating from the 2014 trial text.
+
+effect:
+Promulgates the definitive typical collection after 2014, 2016, and 2019 synod reviews, revising rubrical instructions and adding the new Thomas order (2025 printing is a reprint witness, not a new station).
+
+effect established: not established

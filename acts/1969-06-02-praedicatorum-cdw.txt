@@ -1,0 +1,20 @@
+Rome grants the Order of Preachers permission to adopt the restored Roman Missal
+
+station:    promulgated
+instrument: Decree De Missali Romano et novo calendario pro O.F.P., Prot. n. 98/69 (2 June 1969)
+authority:  Sacred Congregation for Divine Worship (following the 1968 River Forest General Chapter petition)
+date:       1969-06-02 (day)
+kind:       indult
+line:       praedicatorum
+citation:   Notitiae 5 (1969), printed pp. 359–360 (PDF pp. 33–34), section III, Prot. n. 98/69 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-048-1969.pdf); also cited in 1985 Missale et Lectionarium O.P. p. X §3 n. 5 (ASOP 39 (1969) pp. 250–251).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Prot. n. 98/69 explicitly addresses the transition from the Dominican rite then in force (1965) to the restored Roman Missal of Paul VI, while delegating licences to retain the Dominican rite.
+
+effect:
+No unit departure installed in this slice. Permits the whole Order to assume the restored Roman Missal and General Roman Calendar with interim feast regrading and delegated retention licences for the Dominican rite.
+
+effect established: not established

@@ -1,0 +1,20 @@
+The Sacred Congregation of Rites authorizes manuscript-based restoration of the Ambrosian Missal
+
+station:    promulgated
+instrument: Decree permitting ancient Ambrosian codices as archetype for Missal restoration
+authority:  Pius IX, through the Sacred Congregation of Rites
+date:       1877-07-17 (day)
+kind:       approval
+line:       ambrosianum
+citation:   Sacred Congregation of Rites, 17 July 1877 ('Nil vetat quominus veluti typus, aliquis e vetustioribus codicibus assumatur, qui venerandam ambrosiani ritus vetustatem pressius referat'), cited in Calloni 2019 p. 142 (https://iris.unive.it/retrieve/4e9c1eb0-fc5c-4f11-b523-9668f91a101b/956189-1197788.pdf).
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Calloni (2019, p. 142) reports the 17 July 1877 SRC authorization initiating Antonio Maria Ceriani's critical revision of the Pozzobonelli baseline against 9th–12th century manuscripts.
+
+effect:
+Authorizes use of ancient codices as archetype; implemented in the 1902 typical edition.
+
+effect established: not established

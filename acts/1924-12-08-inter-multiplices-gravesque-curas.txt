@@ -1,0 +1,28 @@
+Pius XI approves the revised Missal of Braga
+
+station:    promulgated
+instrument: Bull Inter multiplices gravesque curas
+authority:  Pius XI
+date:       1924-12-08 (day)
+kind:       promulgation
+line:       bracarense
+citation:   Pius XI, Inter multiplices gravesque curas, 8 December 1924, printed in the
+front matter of the 1924 Missale Bracarense. Dateline as read: `Datum Romae apud
+S. Petrum, anno millesimo nongentesimo vicesimo quarto, sexto Idus Decembris, in
+festo Immaculatae Conceptionis B. M. Virginis, praecipuae Lusitaniae Patronae,
+Pontificatus Nostri anno tertio`, subscribed `A. Card. VICO, Ep. Portuen. et S.
+Rufinae` and `Maurus Rigal, Canc. Ap. Tabularii Praefectus` [recorded: the
+missal acquisition audit read the whole OCR text layer of the item on
+2026-08-01; the item's byte sizes were re-verified here at the metadata API].
+
+instrument: cited-externally
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Follows Archbishop Baltasar Limpo's 1558 Lyon Missale Bracarense (the last major pre-1924 printed Braga Missal) after Pope Benedict XV's 14 May 1919 Apostolic Constitution Sedis huius Apostolicae (AAS 12 [1920], pp. 317–320) approved the restored Breviarium Bracarense.
+
+effect:
+No departure. No unit of this use has been read.
+
+effect established: not established

@@ -1,0 +1,20 @@
+Benedict XIV approves and regulates use of the 1754 Roman Greek Euchologion
+
+station:    promulgated
+instrument: Encyclical Ex quo primum
+authority:  Pope Benedict XIV
+date:       1756-03-01 (day)
+kind:       papal-encyclical
+line:       byzantine-roman-greek
+citation:   Pope Benedict XIV, Ex quo primum, 1 March 1756 (vatican.va; eastern:greek-euchologion-ex-quo-primum).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Ex quo primum explicitly names and approves the 1754 Roman Greek Euchologion and legislates its commemoration and liturgical rules.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

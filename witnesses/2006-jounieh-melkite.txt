@@ -1,0 +1,13 @@
+Melkite Book of the Divine Liturgy, Parts 1–2 (Jounieh: Paulist Press, 2006–2007)
+
+language:   Arabic (ar)
+printed:    2006
+attests:    melkite-liturgy-book-2006 (unstated)
+read from:  not-read
+rights:     restricted
+
+why it attests that act:
+Official published altar book attesting promulgated station `melkite-liturgy-book-2006`.
+
+rights basis:
+2006 Melkite Greek Catholic Patriarchate Jounieh altar book; modern ecclesiastical copyright retained.

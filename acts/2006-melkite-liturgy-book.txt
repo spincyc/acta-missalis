@@ -1,0 +1,20 @@
+Official two-part Melkite Book of the Divine Liturgy published (2006 Chrysostom; 2007 Basil/Presanctified)
+
+station:    promulgated
+instrument: Synodal approval (2001) and Patriarchal mandate for the two-part Book of the Divine Liturgy (2006–2007)
+authority:  Patriarch Gregorios III and the Melkite Holy Synod
+date:       2006 (year)
+kind:       patriarchal-promulgation
+line:       byzantine-melkite
+citation:   Patriarch Gregorios III, Letter on the Liturgy; DLI record 47966 (Jounieh: Paulist Press, 2006–2007).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Patriarch Gregorios III's Letter on the Liturgy (7 March 2011) explicitly orders exclusive use of the approved 2006–2007 Book of the Divine Liturgy.
+
+effect:
+Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice.
+
+effect established: not established

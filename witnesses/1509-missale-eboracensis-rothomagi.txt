@@ -1,0 +1,13 @@
+Missale secundum usum ecclesie Eboracensis, Rouen: Pierre Violette, [c. 1509] (STC 16220)
+
+language:   la
+printed:    1509
+attests:    eboracensis-rothomagi-1509 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Digitized c. 1509 Rouen Violette folio surrogate tracked in british-irish-2026-10-20.json and collated in Henderson 1874.
+
+rights basis:
+c. 1509 printing, public domain.

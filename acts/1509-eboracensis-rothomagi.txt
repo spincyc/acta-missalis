@@ -1,0 +1,28 @@
+The York missal editio princeps is printed at Rouen (Pierre Violette)
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1509-missale-eboracensis-rothomagi
+date:       1509 (year)
+kind:       printing
+line:       eboracensis
+citation:   STC 16220; Rouen: Pierre Violette, [c. 1509] (EEBO/BIM PDF: https://archive.org/download/bim_early-english-books-1475-1640_missals-york-missale-se_1509/bim_early-english-books-1475-1640_missals-york-missale-se_1509.pdf); Henderson, Surtees Society 59 (1874).
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed edition of the Use of York (Rouen: Pierre Violette, c. 1509, STC 16220), collated as the first print in Henderson 1874; medieval York manuscripts are staged in eucharistic-stages/latin-uses.json.
+
+why this is a distinct edition:
+Rouen folio by Pierre Violette [c. 1509] (STC 16220), distinguished in Henderson 1874 from 1516–1533 by omitting monthly calendar notices and differing rubrical-tract placement.
+
+effect:
+No departure read in this slice; establishes the printed root of the York line.
+
+effect established: not established

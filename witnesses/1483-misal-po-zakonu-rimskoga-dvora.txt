@@ -1,0 +1,13 @@
+Misal po zakonu rimskoga dvora, 22 February 1483 (NSK Zagreb RI-4-62a, 432 pp.)
+
+language:   cu
+printed:    1483
+attests:    slavonico-editio-princeps-1483 (the-printing-itself)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Complete 432-page NSK Zagreb digitization already tracked in repository (western:slavonic-roman-1483).
+
+rights basis:
+1483 incunable, public domain.

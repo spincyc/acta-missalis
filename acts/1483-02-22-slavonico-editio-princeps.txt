@@ -1,0 +1,28 @@
+The Glagolitic editio princeps Misal po zakonu rimskoga dvora is printed
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1483-misal-po-zakonu-rimskoga-dvora
+date:       1483-02-22 (day)
+kind:       printing
+line:       slavonico
+citation:   NSK Zagreb RI-4-62a (https://urn.nsk.hr/urn:nbn:hr:238:553156; 432 pp.); tracked as western:slavonic-roman-1483.
+instrument: none-claimed
+read from:  not-read
+
+why this is a root:
+Earliest printed Glagolitic Slavonic Roman Missal (22 February 1483, NSK Zagreb RI-4-62a, 432 pages already tracked in repository edition.catholic-church.missale-romanum.1483-glagolitic-nsk).
+
+why this is a distinct edition:
+Incunable editio princeps completed 22 February 1483 (432 pages, NSK RI-4-62a), the earliest printed missal in a non-Latin script and language in Europe.
+
+effect:
+No departure read in this slice; establishes the printed root of the slavonico line.
+
+effect established: not established

@@ -1,0 +1,13 @@
+1936 Mosul reset printing achieving Chaldean-wide use by 1957
+
+language:   East Syriac (syr)
+printed:    Mosul: Dominican Press, 1936
+attests:    chaldean-mosul-1936 (unstated)
+read from:  not-read
+rights:     unresolved
+
+why it attests that act:
+Reset patriarchal press edition (1936) with documented textual divergences from 1901 at Addai & Mari lines 2 and 52 (not a photographic facsimile).
+
+rights basis:
+Published 1936 outside US; rights status unresolved, no text carried in this slice.

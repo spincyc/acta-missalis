@@ -1,0 +1,29 @@
+1936 Mosul reset printing achieving Chaldean-wide use by 1957
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1936-chaldean-mosul-dominican
+date:       1936 (year)
+kind:       printed-edition
+line:       east-syriac-chaldean
+citation:   Collated in Macomber OCP 32 (1966), pp. 358 line 2 & 366 line 52; diocesan-wide reception attested in Delly OCP 23 (1957), p. 170.
+instrument: none-claimed
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Delly (1957 p. 170) and Macomber (1966) establish that the 1936 Mosul patriarchal press printing directly reissued and reset the 1901/1902 Mosul missal.
+
+why this is a distinct edition:
+Reset patriarchal press edition (1936) with documented textual divergences from 1901 at Addai & Mari lines 2 and 52 (not a photographic facsimile).
+
+effect:
+Resets the 1901/1902 Mosul text with at least two collated textual variants in Addai and Mari and unifies usage across all Chaldean dioceses (including Persia) by 1957.
+
+effect established: not established

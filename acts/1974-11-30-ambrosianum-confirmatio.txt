@@ -1,0 +1,20 @@
+Rome confirms the postconciliar Latin Missale Ambrosianum
+
+station:    promulgated
+instrument: Decretum quo Missale Ambrosianum instauratum confirmatur (Prot. 2347/74)
+authority:  Paul VI, through the Congregation for Divine Worship
+date:       1974-11-30 (day)
+kind:       confirmation
+line:       ambrosianum
+citation:   Congregation for Divine Worship, Decretum quo Missale Ambrosianum instauratum confirmatur, 30 November 1974, Prot. 2347/74, in Notitiae 11 (1975), p. 45 (https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-11-(1975)/Notitiae-102-1975.pdf), reprinted in the 1981 Latin Missal (PDF 12) and 2024 front matter (p. IX).
+instrument: cited-externally
+read from:  page-image
+edge:       line-order
+
+why this edge:
+Follows the preconciliar 1902/1954 typical line as the post-Vatican II reform of the Ambrosian Missal; no unit-level exemplar descent from 1954 is claimed beyond chronological line succession.
+
+effect:
+Confirms the reformed Latin Missale Ambrosianum; no unit departures encoded in this slice.
+
+effect established: not established

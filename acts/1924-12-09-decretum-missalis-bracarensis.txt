@@ -1,0 +1,39 @@
+Rome declares the Braga edition typical
+
+station:    promulgated
+instrument: Decree declaring the Vatican edition of the Missale Bracarense typical
+authority:  Sacred Congregation of Rites
+date:       1924-12-09 (day)
+kind:       promulgation
+line:       bracarense
+citation:   Sacred Congregation of Rites, 9 December 1924, operative clause `Vaticana hujus
+Missalis editio pro typica habenda est`, with later printings `omnino
+conformandae erunt, ita ut in iis nihil immutare fas sit`; dateline `Die 9
+Decembris 1924`, subscribed `A. Card. VICO, Ep. Portuen. et S. Rufinae, S. R. C.
+Praefectus` and `Alexander Verde, S. R. C. Secretarius` [recorded, as above].
+
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+The decree executes the bull of the previous day and names it; the two are printed together in the book's front matter.
+
+effect:
+No departure. No unit of this use has been read.
+
+on that effect:
+THIS STATION IS THE COUNTER-EXAMPLE THAT KEEPS A GENERALISATION HONEST, and it
+is why the exempt-uses line is drawn the way it is. The two signatories here --
+Cardinal Vico as Prefect and Alexander Verde as Secretary -- are THE SAME TWO MEN
+who signed the Roman typical edition's decree of 25 July 1920, in the same
+offices, four years apart. So the diocesan uses do not legislate their own
+typical editions: Rome does, through the same congregation.
+
+And yet no edge is drawn from the Roman line into this one. One congregation
+acting for two rites is a fact about who signs, not a descent of one rite from
+the other, and drawing it would make the Braga use look like a branch of the
+Roman typical editions. The distinction between an authority and a lineage is
+exactly what this file's edges exist to keep.
+
+effect established: not established

@@ -1,0 +1,36 @@
+Trent commits the missal to the Roman Pontiff
+
+station:    promulgated
+instrument: Decretum de indice librorum et catechismo, breviario et missali, Session XXV
+authority:  The Council of Trent, under Pius IV
+date:       1563-12-04 (day)
+kind:       conciliar-decree
+line:       typica
+citation:   Council of Trent, Session XXV, concluded 4 December 1563, De indice librorum et catechismo, breviario et missali, in the Tauchnitz edition of 1887.
+instrument: cited-externally
+read from:  ocr-only
+edge:       line-order
+locus:      1887-canones-et-decreta-tridentini OCR lines 10736-10762; the session's heading at 9021-9028
+
+dateline as printed:
+SESSIO XXV. QUAE EST NONA ET ULTIMA SUB PIO IV. PONT. MAX., COEPTA DIE III., ABSOLUTA DIE IV. DECEMBRIS MDLXIIl.
+
+why this edge:
+Two acts of one council, in the order the council took them, and nothing in
+either names the other: the Session XXV decree recites Session II, not Session
+XXII. The edge says where this station sits, not what it inherited, which is
+what `line-order` means and why it is the weakest kind.
+
+quoted:
+De  indice  librnrum  et  catechismo ,  breviario  et  missafi.
+[...]
+praecipit,  ut  quicquid  ab  illis  prae-
+stitum  est  sanctissimo  Romano  Pontifici  exhibeatur,  ut  eius
+iudicio  atque  auctoritate  terminetur  et  evulgetur.  Idemque
+de  catechismo  a  Patribus,  quibus  illud  uiaudatuni  fuerat,
+et  de  missali  et  breviario  fieri  mandat.
+
+effect:
+Refers the missal to the Roman Pontiff. This is the act Quo primum executes, and Quo primum says so.
+
+effect established: yes

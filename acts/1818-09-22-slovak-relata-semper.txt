@@ -1,0 +1,19 @@
+Pius VII canonically erects the Greek Catholic Eparchy of Prešov
+
+station:    promulgated
+instrument: Papal Bull Relata semper
+authority:  Pope Pius VII
+date:       1818-09-22 (day)
+kind:       papal-bull
+line:       byzantine-slovak
+citation:   Pope Pius VII, Relata semper, 22 September 1818 (Boháč 2014).
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Foundational canonical act of the Slovak Greek Catholic Church; earlier Church Slavonic books belong to the shared Ruthenian line.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

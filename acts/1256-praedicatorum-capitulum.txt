@@ -1,0 +1,19 @@
+The General Chapter of Paris approves Humbert of Romans' unified Dominican liturgy
+
+station:    promulgated
+instrument: Act of the General Chapter of Paris (1256) approving and mandating Humbert of Romans' unified liturgical prototype (Rome, Santa Sabina MS XIV L 1)
+authority:  General Chapter of Paris (1256), under Blessed Humbert of Romans, fifth Master General of the Order of Preachers
+date:       1256 (year)
+kind:       promulgation
+line:       praedicatorum
+citation:   William R. Bonniwell, O.P., A History of the Dominican Liturgy (New York: Wagner, 1944/1945), https://archive.org/details/historyofdominic00bonn; USUARIUM 446 (https://usuarium.elte.hu/book/446/view) for the 1256 Roman Correctorium / Santa Sabina MS XIV L 1 prototype.
+instrument: cited-externally
+read from:  not-read
+
+why this is a root:
+Earliest legislative station carried on the Dominican line: the 1256 General Chapter of Paris gave binding force to Humbert of Romans' prototype commissioned at Buda in 1254. Pre-1254 provincial variations and the 1244 four-friar commission stand behind this root and are not carried as separate stations.
+
+effect:
+No unit departure in this slice. Establishes the uniform fourteen-book Dominican prototype (including Missale Conventuale and Missale Minorum Altarium) from which later Dominican printings descend.
+
+effect established: not established

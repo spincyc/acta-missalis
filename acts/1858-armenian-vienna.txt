@@ -1,0 +1,29 @@
+Vienna Mekhitarists print a celebrant's Khorhrdatetr following the Rome exemplar with lesson tables
+
+station:    printed
+
+THIS STATION IS A PRINTING, AND THAT IS A WEAKER CLAIM.
+No act has been located for it. It stands here because the book survives and
+refusing it would leave the record silent about a missal that exists -- not
+because an authority is known to have issued it. Nothing about the date, the
+authority or the reach of a change may be read off this station.
+
+printing:   1858-armenian-vienna-mekhitarist
+date:       1858 (year)
+kind:       printing
+line:       armenian-catholic
+citation:   https://arar.sci.am/dlibra/publication/292692/edition/268727, title PDF 3, Creed pp. 31–32 (PDF 33–34).
+instrument: none-claimed
+read from:  page-image
+edge:       book-states-it
+
+why this edge:
+Chronological and historical succession within line `armenian-catholic` following `armenian-rome-lyturgia-1677` (book-states-it; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+why this is a distinct edition:
+Distinct Vienna Mekhitarist 1858 printing (64 pp. Mass order + 15 pp. Epistle/Gospel table; arar.sci.am 292692/268727) declaring conformity to the Rome exemplar and matching 1677/1823 at Creed pp. 31–32.
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

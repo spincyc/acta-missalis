@@ -1,0 +1,13 @@
+Vienna Mekhitarists print a celebrant's Khorhrdatetr following the Rome exemplar with lesson tables
+
+language:   Classical Armenian (xcl)
+printed:    Vienna: Mekhitarist Press, 1858
+attests:    armenian-vienna-1858 (unstated)
+read from:  page-image
+rights:     public-domain
+
+why it attests that act:
+Distinct Vienna Mekhitarist 1858 printing (64 pp. Mass order + 15 pp. Epistle/Gospel table; arar.sci.am 292692/268727) declaring conformity to the Rome exemplar and matching 1677/1823 at Creed pp. 31–32.
+
+rights basis:
+Published 1858; pre-1929 United States public domain (arar.sci.am 292692 inspected).

@@ -1,0 +1,20 @@
+Propaganda Fide approves the revised fourteen-anaphora Missale Aethiopicum printed at Asmara
+
+station:    promulgated
+instrument: Approbatio of Missale Aethiopicum (Rome, 25 February 1913; imprint Asmara, Ethiopian year 1907 = 1914/15)
+authority:  S.C. de Propaganda Fide pro negotiis ritus orientalis (Card. Gotti; imprimatur Carrara, Vicar Apostolic of Eritrea, Asmara 12 April 1913)
+date:       1913-02-25 (day)
+kind:       curial-approbation
+line:       alexandrian-ethiopian-eritrean
+citation:   ULB Bonn Goussen 1665 (https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3222909), PDF p. 10 (title, Ethiopian year 1907), PDF p. 13 (APPROBATIO 25 Feb 1913, IMPRIMATUR 12 Apr 1913).
+instrument: cited-in-corpus
+read from:  not-read
+edge:       attributed
+
+why this edge:
+Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-keren-missal-1890` (attributed; see citation and corresponding Alexandrian/Armenian stage dossier).
+
+effect:
+Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice.
+
+effect established: not established

@@ -1,0 +1,13 @@
+Служебник ... Иоанна Златоустаго for private celebration (Supraśl, 1758)
+
+language:   Church Slavonic (cu)
+printed:    1758
+attests:    belarusian-suprasl-1758 (unstated)
+read from:  not-read
+rights:     public-domain
+
+why it attests that act:
+Physical/catalogued printing standing as printed station `belarusian-suprasl-1758`.
+
+rights basis:
+Published 1758; pre-1929 United States public domain.

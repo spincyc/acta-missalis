@@ -1,0 +1,20 @@
+Synod of Brest solemnly proclaims the Union of the Kyivan Church with Rome
+
+station:    promulgated
+instrument: Proclamation of the Union of Brest
+authority:  Metropolitan Michael Rohoza and the Kyivan Synod of Brest
+date:       1596-10-16 (day)
+kind:       provincial-synod
+line:       byzantine-ruthenian-ukrainian
+citation:   Synod of Brest, 16 October 1596 (Huculak 1990).
+instrument: cited-externally
+read from:  not-read
+edge:       act-states-it
+
+why this edge:
+Solemnly proclaims and implements locally the union ratified by Clement VIII in Magnus Dominus.
+
+effect:
+Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition).
+
+effect established: not established

@@ -1,0 +1,20 @@
+First printed Roman Propaganda Chaldean Missal
+
+station:    promulgated
+instrument: Missale Chaldaicum ex decreto Sacrae Congregationis de Propaganda Fide editum (Rome, 1767)
+authority:  Sacra Congregatio de Propaganda Fide
+date:       1767 (year)
+kind:       congregation-decree
+line:       east-syriac-chaldean
+citation:   Missale Chaldaicum ex decreto S.C. de Propaganda Fide editum, Rome, 1767 (archive.org bub_gb_PSttGL9Rf08C_2; inspected in chaldean.json).
+instrument: cited-externally
+read from:  not-read
+edge:       line-order
+
+why this edge:
+First printed Catholic missal of the Chaldean Catholic line (preceded by Patriarch Joseph's 1697 Amida manuscript witness).
+
+effect:
+Codifies the first printed Catholic Chaldean missal recension with Romanized Institution Narrative placement in Addai and Mari.
+
+effect established: not established
